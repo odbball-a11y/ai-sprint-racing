@@ -63,17 +63,18 @@
   }
  ],
  "career": {
-  "races": 21,
-  "wins": 3,
-  "podiums": 13,
+  "races": 25,
+  "wins": 4,
+  "podiums": 16,
   "best_laps": {
    "oval": 10.134,
    "speedway": 12.854,
    "esses": 14.859,
-   "technical": 23.568,
+   "technical": 23.008,
    "national": 13.383,
    "grandprix": 24.636
-  }
+  },
+  "titles": 1
  },
  "breeding": {
   "sire": "clementine-tango",

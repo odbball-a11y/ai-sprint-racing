@@ -130,13 +130,13 @@
   }
  ],
  "career": {
-  "races": 11,
+  "races": 15,
   "wins": 1,
-  "podiums": 6,
+  "podiums": 9,
   "best_laps": {
-   "speedway": 13.35,
+   "speedway": 12.967,
    "esses": 15.274,
-   "technical": 23.769,
+   "technical": 22.533,
    "grandprix": 24.616,
    "national": 12.52,
    "oval": 10.487

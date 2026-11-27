@@ -48,12 +48,73 @@
    "academy": {
     "gen": 20
    }
+  },
+  {
+   "run": "v3",
+   "generations": 20,
+   "aggression": 0.93,
+   "caution": 0.37,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Argentine_Tamgo",
+     "kind": "file",
+     "file": "stable/argentine-tamgo/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 1,
+      "handling": 5,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "HIMSELF",
+     "kind": "file",
+     "file": "stable/himself/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 4,
+      "braking": 4,
+      "weight": "medium",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Secret_Code",
+     "kind": "file",
+     "file": "stable/secret-code/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "medium",
+      "balance": -1
+     }
+    }
+   ],
+   "track": "oval",
+   "focus": null,
+   "physics": {
+    "brake_lock": true,
+    "tyre_wear": true,
+    "tyre_wear_rate": 0.5,
+    "tyre_grip_loss": 0.3,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   }
   }
  ],
  "career": {
-  "races": 16,
+  "races": 20,
   "wins": 4,
-  "podiums": 9,
+  "podiums": 10,
   "best_laps": {
    "oval": 10.443,
    "speedway": 12.701,

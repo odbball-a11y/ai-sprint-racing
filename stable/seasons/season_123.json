@@ -1,0 +1,1442 @@
+{
+ "season": 123,
+ "seed": 982065,
+ "entrants": [
+  {
+   "kind": "racer",
+   "id": "argentine-tamgo",
+   "name": "Argentine_Tamgo",
+   "livery": {
+    "colour": "white",
+    "trim": "nose",
+    "trim_colour": "blue",
+    "number": 19
+   }
+  },
+  {
+   "kind": "racer",
+   "id": "finnish-tango",
+   "name": "Finnish_Tango",
+   "livery": {
+    "colour": "white",
+    "trim": "wing",
+    "trim_colour": "cyan",
+    "number": 23
+   }
+  },
+  {
+   "kind": "racer",
+   "id": "orange-sky",
+   "name": "ORANGE_SKY *",
+   "livery": {
+    "colour": "purple",
+    "trim": "wing",
+    "trim_colour": "yellow",
+    "number": 21
+   }
+  },
+  {
+   "kind": "racer",
+   "id": "secret-code",
+   "name": "Secret_Code",
+   "livery": {
+    "colour": "lime",
+    "trim": "band",
+    "trim_colour": "cyan",
+    "number": 27
+   }
+  },
+  {
+   "kind": "racer",
+   "id": "themselves",
+   "name": "THEMSELVES",
+   "livery": {
+    "colour": "cyan",
+    "trim": "band",
+    "trim_colour": "blue",
+    "number": 22
+   }
+  },
+  {
+   "kind": "house",
+   "id": "zappy-zoe",
+   "name": "Zappy Zoe",
+   "livery": {
+    "colour": "orange",
+    "trim": "band",
+    "trim_colour": "dark",
+    "number": 12
+   }
+  }
+ ],
+ "tracks": [
+  "oval",
+  "speedway",
+  "technical",
+  "grandprix",
+  "national"
+ ],
+ "races": [
+  {
+   "track": "oval",
+   "order": [
+    4,
+    5,
+    0,
+    2,
+    1,
+    3
+   ],
+   "results": [
+    {
+     "entrant": 4,
+     "place": 1,
+     "finished": true,
+     "time": 106.11335444961237,
+     "best_lap": 10.402459900805425,
+     "fastest": false,
+     "points": 10,
+     "grid": 1,
+     "damage": 0.151,
+     "contacts": {
+      "caused": 0,
+      "received": 4,
+      "shared": 1,
+      "hard_caused": 0,
+      "passes": 1,
+      "lap_passes": 0,
+      "clean_overtakes": 0,
+      "overtaken": 1
+     },
+     "tyres": 0.323,
+     "tyre_laps": [
+      0.0487,
+      0.0438,
+      0.0342,
+      0.0275,
+      0.0276,
+      0.0273,
+      0.0281,
+      0.0277,
+      0.0286,
+      0.0284
+     ],
+     "rating": [
+      1279.5,
+      1297.5
+     ],
+     "track_rating": [
+      1193.5,
+      1304.5
+     ],
+     "sigma": 44.6
+    },
+    {
+     "entrant": 0,
+     "place": 2,
+     "finished": true,
+     "time": 110.64186662890071,
+     "best_lap": 10.461428775300718,
+     "fastest": false,
+     "points": 7,
+     "grid": 3,
+     "damage": 0.322,
+     "contacts": {
+      "caused": 7,
+      "received": 0,
+      "shared": 5,
+      "hard_caused": 5,
+      "passes": 5,
+      "lap_passes": 0,
+      "clean_overtakes": 1,
+      "overtaken": 4
+     },
+     "tyres": 0.292,
+     "tyre_laps": [
+      0.0342,
+      0.0404,
+      0.0258,
+      0.0235,
+      0.0427,
+      0.029,
+      0.026,
+      0.0234,
+      0.023,
+      0.0219
+     ],
+     "rating": [
+      1365.6,
+      1368.1
+     ],
+     "track_rating": [
+      1358.3,
+      1358.5
+     ],
+     "sigma": 37.9
+    },
+    {
+     "entrant": 2,
+     "place": 3,
+     "finished": true,
+     "time": 111.24084519450412,
+     "best_lap": 10.44267164272387,
+     "fastest": false,
+     "points": 5,
+     "grid": 4,
+     "damage": 0.202,
+     "contacts": {
+      "caused": 1,
+      "received": 3,
+      "shared": 6,
+      "hard_caused": 0,
+      "passes": 5,
+      "lap_passes": 0,
+      "clean_overtakes": 2,
+      "overtaken": 4
+     },
+     "tyres": 0.3781,
+     "tyre_laps": [
+      0.0387,
+      0.0523,
+      0.0359,
+      0.0516,
+      0.0362,
+      0.0333,
+      0.0437,
+      0.0276,
+      0.0283,
+      0.0277
+     ],
+     "rating": [
+      1313.1,
+      1312.2
+     ],
+     "track_rating": [
+      1351.2,
+      1293.0
+     ],
+     "sigma": 50.5
+    },
+    {
+     "entrant": 1,
+     "place": 4,
+     "finished": true,
+     "time": 114.3145573863554,
+     "best_lap": 10.487355666119058,
+     "fastest": false,
+     "points": 3,
+     "grid": 5,
+     "damage": 0.144,
+     "contacts": {
+      "caused": 0,
+      "received": 1,
+      "shared": 1,
+      "hard_caused": 0,
+      "passes": 1,
+      "lap_passes": 0,
+      "clean_overtakes": 1,
+      "overtaken": 1
+     },
+     "tyres": 0.2216,
+     "tyre_laps": [
+      0.0175,
+      0.0171,
+      0.0231,
+      0.0238,
+      0.026,
+      0.018,
+      0.0188,
+      0.0262,
+      0.0219,
+      0.0236
+     ],
+     "rating": [
+      1274.3,
+      1263.5
+     ],
+     "track_rating": [
+      740.8,
+      940.6
+     ],
+     "sigma": 61.0
+    },
+    {
+     "entrant": 5,
+     "place": 5,
+     "finished": true,
+     "time": 114.60644069493338,
+     "best_lap": 10.300306039182903,
+     "fastest": true,
+     "points": 3,
+     "grid": 2,
+     "damage": 0.173,
+     "contacts": {
+      "caused": 1,
+      "received": 1,
+      "shared": 2,
+      "hard_caused": 1,
+      "passes": 1,
+      "lap_passes": 0,
+      "clean_overtakes": 0,
+      "overtaken": 3
+     },
+     "tyres": 0.3835,
+     "tyre_laps": [
+      0.0472,
+      0.0332,
+      0.0256,
+      0.0389,
+      0.0309,
+      0.0388,
+      0.0444,
+      0.0396,
+      0.0419,
+      0.0405
+     ],
+     "rating": [
+      1204.1,
+      1200.5
+     ],
+     "track_rating": [
+      1054.7,
+      1049.2
+     ],
+     "sigma": 25.9,
+     "track_record": false
+    },
+    {
+     "entrant": 3,
+     "place": 6,
+     "finished": true,
+     "time": 115.00618449745762,
+     "best_lap": 10.553825008532105,
+     "fastest": false,
+     "points": 1,
+     "grid": 6,
+     "damage": 0.033,
+     "contacts": {
+      "caused": 0,
+      "received": 0,
+      "shared": 1,
+      "hard_caused": 0,
+      "passes": 1,
+      "lap_passes": 0,
+      "clean_overtakes": 1,
+      "overtaken": 1
+     },
+     "tyres": 0.1846,
+     "tyre_laps": [
+      0.0164,
+      0.0189,
+      0.0193,
+      0.0221,
+      0.0179,
+      0.0222,
+      0.0168,
+      0.0189,
+      0.0142,
+      0.0143
+     ],
+     "rating": [
+      1000.0,
+      771.4
+     ],
+     "track_rating": [
+      1000.0,
+      691.3
+     ],
+     "sigma": 243.2
+    }
+   ]
+  },
+  {
+   "track": "speedway",
+   "order": [
+    3,
+    5,
+    1,
+    2,
+    0,
+    4
+   ],
+   "results": [
+    {
+     "entrant": 3,
+     "place": 1,
+     "finished": true,
+     "time": 126.01022388324884,
+     "best_lap": 11.712177402711244,
+     "fastest": true,
+     "points": 11,
+     "grid": 1,
+     "damage": 0.279,
+     "contacts": {
+      "caused": 2,
+      "received": 3,
+      "shared": 0,
+      "hard_caused": 1,
+      "passes": 3,
+      "lap_passes": 3,
+      "clean_overtakes": 0,
+      "overtaken": 0
+     },
+     "tyres": 0.2512,
+     "tyre_laps": [
+      0.0248,
+      0.0216,
+      0.0215,
+      0.0211,
+      0.0349,
+      0.028,
+      0.0209,
+      0.0196,
+      0.0355,
+      0.0183
+     ],
+     "rating": [
+      771.4,
+      1314.7
+     ],
+     "track_rating": [
+      1000.0,
+      1523.6
+     ],
+     "sigma": 162.1,
+     "track_record": false
+    },
+    {
+     "entrant": 0,
+     "place": 2,
+     "finished": true,
+     "time": 127.94901403212816,
+     "best_lap": 12.2723502545837,
+     "fastest": false,
+     "points": 7,
+     "grid": 5,
+     "damage": 0.185,
+     "contacts": {
+      "caused": 2,
+      "received": 1,
+      "shared": 0,
+      "hard_caused": 2,
+      "passes": 3,
+      "lap_passes": 0,
+      "clean_overtakes": 2,
+      "overtaken": 0
+     },
+     "tyres": 0.4211,
+     "tyre_laps": [
+      0.0398,
+      0.0397,
+      0.0412,
+      0.0386,
+      0.0408,
+      0.0382,
+      0.0425,
+      0.0413,
+      0.0415,
+      0.0553
+     ],
+     "rating": [
+      1368.1,
+      1371.7
+     ],
+     "track_rating": [
+      1425.6,
+      1430.6
+     ],
+     "sigma": 37.4
+    },
+    {
+     "entrant": 4,
+     "place": 3,
+     "finished": true,
+     "time": 138.51912103612062,
+     "best_lap": 13.46983854207105,
+     "fastest": false,
+     "points": 5,
+     "grid": 6,
+     "damage": 0.107,
+     "contacts": {
+      "caused": 2,
+      "received": 0,
+      "shared": 0,
+      "hard_caused": 1,
+      "passes": 2,
+      "lap_passes": 0,
+      "clean_overtakes": 2,
+      "overtaken": 0
+     },
+     "tyres": 0.5548,
+     "tyre_laps": [
+      0.051,
+      0.0565,
+      0.0584,
+      0.0479,
+      0.0525,
+      0.0587,
+      0.0587,
+      0.0527,
+      0.0527,
+      0.0616
+     ],
+     "rating": [
+      1297.5,
+      1300.2
+     ],
+     "track_rating": [
+      1103.4,
+      1161.2
+     ],
+     "sigma": 43.6
+    },
+    {
+     "entrant": 2,
+     "place": 4,
+     "finished": true,
+     "time": 141.10578198942073,
+     "best_lap": 13.277358829644093,
+     "fastest": false,
+     "points": 3,
+     "grid": 4,
+     "damage": 0.676,
+     "contacts": {
+      "caused": 2,
+      "received": 5,
+      "shared": 2,
+      "hard_caused": 2,
+      "passes": 1,
+      "lap_passes": 0,
+      "clean_overtakes": 0,
+      "overtaken": 3
+     },
+     "tyres": 0.4789,
+     "tyre_laps": [
+      0.0646,
+      0.0348,
+      0.0371,
+      0.0483,
+      0.0615,
+      0.0361,
+      0.0425,
+      0.0506,
+      0.0599,
+      0.0411
+     ],
+     "rating": [
+      1312.2,
+      1306.2
+     ],
+     "track_rating": [
+      1119.1,
+      1134.6
+     ],
+     "sigma": 49.0
+    },
+    {
+     "entrant": 5,
+     "place": 5,
+     "finished": true,
+     "time": 141.36361747383765,
+     "best_lap": 12.542326554178558,
+     "fastest": false,
+     "points": 2,
+     "grid": 2,
+     "damage": 0.409,
+     "contacts": {
+      "caused": 3,
+      "received": 5,
+      "shared": 1,
+      "hard_caused": 2,
+      "passes": 1,
+      "lap_passes": 0,
+      "clean_overtakes": 0,
+      "overtaken": 4
+     },
+     "tyres": 0.4836,
+     "tyre_laps": [
+      0.0642,
+      0.0452,
+      0.0412,
+      0.0396,
+      0.0482,
+      0.0347,
+      0.0518,
+      0.0497,
+      0.0606,
+      0.0464
+     ],
+     "rating": [
+      1200.5,
+      1198.9
+     ],
+     "track_rating": [
+      1311.1,
+      1301.7
+     ],
+     "sigma": 25.9
+    },
+    {
+     "entrant": 1,
+     "place": 6,
+     "finished": true,
+     "time": 141.90299049424553,
+     "best_lap": 12.96680641978017,
+     "fastest": false,
+     "points": 1,
+     "grid": 3,
+     "damage": 0.249,
+     "contacts": {
+      "caused": 5,
+      "received": 2,
+      "shared": 1,
+      "hard_caused": 2,
+      "passes": 2,
+      "lap_passes": 0,
+      "clean_overtakes": 1,
+      "overtaken": 5
+     },
+     "tyres": 0.4081,
+     "tyre_laps": [
+      0.0267,
+      0.0316,
+      0.0458,
+      0.0484,
+      0.0549,
+      0.0329,
+      0.0234,
+      0.048,
+      0.0338,
+      0.0608
+     ],
+     "rating": [
+      1263.5,
+      1232.6
+     ],
+     "track_rating": [
+      719.7,
+      661.1
+     ],
+     "sigma": 58.9
+    }
+   ]
+  },
+  {
+   "track": "technical",
+   "order": [
+    1,
+    5,
+    2,
+    3,
+    0,
+    4
+   ],
+   "results": [
+    {
+     "entrant": 5,
+     "place": 1,
+     "finished": true,
+     "time": 242.18810190417537,
+     "best_lap": 21.969658535747726,
+     "fastest": true,
+     "points": 11,
+     "grid": 2,
+     "damage": 0.487,
+     "contacts": {
+      "caused": 4,
+      "received": 3,
+      "shared": 3,
+      "hard_caused": 1,
+      "passes": 3,
+      "lap_passes": 1,
+      "clean_overtakes": 1,
+      "overtaken": 2
+     },
+     "tyres": 0.8761,
+     "tyre_laps": [
+      0.1192,
+      0.0753,
+      0.0823,
+      0.084,
+      0.0933,
+      0.0848,
+      0.0841,
+      0.0778,
+      0.0808,
+      0.0927
+     ],
+     "rating": [
+      1198.9,
+      1206.4
+     ],
+     "track_rating": [
+      1225.1,
+      1231.1
+     ],
+     "sigma": 25.9,
+     "track_record": false
+    },
+    {
+     "entrant": 1,
+     "place": 2,
+     "finished": true,
+     "time": 243.76101323369554,
+     "best_lap": 22.53263897724642,
+     "fastest": false,
+     "points": 7,
+     "grid": 1,
+     "damage": 0.464,
+     "contacts": {
+      "caused": 1,
+      "received": 6,
+      "shared": 3,
+      "hard_caused": 1,
+      "passes": 4,
+      "lap_passes": 2,
+      "clean_overtakes": 0,
+      "overtaken": 2
+     },
+     "tyres": 0.7346,
+     "tyre_laps": [
+      0.0775,
+      0.0679,
+      0.071,
+      0.084,
+      0.0805,
+      0.0698,
+      0.0677,
+      0.0752,
+      0.0747,
+      0.061
+     ],
+     "rating": [
+      1232.6,
+      1251.4
+     ],
+     "track_rating": [
+      1018.9,
+      1099.5
+     ],
+     "sigma": 56.4
+    },
+    {
+     "entrant": 4,
+     "place": 3,
+     "finished": true,
+     "time": 265.45592716008326,
+     "best_lap": 23.00814930610225,
+     "fastest": false,
+     "points": 5,
+     "grid": 6,
+     "damage": 1.0,
+     "contacts": {
+      "caused": 9,
+      "received": 11,
+      "shared": 5,
+      "hard_caused": 6,
+      "passes": 4,
+      "lap_passes": 0,
+      "clean_overtakes": 0,
+      "overtaken": 4
+     },
+     "tyres": 0.658,
+     "tyre_laps": [
+      0.083,
+      0.0767,
+      0.0589,
+      0.0666,
+      0.0576,
+      0.0516,
+      0.0654,
+      0.0578,
+      0.0613,
+      0.0673
+     ],
+     "rating": [
+      1300.2,
+      1301.2
+     ],
+     "track_rating": [
+      1048.9,
+      1066.6
+     ],
+     "sigma": 42.6
+    },
+    {
+     "entrant": 0,
+     "place": 4,
+     "finished": true,
+     "time": 265.931122571999,
+     "best_lap": 24.157400989471753,
+     "fastest": false,
+     "points": 3,
+     "grid": 5,
+     "damage": 1.0,
+     "contacts": {
+      "caused": 9,
+      "received": 5,
+      "shared": 6,
+      "hard_caused": 8,
+      "passes": 4,
+      "lap_passes": 0,
+      "clean_overtakes": 3,
+      "overtaken": 3
+     },
+     "tyres": 0.7511,
+     "tyre_laps": [
+      0.091,
+      0.085,
+      0.0799,
+      0.0777,
+      0.078,
+      0.0767,
+      0.0658,
+      0.0595,
+      0.0708,
+      0.0556
+     ],
+     "rating": [
+      1371.7,
+      1365.0
+     ],
+     "track_rating": [
+      1161.3,
+      1130.8
+     ],
+     "sigma": 36.9
+    },
+    {
+     "entrant": 2,
+     "place": 5,
+     "finished": true,
+     "time": 269.2916522679397,
+     "best_lap": 23.99064309842369,
+     "fastest": false,
+     "points": 2,
+     "grid": 3,
+     "damage": 1.0,
+     "contacts": {
+      "caused": 6,
+      "received": 4,
+      "shared": 8,
+      "hard_caused": 5,
+      "passes": 3,
+      "lap_passes": 0,
+      "clean_overtakes": 0,
+      "overtaken": 2
+     },
+     "tyres": 0.8244,
+     "tyre_laps": [
+      0.1077,
+      0.0793,
+      0.084,
+      0.0823,
+      0.0712,
+      0.0876,
+      0.0765,
+      0.0717,
+      0.0762,
+      0.0867
+     ],
+     "rating": [
+      1306.2,
+      1292.2
+     ],
+     "track_rating": [
+      1106.5,
+      1040.1
+     ],
+     "sigma": 47.6
+    },
+    {
+     "entrant": 3,
+     "place": 6,
+     "finished": false,
+     "time": null,
+     "best_lap": 26.154518225003468,
+     "fastest": false,
+     "points": 0,
+     "grid": 4,
+     "damage": 1.0,
+     "contacts": {
+      "caused": 5,
+      "received": 5,
+      "shared": 7,
+      "hard_caused": 5,
+      "passes": 2,
+      "lap_passes": 0,
+      "clean_overtakes": 0,
+      "overtaken": 7
+     },
+     "tyres": 0.5045,
+     "tyre_laps": [
+      0.0681,
+      0.0355,
+      0.0546,
+      0.0478,
+      0.0565,
+      0.064,
+      0.069,
+      0.0551
+     ],
+     "rating": [
+      1314.7,
+      1148.7
+     ],
+     "track_rating": [
+      1000.0,
+      683.3
+     ],
+     "sigma": 132.3
+    }
+   ]
+  },
+  {
+   "track": "grandprix",
+   "order": [
+    2,
+    1,
+    3,
+    5,
+    0,
+    4
+   ],
+   "results": [
+    {
+     "entrant": 4,
+     "place": 1,
+     "finished": true,
+     "time": 259.5225575823835,
+     "best_lap": 24.905228448775276,
+     "fastest": true,
+     "points": 11,
+     "grid": 6,
+     "damage": 0.726,
+     "contacts": {
+      "caused": 3,
+      "received": 2,
+      "shared": 1,
+      "hard_caused": 2,
+      "passes": 4,
+      "lap_passes": 0,
+      "clean_overtakes": 1,
+      "overtaken": 0
+     },
+     "tyres": 1.0,
+     "tyre_laps": [
+      0.096,
+      0.098,
+      0.1017,
+      0.0882,
+      0.0968,
+      0.0983,
+      0.1116,
+      0.1139,
+      0.1116,
+      0.0763
+     ],
+     "rating": [
+      1301.2,
+      1314.8
+     ],
+     "track_rating": [
+      1280.5,
+      1360.1
+     ],
+     "sigma": 42.0,
+     "track_record": false
+    },
+    {
+     "entrant": 1,
+     "place": 2,
+     "finished": true,
+     "time": 274.3749573295947,
+     "best_lap": 25.591808700212567,
+     "fastest": false,
+     "points": 7,
+     "grid": 2,
+     "damage": 0.84,
+     "contacts": {
+      "caused": 6,
+      "received": 4,
+      "shared": 7,
+      "hard_caused": 5,
+      "passes": 5,
+      "lap_passes": 2,
+      "clean_overtakes": 1,
+      "overtaken": 4
+     },
+     "tyres": 1.0,
+     "tyre_laps": [
+      0.1187,
+      0.0749,
+      0.0907,
+      0.1133,
+      0.0805,
+      0.106,
+      0.1053,
+      0.1083,
+      0.11,
+      0.0919
+     ],
+     "rating": [
+      1251.4,
+      1265.1
+     ],
+     "track_rating": [
+      1311.9,
+      1333.8
+     ],
+     "sigma": 54.3
+    },
+    {
+     "entrant": 5,
+     "place": 3,
+     "finished": true,
+     "time": 279.25467791968106,
+     "best_lap": 25.244838619859493,
+     "fastest": false,
+     "points": 5,
+     "grid": 4,
+     "damage": 0.927,
+     "contacts": {
+      "caused": 11,
+      "received": 3,
+      "shared": 4,
+      "hard_caused": 6,
+      "passes": 1,
+      "lap_passes": 0,
+      "clean_overtakes": 0,
+      "overtaken": 2
+     },
+     "tyres": 0.9469,
+     "tyre_laps": [
+      0.1134,
+      0.0757,
+      0.0878,
+      0.0743,
+      0.0822,
+      0.0997,
+      0.1034,
+      0.0997,
+      0.0985,
+      0.1064
+     ],
+     "rating": [
+      1206.4,
+      1208.2
+     ],
+     "track_rating": [
+      1150.7,
+      1152.9
+     ],
+     "sigma": 25.9
+    },
+    {
+     "entrant": 2,
+     "place": 4,
+     "finished": true,
+     "time": 285.9502576316107,
+     "best_lap": 26.875820734861847,
+     "fastest": false,
+     "points": 3,
+     "grid": 1,
+     "damage": 1.0,
+     "contacts": {
+      "caused": 5,
+      "received": 14,
+      "shared": 8,
+      "hard_caused": 3,
+      "passes": 3,
+      "lap_passes": 0,
+      "clean_overtakes": 1,
+      "overtaken": 4
+     },
+     "tyres": 1.0,
+     "tyre_laps": [
+      0.13,
+      0.1159,
+      0.1137,
+      0.0865,
+      0.1049,
+      0.0797,
+      0.101,
+      0.097,
+      0.1047,
+      0.0664
+     ],
+     "rating": [
+      1292.2,
+      1284.6
+     ],
+     "track_rating": [
+      1263.4,
+      1210.0
+     ],
+     "sigma": 46.4
+    },
+    {
+     "entrant": 0,
+     "place": 5,
+     "finished": false,
+     "time": null,
+     "best_lap": 25.379379335942495,
+     "fastest": false,
+     "points": 0,
+     "grid": 5,
+     "damage": 1.0,
+     "contacts": {
+      "caused": 10,
+      "received": 14,
+      "shared": 8,
+      "hard_caused": 9,
+      "passes": 8,
+      "lap_passes": 2,
+      "clean_overtakes": 3,
+      "overtaken": 6
+     },
+     "tyres": 0.7473,
+     "tyre_laps": [
+      0.0962,
+      0.0634,
+      0.0799,
+      0.0767,
+      0.0786,
+      0.0698,
+      0.0604,
+      0.0758,
+      0.1152
+     ],
+     "rating": [
+      1365.0,
+      1351.8
+     ],
+     "track_rating": [
+      1095.8,
+      1059.2
+     ],
+     "sigma": 36.4
+    },
+    {
+     "entrant": 3,
+     "place": 6,
+     "finished": false,
+     "time": null,
+     "best_lap": 26.845908624611383,
+     "fastest": false,
+     "points": 0,
+     "grid": 3,
+     "damage": 1.0,
+     "contacts": {
+      "caused": 9,
+      "received": 7,
+      "shared": 4,
+      "hard_caused": 6,
+      "passes": 1,
+      "lap_passes": 0,
+      "clean_overtakes": 0,
+      "overtaken": 6
+     },
+     "tyres": 0.6505,
+     "tyre_laps": [
+      0.1017,
+      0.0701,
+      0.0779,
+      0.0443,
+      0.0584,
+      0.0739,
+      0.0656,
+      0.0649,
+      0.0688
+     ],
+     "rating": [
+      1148.7,
+      1124.2
+     ],
+     "track_rating": [
+      1000.0,
+      943.7
+     ],
+     "sigma": 109.6
+    }
+   ]
+  },
+  {
+   "track": "national",
+   "order": [
+    3,
+    2,
+    0,
+    1,
+    5,
+    4
+   ],
+   "results": [
+    {
+     "entrant": 3,
+     "place": 1,
+     "finished": true,
+     "time": 129.44119493367032,
+     "best_lap": 12.074788645154797,
+     "fastest": true,
+     "points": 11,
+     "grid": 1,
+     "damage": 0.388,
+     "contacts": {
+      "caused": 1,
+      "received": 6,
+      "shared": 1,
+      "hard_caused": 0,
+      "passes": 7,
+      "lap_passes": 4,
+      "clean_overtakes": 2,
+      "overtaken": 5
+     },
+     "tyres": 0.3097,
+     "tyre_laps": [
+      0.0469,
+      0.0332,
+      0.0179,
+      0.0179,
+      0.0294,
+      0.0304,
+      0.0243,
+      0.0339,
+      0.0297,
+      0.045
+     ],
+     "rating": [
+      1124.2,
+      1245.4
+     ],
+     "track_rating": [
+      1000.0,
+      1615.3
+     ],
+     "sigma": 97.2,
+     "track_record": true
+    },
+    {
+     "entrant": 2,
+     "place": 2,
+     "finished": true,
+     "time": 133.13828222000524,
+     "best_lap": 13.050646721043805,
+     "fastest": false,
+     "points": 7,
+     "grid": 2,
+     "damage": 0.139,
+     "contacts": {
+      "caused": 3,
+      "received": 1,
+      "shared": 0,
+      "hard_caused": 1,
+      "passes": 3,
+      "lap_passes": 0,
+      "clean_overtakes": 1,
+      "overtaken": 3
+     },
+     "tyres": 0.6666,
+     "tyre_laps": [
+      0.0502,
+      0.0689,
+      0.0666,
+      0.0687,
+      0.0688,
+      0.0666,
+      0.0656,
+      0.0705,
+      0.0689,
+      0.0699
+     ],
+     "rating": [
+      1284.6,
+      1293.5
+     ],
+     "track_rating": [
+      1649.9,
+      1613.4
+     ],
+     "sigma": 45.2
+    },
+    {
+     "entrant": 1,
+     "place": 3,
+     "finished": true,
+     "time": 135.74518135146437,
+     "best_lap": 12.645681770592347,
+     "fastest": false,
+     "points": 5,
+     "grid": 4,
+     "damage": 0.3,
+     "contacts": {
+      "caused": 2,
+      "received": 4,
+      "shared": 3,
+      "hard_caused": 1,
+      "passes": 2,
+      "lap_passes": 0,
+      "clean_overtakes": 0,
+      "overtaken": 3
+     },
+     "tyres": 0.3889,
+     "tyre_laps": [
+      0.0555,
+      0.0277,
+      0.0402,
+      0.0356,
+      0.0432,
+      0.0377,
+      0.0331,
+      0.0356,
+      0.0396,
+      0.0389
+     ],
+     "rating": [
+      1265.1,
+      1270.0
+     ],
+     "track_rating": [
+      1354.3,
+      1367.5
+     ],
+     "sigma": 52.3
+    },
+    {
+     "entrant": 5,
+     "place": 4,
+     "finished": true,
+     "time": 138.08913171005554,
+     "best_lap": 13.211029773379352,
+     "fastest": false,
+     "points": 3,
+     "grid": 5,
+     "damage": 0.2,
+     "contacts": {
+      "caused": 2,
+      "received": 1,
+      "shared": 2,
+      "hard_caused": 2,
+      "passes": 1,
+      "lap_passes": 0,
+      "clean_overtakes": 0,
+      "overtaken": 2
+     },
+     "tyres": 0.5648,
+     "tyre_laps": [
+      0.0656,
+      0.0544,
+      0.0536,
+      0.0578,
+      0.0573,
+      0.0617,
+      0.0588,
+      0.0569,
+      0.0476,
+      0.0475
+     ],
+     "rating": [
+      1208.2,
+      1208.7
+     ],
+     "track_rating": [
+      1059.1,
+      1066.2
+     ],
+     "sigma": 25.9
+    },
+    {
+     "entrant": 0,
+     "place": 5,
+     "finished": true,
+     "time": 143.52888558746972,
+     "best_lap": 12.940864866052266,
+     "fastest": false,
+     "points": 2,
+     "grid": 3,
+     "damage": 0.325,
+     "contacts": {
+      "caused": 4,
+      "received": 0,
+      "shared": 2,
+      "hard_caused": 2,
+      "passes": 4,
+      "lap_passes": 0,
+      "clean_overtakes": 1,
+      "overtaken": 5
+     },
+     "tyres": 0.5503,
+     "tyre_laps": [
+      0.0522,
+      0.0559,
+      0.0571,
+      0.0517,
+      0.0592,
+      0.0582,
+      0.045,
+      0.0588,
+      0.0579,
+      0.0521
+     ],
+     "rating": [
+      1351.8,
+      1342.4
+     ],
+     "track_rating": [
+      1360.6,
+      1283.7
+     ],
+     "sigma": 35.9
+    },
+    {
+     "entrant": 4,
+     "place": 6,
+     "finished": true,
+     "time": 147.43811531117413,
+     "best_lap": 13.827687970395523,
+     "fastest": false,
+     "points": 1,
+     "grid": 6,
+     "damage": 0.663,
+     "contacts": {
+      "caused": 2,
+      "received": 2,
+      "shared": 2,
+      "hard_caused": 2,
+      "passes": 3,
+      "lap_passes": 0,
+      "clean_overtakes": 1,
+      "overtaken": 2
+     },
+     "tyres": 0.4835,
+     "tyre_laps": [
+      0.0433,
+      0.0402,
+      0.048,
+      0.0499,
+      0.0507,
+      0.0508,
+      0.0582,
+      0.0396,
+      0.0488,
+      0.0511
+     ],
+     "rating": [
+      1314.8,
+      1297.7
+     ],
+     "track_rating": [
+      1082.4,
+      1022.3
+     ],
+     "sigma": 41.3
+    }
+   ]
+  }
+ ],
+ "done": true,
+ "news": [
+  "THEMSELVES is the champion!"
+ ],
+ "champion": 4
+}
