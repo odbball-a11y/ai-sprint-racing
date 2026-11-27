@@ -18,8 +18,18 @@ If Windows shows "Windows protected your PC", click **More info**, then **Run an
 
 ## Get the newest version
 
-Double-click **Update.bat**. It replaces the game itself and keeps your racers, settings
-and records.
+On the main menu, click **UPDATES** (top right) or press **U**. It checks for a newer
+version, installs it and restarts the game. The main menu also says when one is ready.
+**Update.bat** does the same from outside the game.
+
+An update changes the game only: your racers, their training and history, your settings
+and records are always kept.
+
+## Faster training on an NVIDIA graphics card
+
+Double-click **Play (NVIDIA GPU).bat** instead of Play. The first time it downloads NVIDIA's
+CUDA add-ons (several hundred MB). Training then runs on the graphics card, which is much
+faster. Without an NVIDIA card it still works, training on the processor as usual.
 
 ## Playing
 

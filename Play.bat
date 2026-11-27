@@ -33,6 +33,7 @@ echo.
 echo Ready.
 
 :play
+if "%~1"=="--setup-only" exit /b 0
 ".venv\Scripts\python.exe" -m game %*
 if errorlevel 1 pause
 exit /b 0

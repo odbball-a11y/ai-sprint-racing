@@ -202,6 +202,10 @@ class MainMenu(Screen):
                 self.app.show(ReplayScreen(self.app))
             else:
                 self.app.quit()
+        elif event.key == pygame.K_u and self.updates():      # a downloaded copy: check for updates
+            from .update_screen import UpdateScreen
+            self.app.audio.play("select")
+            self.app.show(UpdateScreen(self.app))
         elif event.key == pygame.K_c:                 # car body style: classic / GT3 / formula (looks only)
             from . import carart
             carart.cycle()
@@ -209,10 +213,23 @@ class MainMenu(Screen):
         elif event.key in BACK:
             self.app.quit()
 
+    @staticmethod
+    def updates() -> bool:
+        """Only a copy downloaded from GitHub updates itself (game/updater.py)."""
+        from . import updater
+        return updater.installed()
+
+    def buttons(self) -> list[tuple]:
+        return [("UPDATES (U)", pygame.K_u)] if self.updates() else []
+
     def draw(self, screen) -> None:
         ui = self.app.ui
         ui.backdrop(screen)
         draw_title(ui, screen)
+        from . import updater
+        if self.updates() and updater.newer(updater.LATEST):
+            ui.text(screen, "small", "A NEW VERSION IS READY: press U to update (your racers are kept)",
+                    C_HUD_ACCENT, WORLD_W - 2, 6.5, "topright")
         from . import carart
         from .stable_screens import draw_chip
         ui.text(screen, "small", f"C  car style: {carart.NAMES[carart.STYLE]}", C_HUD_DIM, 8, 80)

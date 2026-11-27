@@ -2,7 +2,7 @@
  "format": 2,
  "population": 16,
  "elites": 2,
- "seed": 28507,
+ "seed": 7619,
  "tracks": [
   "oval",
   "speedway",
@@ -71,17 +71,17 @@
  "race_bonuses": false,
  "race_weights": {
   "place": [
-   3.24,
-   2.056,
-   0.872,
+   3.4,
+   2.158,
+   0.916,
    0.0
   ],
   "laps": 0.5,
-  "damage": 2.176,
-  "fault": 0.378,
-  "walls": 0.0628,
-  "overtake": 0.196,
-  "passed": 0.14,
+  "damage": 1.776,
+  "fault": 0.2855,
+  "walls": 0.0491,
+  "overtake": 0.2135,
+  "passed": 0.1525,
   "draft": 0.0,
   "bonus_overtake": 0.06,
   "bonus_passed": 0.06,
@@ -104,11 +104,11 @@
   }
  ],
  "car": {
-  "top_speed": 2,
-  "accel": 2,
-  "handling": 4,
-  "braking": 4,
-  "weight": "medium",
+  "top_speed": 3,
+  "accel": 1,
+  "handling": 5,
+  "braking": 3,
+  "weight": "light",
   "balance": 0
  },
  "exam_tracks": null,
@@ -119,7 +119,7 @@
  "style": "balanced",
  "name": null,
  "parent": {
-  "file": "stable/himself/foal.npz"
+  "file": "stable/cry-argentina/foal.npz"
  },
  "inputs": 65,
  "tuning_id": "74efa01b9b203cc6"

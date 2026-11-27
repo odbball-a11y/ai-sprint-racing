@@ -100,16 +100,18 @@
   }
  ],
  "career": {
-  "races": 5,
-  "wins": 2,
-  "podiums": 2,
+  "races": 15,
+  "wins": 4,
+  "podiums": 7,
   "best_laps": {
-   "oval": 10.554,
+   "oval": 10.062,
    "speedway": 11.712,
-   "technical": 26.155,
-   "grandprix": 26.846,
-   "national": 12.075
-  }
+   "technical": 23.835,
+   "grandprix": 23.421,
+   "national": 12.075,
+   "esses": 15.581
+  },
+  "titles": 1
  },
  "breeding": {
   "sire": "himself",

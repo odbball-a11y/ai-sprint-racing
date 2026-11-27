@@ -382,8 +382,11 @@
    "Close relatives: the parents share a parent. Expect little variety."
   ]
  },
- "status": "stud",
+ "status": "dead",
  "retired_at": 591,
  "retired_reason": "after 50 races",
- "breedings": 3
+ "breedings": 5,
+ "died_at": 626,
+ "died": "2026-11-27",
+ "death_cause": "after 5 litters"
 }

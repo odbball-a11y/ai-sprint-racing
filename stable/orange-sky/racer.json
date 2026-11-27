@@ -108,20 +108,33 @@
     "tyre_grip_loss": 0.3,
     "tyre_grip_curve": 3.0,
     "tyre_slide_wear": 3.0
+   },
+   "academy_test": {
+    "score": 0.3672,
+    "modules": {
+     "1": 0.438,
+     "2": 0.625,
+     "3": 0.562,
+     "4": 0.5,
+     "5": 0.125,
+     "6": 0.438,
+     "7": 0.25,
+     "8": 0.0
+    }
    }
   }
  ],
  "career": {
-  "races": 20,
-  "wins": 4,
-  "podiums": 10,
+  "races": 30,
+  "wins": 6,
+  "podiums": 14,
   "best_laps": {
    "oval": 10.443,
-   "speedway": 12.701,
+   "speedway": 12.654,
    "esses": 15.726,
    "technical": 22.803,
-   "grandprix": 25.245,
-   "national": 12.713
+   "grandprix": 24.188,
+   "national": 12.501
   },
   "titles": 1
  },

@@ -161,14 +161,14 @@
   }
  ],
  "career": {
-  "races": 40,
-  "wins": 5,
-  "podiums": 19,
+  "races": 50,
+  "wins": 7,
+  "podiums": 22,
   "best_laps": {
    "speedway": 11.95,
    "esses": 15.064,
-   "technical": 22.211,
-   "grandprix": 23.905,
+   "technical": 22.098,
+   "grandprix": 23.886,
    "national": 13.598,
    "oval": 10.45
   },
@@ -435,5 +435,9 @@
    "Tracks: the family is quickest, against a scripted car, at Esses and least quick at Grand Prix.",
    "Close relatives: the parents share a parent. Expect little variety."
   ]
- }
+ },
+ "status": "stud",
+ "retired_at": 626,
+ "retired_reason": "after 50 races",
+ "breedings": 0
 }

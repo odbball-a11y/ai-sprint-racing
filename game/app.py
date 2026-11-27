@@ -268,6 +268,8 @@ def main(argv=None) -> int:
     from . import carart
     carart.load()
     load_scenery_choice()
+    from . import updater
+    updater.check_in_background()          # a downloaded copy: is there a newer version? (main menu note)
     screen = pygame.display.set_mode((0, 0) if args.fullscreen else WINDOW_SIZE, flags)
     app = App(screen, Audio(enabled=not args.no_sound), workshop=args.workshop)
     if args.track:
