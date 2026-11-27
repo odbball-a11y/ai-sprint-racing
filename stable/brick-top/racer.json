@@ -1,0 +1,455 @@
+{
+ "id": "brick-top",
+ "name": "Brick_Top",
+ "created": "2026-11-13",
+ "aggression": 0.7,
+ "caution": 0.37,
+ "traits": {
+  "top_speed": 3,
+  "accel": 5,
+  "handling": 1,
+  "braking": 3,
+  "weight": "light"
+ },
+ "livery": {
+  "colour": "lime",
+  "trim": "nose",
+  "trim_colour": "orange",
+  "number": 18
+ },
+ "parents": [
+  "xena-brick",
+  "zigzag-brick"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.74,
+   "caution": 0.37,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 20,
+   "aggression": 0.7,
+   "caution": 0.37,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Zephyr Brick",
+     "kind": "file",
+     "file": "stable/zephyr-brick/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Knew_Physics",
+     "kind": "file",
+     "file": "stable/knew-physics/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Rupert_Racer_Jnr",
+     "kind": "file",
+     "file": "stable/rupert-racer-jnr/v2/gen_0020.npz",
+     "traits": {
+      "top_speed": 1,
+      "accel": 1,
+      "handling": 5,
+      "braking": 5,
+      "weight": "medium"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v3",
+   "generations": 20,
+   "aggression": 0.7,
+   "caution": 0.37,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Brick_Physics",
+     "kind": "file",
+     "file": "stable/brick-physics/v5/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Knew_Physics",
+     "kind": "file",
+     "file": "stable/knew-physics/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Knew_Racer",
+     "kind": "file",
+     "file": "stable/knew-racer/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": "grandprix"
+  },
+  {
+   "run": "v4",
+   "generations": 7,
+   "aggression": 0.7,
+   "caution": 0.37,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Brick_Physics",
+     "kind": "file",
+     "file": "stable/brick-physics/v5/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Knew_Physics",
+     "kind": "file",
+     "file": "stable/knew-physics/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Knew_Racer",
+     "kind": "file",
+     "file": "stable/knew-racer/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 25,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {
+   "oval": 10.613,
+   "speedway": 14.027,
+   "esses": 18.9,
+   "technical": 26.513,
+   "grandprix": 28.043
+  }
+ },
+ "breeding": {
+  "sire": "xena-brick",
+  "dam": "zigzag-brick",
+  "criterion": "fastest",
+  "seed": 2524152582,
+  "traits_from": {
+   "top_speed": "sire",
+   "accel": "dam",
+   "handling": "sire",
+   "braking": "dam",
+   "weight": "sire"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "xena-brick",
+   "name": "Xena Brick",
+   "aggression": 0.68,
+   "caution": 0.33,
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 2,
+    "braking": 4,
+    "weight": "light"
+   },
+   "rating": {
+    "rating": 1104.653556305303,
+    "sigma": 65.57301430837265,
+    "races": 20,
+    "peak": 1118.2551490904782,
+    "tracks": {
+     "oval": 1011.0423554601606,
+     "speedway": 934.9585957879468,
+     "esses": 903.0136465591086,
+     "technical": 1339.70039092114,
+     "grandprix": 871.7759756352542
+    }
+   },
+   "races": 20,
+   "wins": 6,
+   "podiums": 11,
+   "best_laps": {
+    "oval": 10.405,
+    "speedway": 12.047,
+    "esses": 14.744,
+    "technical": 21.625,
+    "grandprix": 23.532
+   },
+   "parents": [
+    "mischief-brick",
+    "storm-thunderbolt"
+   ],
+   "pace": 0.9275,
+   "track_pace": {
+    "oval": 0.9285,
+    "speedway": 0.8946,
+    "esses": 0.8429,
+    "technical": 0.9633,
+    "grandprix": 1.0081
+   },
+   "passes": 1.2,
+   "hits": 1.7,
+   "damage": 0.0978
+  },
+  "dam": {
+   "id": "zigzag-brick",
+   "name": "Zigzag Brick",
+   "aggression": 0.56,
+   "caution": 0.35,
+   "traits": {
+    "top_speed": 3,
+    "accel": 5,
+    "handling": 1,
+    "braking": 3,
+    "weight": "medium"
+   },
+   "rating": {
+    "rating": 1181.1072343855833,
+    "sigma": 84.96881779832142,
+    "races": 20,
+    "peak": 1214.3732432379536,
+    "tracks": {
+     "oval": 1203.732326135923,
+     "speedway": 915.8036956466423,
+     "esses": 1003.2664114798156,
+     "technical": 1455.3315230846692,
+     "grandprix": 907.9199972206811
+    }
+   },
+   "races": 20,
+   "wins": 3,
+   "podiums": 15,
+   "best_laps": {
+    "oval": 10.596,
+    "speedway": 12.343,
+    "esses": 14.615,
+    "technical": 21.601,
+    "grandprix": 24.549
+   },
+   "parents": [
+    "ace-thunderbolt",
+    "kestrel-brick"
+   ],
+   "pace": 0.9014,
+   "track_pace": {
+    "oval": 0.9199,
+    "speedway": 0.8828
+   },
+   "passes": 3.0,
+   "hits": 5.1,
+   "damage": 0.2924
+  },
+  "grandparents": {
+   "Xena Brick": [
+    "Mischief Brick",
+    "Storm Thunderbolt"
+   ],
+   "Zigzag Brick": [
+    "Ace Thunderbolt",
+    "Kestrel Brick"
+   ]
+  },
+  "litter": 20,
+  "shortlist": 5,
+  "criterion": "fastest",
+  "criterion_text": "Fastest pace over the five tracks after its mini-camp",
+  "target_pace": 0.9144,
+  "candidates": [
+   {
+    "foal": 4,
+    "trial_rank": 1,
+    "trial_score": 2.273,
+    "pace": 0.9569,
+    "gens_to_target": null,
+    "race_place": 1.2,
+    "passes": 5.2,
+    "hits": 8.9,
+    "damage": 0.285,
+    "run": "cand_03",
+    "chosen": false
+   },
+   {
+    "foal": 11,
+    "trial_rank": 2,
+    "trial_score": 2.128,
+    "pace": 0.9248,
+    "gens_to_target": null,
+    "race_place": 2.8,
+    "passes": 1.2,
+    "hits": 0.9,
+    "damage": 0.196,
+    "run": "cand_10",
+    "chosen": true
+   },
+   {
+    "foal": 18,
+    "trial_rank": 3,
+    "trial_score": 1.767,
+    "pace": 1.0114,
+    "gens_to_target": null,
+    "race_place": 2.2,
+    "passes": 3.2,
+    "hits": 4.0,
+    "damage": 0.38,
+    "run": "cand_17",
+    "chosen": false
+   },
+   {
+    "foal": 20,
+    "trial_rank": 4,
+    "trial_score": 1.392,
+    "pace": 0.964,
+    "gens_to_target": null,
+    "race_place": 2.2,
+    "passes": 2.8,
+    "hits": 5.4,
+    "damage": 0.314,
+    "run": "cand_19",
+    "chosen": false
+   },
+   {
+    "foal": 14,
+    "trial_rank": 5,
+    "trial_score": 1.334,
+    "pace": 0.9571,
+    "gens_to_target": null,
+    "race_place": 3.4,
+    "passes": 0.6,
+    "hits": 0.9,
+    "damage": 0.177,
+    "run": "cand_13",
+    "chosen": false
+   }
+  ],
+  "winner": {
+   "foal": 11,
+   "trial_rank": 2,
+   "trial_score": 2.128,
+   "pace": 0.9248,
+   "gens_to_target": null,
+   "race_place": 2.8,
+   "passes": 1.2,
+   "hits": 0.9,
+   "damage": 0.196,
+   "run": "cand_10",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.74,
+   "caution": 0.37
+  },
+  "traits": {
+   "top_speed": 3,
+   "accel": 5,
+   "handling": 1,
+   "braking": 3,
+   "weight": "light"
+  },
+  "traits_from": {
+   "top_speed": "sire",
+   "accel": "dam",
+   "handling": "sire",
+   "braking": "dam",
+   "weight": "sire"
+  },
+  "livery": {
+   "colour": "lime",
+   "trim": "nose",
+   "trim_colour": "orange",
+   "number": 18
+  },
+  "expectations": [
+   "Pace: its parents are 7% quicker than scripted and 10% quicker than scripted; expect similar speed.",
+   "Style: likely an attacker. Expect passes, and some knocks.",
+   "Overtaking: both sides of the family pass well in traffic.",
+   "Car: strongest at acceleration; should suit Grand Prix and Technical.",
+   "Car: light. Quick to accelerate and stop, but easily pushed around.",
+   "Winning stock: its parents have 9 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Esses and least quick at Grand Prix."
+  ]
+ },
+ "status": "dead",
+ "retired_at": 421,
+ "retired_reason": "retired early",
+ "breedings": 0,
+ "died_at": 461,
+ "died": "2026-11-23",
+ "death_cause": "of old age"
+}

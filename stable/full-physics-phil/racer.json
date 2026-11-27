@@ -1,0 +1,1951 @@
+{
+ "id": "full-physics-phil",
+ "name": "Full Physics Phil",
+ "created": "2026-11-14",
+ "aggression": 0.81,
+ "caution": 0.32,
+ "traits": {
+  "top_speed": 2,
+  "accel": 3,
+  "handling": 5,
+  "braking": 2,
+  "weight": "light",
+  "balance": 0,
+  "brakes": "no-abs"
+ },
+ "livery": {
+  "colour": "white",
+  "trim": "wing",
+  "trim_colour": "yellow",
+  "number": 99
+ },
+ "parents": [
+  "knew-chemistry"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 20,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Brick_Physics",
+     "kind": "file",
+     "file": "stable/brick-physics/v5/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v2/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v2/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v3",
+   "generations": 20,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v2/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v2/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v4",
+   "generations": 7,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v5",
+   "generations": 10,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v6",
+   "generations": 10,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v7",
+   "generations": 10,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v8",
+   "generations": 10,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v9",
+   "generations": 20,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "traffic_pace",
+      "label": "pace with slower cars ahead v alone",
+      "area": "overtaking",
+      "unit": "x",
+      "value": 0.7686,
+      "percentile": 0.04,
+      "noise": 0.0249
+     },
+     {
+      "key": "pace",
+      "label": "lap pace v the scripted car (same car)",
+      "area": "pace",
+      "unit": "x",
+      "value": 1.0377,
+      "percentile": 0.19,
+      "noise": 0.0069
+     },
+     {
+      "key": "solo_damage",
+      "label": "damage alone",
+      "area": "mistakes",
+      "unit": "%",
+      "value": 0.0933,
+      "percentile": 0.3,
+      "noise": 0.0063
+     },
+     {
+      "key": "walls_per_min",
+      "label": "barrier hits per minute alone",
+      "area": "mistakes",
+      "unit": "",
+      "value": 1.326,
+      "percentile": 0.34,
+      "noise": 0.1129
+     }
+    ],
+    "stages": {
+     "control-2": 0.0431,
+     "control-3": 0.188,
+     "control-4": 0.0431,
+     "grip-1": 0.1448,
+     "grip-2": 0.0431,
+     "grip-3": 0.0431,
+     "grip-4": 0.188,
+     "racecraft-1": 0.1022,
+     "racecraft-3": 0.1022,
+     "racecraft-4": 0.1022
+    },
+    "scouted": "2026-11-19 02:11",
+    "before": {
+     "traffic_pace": 0.7686,
+     "pace": 1.0377,
+     "solo_damage": 0.0933,
+     "walls_per_min": 1.326
+    },
+    "ctx": {
+     "laps": {
+      "oval": 11.249,
+      "speedway": 14.814,
+      "esses": 18.133,
+      "technical": 24.903,
+      "grandprix": 26.8
+     },
+     "scripted": {
+      "oval": 11.188,
+      "speedway": 13.648,
+      "esses": 16.705,
+      "technical": 21.736,
+      "grandprix": 23.322
+     }
+    },
+    "after": {
+     "traffic_pace": {
+      "before": 0.7686,
+      "after": 0.932,
+      "percentile": 0.48,
+      "verdict": "better"
+     },
+     "pace": {
+      "before": 1.0377,
+      "after": 1.0033,
+      "percentile": 0.4,
+      "verdict": "better"
+     },
+     "solo_damage": {
+      "before": 0.0933,
+      "after": 0.0424,
+      "percentile": 0.64,
+      "verdict": "better"
+     },
+     "walls_per_min": {
+      "before": 1.326,
+      "after": 0.7577,
+      "percentile": 0.72,
+      "verdict": "better"
+     }
+    }
+   },
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v10",
+   "generations": 20,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "race_place",
+      "label": "place in a six-car race with the house rivals",
+      "area": "racing",
+      "unit": "",
+      "value": 4.7,
+      "percentile": 0.07,
+      "noise": 0.4305
+     },
+     {
+      "key": "unseen_pace",
+      "label": "lap pace at National (never trained there)",
+      "area": "unseen",
+      "unit": "x",
+      "value": 1.0126,
+      "percentile": 0.12,
+      "noise": 0.007
+     },
+     {
+      "key": "pace",
+      "label": "lap pace v the scripted car (same car)",
+      "area": "pace",
+      "unit": "x",
+      "value": 1.0033,
+      "percentile": 0.4,
+      "noise": 0.0069
+     }
+    ],
+    "stages": {
+     "control-2": 0.0415,
+     "control-3": 0.0415,
+     "control-4": 0.2241,
+     "grip-2": 0.0415,
+     "grip-3": 0.0415,
+     "grip-4": 0.2241,
+     "racecraft-10": 0.1929,
+     "racecraft-8": 0.1929
+    },
+    "scouted": "2026-11-19 02:28",
+    "before": {
+     "race_place": 4.7,
+     "unseen_pace": 1.0126,
+     "pace": 1.0033
+    },
+    "ctx": {
+     "laps": {
+      "oval": 11.188,
+      "speedway": 13.255,
+      "esses": 16.243,
+      "technical": 23.703,
+      "grandprix": 26.199
+     },
+     "scripted": {
+      "oval": 11.188,
+      "speedway": 13.648,
+      "esses": 16.705,
+      "technical": 21.736,
+      "grandprix": 23.322
+     }
+    },
+    "after": {
+     "race_place": {
+      "before": 4.7,
+      "after": 4.7,
+      "percentile": 0.07,
+      "verdict": "no clear change"
+     },
+     "unseen_pace": {
+      "before": 1.0126,
+      "after": 0.9268,
+      "percentile": 0.67,
+      "verdict": "better"
+     },
+     "pace": {
+      "before": 1.0033,
+      "after": 1.0077,
+      "percentile": 0.37,
+      "verdict": "no clear change"
+     }
+    }
+   },
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v11",
+   "generations": 20,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "race_place",
+      "label": "place in a six-car race with the house rivals",
+      "area": "racing",
+      "unit": "",
+      "value": 4.7,
+      "percentile": 0.07,
+      "noise": 0.4388
+     },
+     {
+      "key": "pass_share",
+      "label": "share of slower cars passed cleanly",
+      "area": "overtaking",
+      "unit": "%",
+      "value": 0.0,
+      "percentile": 0.1,
+      "noise": 0.0853
+     },
+     {
+      "key": "offtrack",
+      "label": "time off the tarmac",
+      "area": "consistency",
+      "unit": "%",
+      "value": 0.1449,
+      "percentile": 0.12,
+      "noise": 0.0099
+     },
+     {
+      "key": "walls_per_min",
+      "label": "barrier hits per minute alone",
+      "area": "mistakes",
+      "unit": "",
+      "value": 1.6418,
+      "percentile": 0.21,
+      "noise": 0.1221
+     }
+    ],
+    "stages": {
+     "control-1": 0.0629,
+     "control-2": 0.0629,
+     "control-3": 0.1381,
+     "control-4": 0.0629,
+     "grip-1": 0.0752,
+     "grip-4": 0.0752,
+     "racecraft-1": 0.0429,
+     "racecraft-10": 0.1329,
+     "racecraft-3": 0.0429,
+     "racecraft-4": 0.0429,
+     "racecraft-5": 0.0429,
+     "racecraft-6": 0.0429,
+     "racecraft-8": 0.1757
+    },
+    "scouted": "2026-11-19 02:49",
+    "before": {
+     "race_place": 4.7,
+     "pass_share": 0.0,
+     "offtrack": 0.1449,
+     "walls_per_min": 1.6418
+    },
+    "ctx": {
+     "laps": {
+      "oval": 10.901,
+      "speedway": 13.11,
+      "esses": 17.713,
+      "technical": 23.996,
+      "grandprix": 27.492
+     },
+     "scripted": {
+      "oval": 11.188,
+      "speedway": 13.648,
+      "esses": 16.705,
+      "technical": 21.736,
+      "grandprix": 23.322
+     }
+    },
+    "after": {
+     "race_place": {
+      "before": 4.7,
+      "after": 4.3,
+      "percentile": 0.17,
+      "verdict": "no clear change"
+     },
+     "pass_share": {
+      "before": 0.0,
+      "after": 0.05,
+      "percentile": 0.23,
+      "verdict": "no clear change"
+     },
+     "offtrack": {
+      "before": 0.1449,
+      "after": 0.0231,
+      "percentile": 0.81,
+      "verdict": "better"
+     },
+     "walls_per_min": {
+      "before": 1.6418,
+      "after": 1.7049,
+      "percentile": 0.18,
+      "verdict": "no clear change"
+     }
+    }
+   },
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v12",
+   "generations": 20,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "traffic_pace",
+      "label": "pace with slower cars ahead v alone",
+      "area": "overtaking",
+      "unit": "x",
+      "value": 0.8059,
+      "percentile": 0.1,
+      "noise": 0.0248
+     },
+     {
+      "key": "unseen_pace",
+      "label": "lap pace at National (never trained there)",
+      "area": "unseen",
+      "unit": "x",
+      "value": 1.0185,
+      "percentile": 0.12,
+      "noise": 0.0071
+     },
+     {
+      "key": "walls_per_min",
+      "label": "barrier hits per minute alone",
+      "area": "mistakes",
+      "unit": "",
+      "value": 1.7049,
+      "percentile": 0.18,
+      "noise": 0.1156
+     },
+     {
+      "key": "solo_damage",
+      "label": "damage alone",
+      "area": "mistakes",
+      "unit": "%",
+      "value": 0.1144,
+      "percentile": 0.22,
+      "noise": 0.0064
+     }
+    ],
+    "stages": {
+     "control-3": 0.1578,
+     "control-4": 0.1302,
+     "grip-1": 0.1578,
+     "grip-4": 0.288,
+     "racecraft-1": 0.0888,
+     "racecraft-3": 0.0888,
+     "racecraft-4": 0.0888
+    },
+    "scouted": "2026-11-19 07:30",
+    "before": {
+     "traffic_pace": 0.8059,
+     "unseen_pace": 1.0185,
+     "walls_per_min": 1.7049,
+     "solo_damage": 0.1144
+    },
+    "ctx": {
+     "laps": {
+      "oval": 12.007,
+      "speedway": 13.202,
+      "esses": 16.251,
+      "technical": 24.022,
+      "grandprix": 30.774
+     },
+     "scripted": {
+      "oval": 11.188,
+      "speedway": 13.648,
+      "esses": 16.705,
+      "technical": 21.736,
+      "grandprix": 23.322
+     }
+    },
+    "after": {
+     "traffic_pace": {
+      "before": 0.8059,
+      "after": 0.9193,
+      "percentile": 0.4,
+      "verdict": "better"
+     },
+     "unseen_pace": {
+      "before": 1.0185,
+      "after": 0.9441,
+      "percentile": 0.55,
+      "verdict": "better"
+     },
+     "walls_per_min": {
+      "before": 1.7049,
+      "after": 1.5155,
+      "percentile": 0.22,
+      "verdict": "no clear change"
+     },
+     "solo_damage": {
+      "before": 0.1144,
+      "after": 0.0789,
+      "percentile": 0.37,
+      "verdict": "better"
+     }
+    }
+   },
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v13",
+   "generations": 20,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "walls_per_min",
+      "label": "barrier hits per minute alone",
+      "area": "mistakes",
+      "unit": "",
+      "value": 1.5155,
+      "percentile": 0.22,
+      "noise": 0.1143
+     },
+     {
+      "key": "pace",
+      "label": "lap pace v the scripted car (same car)",
+      "area": "pace",
+      "unit": "x",
+      "value": 1.0318,
+      "percentile": 0.24,
+      "noise": 0.0069
+     },
+     {
+      "key": "lap_spread",
+      "label": "lap-time spread",
+      "area": "consistency",
+      "unit": "%",
+      "value": 0.0355,
+      "percentile": 0.24,
+      "noise": 0.0064
+     },
+     {
+      "key": "solo_damage",
+      "label": "damage alone",
+      "area": "mistakes",
+      "unit": "%",
+      "value": 0.0789,
+      "percentile": 0.37,
+      "noise": 0.0065
+     }
+    ],
+    "stages": {
+     "control-2": 0.1297,
+     "control-3": 0.2036,
+     "control-4": 0.1297,
+     "grip-1": 0.1604,
+     "grip-2": 0.0432,
+     "grip-3": 0.0432,
+     "grip-4": 0.2901
+    },
+    "scouted": "2026-11-19 07:45",
+    "before": {
+     "walls_per_min": 1.5155,
+     "pace": 1.0318,
+     "lap_spread": 0.0355,
+     "solo_damage": 0.0789
+    },
+    "ctx": {
+     "laps": {
+      "oval": 11.294,
+      "speedway": 13.393,
+      "esses": 17.573,
+      "technical": 22.931,
+      "grandprix": 26.71
+     },
+     "scripted": {
+      "oval": 11.188,
+      "speedway": 13.648,
+      "esses": 16.705,
+      "technical": 21.736,
+      "grandprix": 23.322
+     }
+    },
+    "after": {
+     "walls_per_min": {
+      "before": 1.5155,
+      "after": 1.8944,
+      "percentile": 0.13,
+      "verdict": "worse"
+     },
+     "pace": {
+      "before": 1.0318,
+      "after": 1.0017,
+      "percentile": 0.43,
+      "verdict": "better"
+     },
+     "lap_spread": {
+      "before": 0.0355,
+      "after": 0.0683,
+      "percentile": 0.01,
+      "verdict": "worse"
+     },
+     "solo_damage": {
+      "before": 0.0789,
+      "after": 0.1055,
+      "percentile": 0.25,
+      "verdict": "worse"
+     }
+    }
+   },
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v14",
+   "generations": 20,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "lap_spread",
+      "label": "lap-time spread",
+      "area": "consistency",
+      "unit": "%",
+      "value": 0.0683,
+      "percentile": 0.01,
+      "noise": 0.006
+     },
+     {
+      "key": "traffic_damage",
+      "label": "damage in traffic",
+      "area": "awareness",
+      "unit": "%",
+      "value": 0.3237,
+      "percentile": 0.07,
+      "noise": 0.0454
+     },
+     {
+      "key": "walls_per_min",
+      "label": "barrier hits per minute alone",
+      "area": "mistakes",
+      "unit": "",
+      "value": 1.8944,
+      "percentile": 0.13,
+      "noise": 0.1221
+     },
+     {
+      "key": "solo_damage",
+      "label": "damage alone",
+      "area": "mistakes",
+      "unit": "%",
+      "value": 0.1055,
+      "percentile": 0.25,
+      "noise": 0.0068
+     }
+    ],
+    "stages": {
+     "control-2": 0.0932,
+     "control-3": 0.1525,
+     "control-4": 0.0932,
+     "grip-1": 0.1525,
+     "grip-4": 0.2458,
+     "racecraft-1": 0.0876,
+     "racecraft-2": 0.0876,
+     "racecraft-8": 0.0876
+    },
+    "scouted": "2026-11-19 07:59",
+    "before": {
+     "lap_spread": 0.0683,
+     "traffic_damage": 0.3237,
+     "walls_per_min": 1.8944,
+     "solo_damage": 0.1055
+    },
+    "ctx": {
+     "laps": {
+      "oval": 10.722,
+      "speedway": 13.858,
+      "esses": 16.669,
+      "technical": 23.399,
+      "grandprix": 25.111
+     },
+     "scripted": {
+      "oval": 11.188,
+      "speedway": 13.648,
+      "esses": 16.705,
+      "technical": 21.736,
+      "grandprix": 23.322
+     }
+    },
+    "after": {
+     "lap_spread": {
+      "before": 0.0683,
+      "after": 0.0308,
+      "percentile": 0.31,
+      "verdict": "better"
+     },
+     "traffic_damage": {
+      "before": 0.3237,
+      "after": 0.2505,
+      "percentile": 0.37,
+      "verdict": "no clear change"
+     },
+     "walls_per_min": {
+      "before": 1.8944,
+      "after": 1.1997,
+      "percentile": 0.41,
+      "verdict": "better"
+     },
+     "solo_damage": {
+      "before": 0.1055,
+      "after": 0.061,
+      "percentile": 0.46,
+      "verdict": "better"
+     }
+    }
+   },
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v15",
+   "generations": 20,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "traffic_pace",
+      "label": "pace with slower cars ahead v alone",
+      "area": "overtaking",
+      "unit": "x",
+      "value": 0.8575,
+      "percentile": 0.21,
+      "noise": 0.0246
+     },
+     {
+      "key": "unseen_pace",
+      "label": "lap pace at National (never trained there)",
+      "area": "unseen",
+      "unit": "x",
+      "value": 0.973,
+      "percentile": 0.32,
+      "noise": 0.0071
+     }
+    ],
+    "stages": {
+     "control-4": 0.2313,
+     "grip-4": 0.2313,
+     "racecraft-1": 0.1791,
+     "racecraft-3": 0.1791,
+     "racecraft-4": 0.1791
+    },
+    "scouted": "2026-11-19 08:32",
+    "before": {
+     "traffic_pace": 0.8575,
+     "unseen_pace": 0.973
+    },
+    "ctx": {
+     "laps": {
+      "oval": 11.715,
+      "speedway": 13.683,
+      "esses": 16.893,
+      "technical": 22.231,
+      "grandprix": 24.253
+     },
+     "scripted": {
+      "oval": 11.188,
+      "speedway": 13.648,
+      "esses": 16.705,
+      "technical": 21.736,
+      "grandprix": 23.322
+     }
+    },
+    "after": {
+     "traffic_pace": {
+      "before": 0.8575,
+      "after": 0.894,
+      "percentile": 0.3,
+      "verdict": "no clear change"
+     },
+     "unseen_pace": {
+      "before": 0.973,
+      "after": 0.9641,
+      "percentile": 0.38,
+      "verdict": "no clear change"
+     }
+    }
+   },
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v16",
+   "generations": 20,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "traffic_pace",
+      "label": "pace with slower cars ahead v alone",
+      "area": "overtaking",
+      "unit": "x",
+      "value": 0.894,
+      "percentile": 0.3,
+      "noise": 0.0249
+     },
+     {
+      "key": "pace",
+      "label": "lap pace v the scripted car (same car)",
+      "area": "pace",
+      "unit": "x",
+      "value": 1.0129,
+      "percentile": 0.36,
+      "noise": 0.0069
+     },
+     {
+      "key": "unseen_pace",
+      "label": "lap pace at National (never trained there)",
+      "area": "unseen",
+      "unit": "x",
+      "value": 0.9641,
+      "percentile": 0.38,
+      "noise": 0.007
+     }
+    ],
+    "stages": {
+     "control-2": 0.0544,
+     "control-3": 0.0544,
+     "control-4": 0.2126,
+     "grip-2": 0.0544,
+     "grip-3": 0.0544,
+     "grip-4": 0.2126,
+     "racecraft-1": 0.119,
+     "racecraft-3": 0.119,
+     "racecraft-4": 0.119
+    },
+    "scouted": "2026-11-19 08:49",
+    "before": {
+     "traffic_pace": 0.894,
+     "pace": 1.0129,
+     "unseen_pace": 0.9641
+    },
+    "ctx": {
+     "laps": {
+      "oval": 10.735,
+      "speedway": 13.87,
+      "esses": 18.0,
+      "technical": 22.767,
+      "grandprix": 24.841
+     },
+     "scripted": {
+      "oval": 11.188,
+      "speedway": 13.648,
+      "esses": 16.705,
+      "technical": 21.736,
+      "grandprix": 23.322
+     }
+    },
+    "after": {
+     "traffic_pace": {
+      "before": 0.894,
+      "after": 0.8737,
+      "percentile": 0.24,
+      "verdict": "no clear change"
+     },
+     "pace": {
+      "before": 1.0129,
+      "after": 1.0009,
+      "percentile": 0.43,
+      "verdict": "no clear change"
+     },
+     "unseen_pace": {
+      "before": 0.9641,
+      "after": 0.9579,
+      "percentile": 0.41,
+      "verdict": "no clear change"
+     }
+    }
+   },
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v17",
+   "generations": 20,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "traffic_pace",
+      "label": "pace with slower cars ahead v alone",
+      "area": "overtaking",
+      "unit": "x",
+      "value": 0.8737,
+      "percentile": 0.24,
+      "noise": 0.0245
+     },
+     {
+      "key": "unseen_pace",
+      "label": "lap pace at National (never trained there)",
+      "area": "unseen",
+      "unit": "x",
+      "value": 0.9579,
+      "percentile": 0.41,
+      "noise": 0.0072
+     },
+     {
+      "key": "pace",
+      "label": "lap pace v the scripted car (same car)",
+      "area": "pace",
+      "unit": "x",
+      "value": 1.0009,
+      "percentile": 0.43,
+      "noise": 0.0069
+     }
+    ],
+    "stages": {
+     "control-2": 0.0495,
+     "control-3": 0.0495,
+     "control-4": 0.2031,
+     "grip-2": 0.0495,
+     "grip-3": 0.0495,
+     "grip-4": 0.2031,
+     "racecraft-1": 0.1319,
+     "racecraft-3": 0.1319,
+     "racecraft-4": 0.1319
+    },
+    "scouted": "2026-11-19 09:10",
+    "before": {
+     "traffic_pace": 0.8737,
+     "unseen_pace": 0.9579,
+     "pace": 1.0009
+    },
+    "ctx": {
+     "laps": {
+      "oval": 11.041,
+      "speedway": 13.388,
+      "esses": 16.976,
+      "technical": 22.628,
+      "grandprix": 24.678
+     },
+     "scripted": {
+      "oval": 11.188,
+      "speedway": 13.648,
+      "esses": 16.705,
+      "technical": 21.736,
+      "grandprix": 23.322
+     }
+    },
+    "after": {
+     "traffic_pace": {
+      "before": 0.8737,
+      "after": 0.9502,
+      "percentile": 0.61,
+      "verdict": "better"
+     },
+     "unseen_pace": {
+      "before": 0.9579,
+      "after": 1.0012,
+      "percentile": 0.15,
+      "verdict": "worse"
+     },
+     "pace": {
+      "before": 1.0009,
+      "after": 1.0549,
+      "percentile": 0.18,
+      "verdict": "worse"
+     }
+    }
+   },
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v18",
+   "generations": 10,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself at the start of the block",
+     "kind": "file",
+     "file": "stable/full-physics-phil/v14/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light",
+      "balance": 0,
+      "brakes": "no-abs"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "derby": {
+    "seconds": 120.0,
+    "races_per_track": 1,
+    "field": 10
+   },
+   "start_file": "stable/full-physics-phil/v14/gen_0020.npz",
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v19",
+   "generations": 10,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself at the start of the block",
+     "kind": "file",
+     "file": "stable/full-physics-phil/v14/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light",
+      "balance": 0,
+      "brakes": "no-abs"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "derby": {
+    "seconds": 120.0,
+    "races_per_track": 1,
+    "field": 10
+   },
+   "start_file": "stable/full-physics-phil/v14/gen_0020.npz",
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v20",
+   "generations": 10,
+   "aggression": 0.81,
+   "caution": 0.32,
+   "partners": [
+    {
+     "name": "Itself at the start of the block",
+     "kind": "file",
+     "file": "stable/full-physics-phil/v14/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light",
+      "balance": 0,
+      "brakes": "no-abs"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "derby": {
+    "seconds": 120.0,
+    "races_per_track": 1,
+    "field": 10
+   },
+   "start_file": "stable/full-physics-phil/v14/gen_0020.npz",
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  }
+ ],
+ "career": {
+  "races": 15,
+  "wins": 2,
+  "podiums": 3,
+  "best_laps": {
+   "oval": 10.382,
+   "speedway": 13.581,
+   "esses": 17.81,
+   "technical": 24.171,
+   "national": 14.137,
+   "grandprix": 26.657
+  }
+ },
+ "hands": {
+  "delay": 0.1,
+  "steer_rate": 5.0,
+  "pedal_rate": 12.0,
+  "limits": true
+ },
+ "status": "dead",
+ "retired_at": 506,
+ "retired_reason": "retired early",
+ "breedings": 0,
+ "died_at": 546,
+ "died": "2026-11-27",
+ "death_cause": "of old age"
+}

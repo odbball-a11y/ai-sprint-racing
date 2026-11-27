@@ -1,0 +1,340 @@
+{
+ "id": "zephyr-brick",
+ "name": "Zephyr Brick",
+ "created": "2026-11-12",
+ "aggression": 0.55,
+ "caution": 0.42,
+ "traits": {
+  "top_speed": 2,
+  "accel": 4,
+  "handling": 3,
+  "braking": 3,
+  "weight": "heavy"
+ },
+ "livery": {
+  "colour": "lime",
+  "trim": "band",
+  "trim_colour": "yellow",
+  "number": 18
+ },
+ "parents": [
+  "barnaby-brick",
+  "sally-slipstream"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.55,
+   "caution": 0.42,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 8,
+   "aggression": 0.55,
+   "caution": 0.42,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v3",
+   "generations": 10,
+   "aggression": 0.55,
+   "caution": 0.42,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Tilly Thunderbolt",
+     "kind": "file",
+     "file": "stable/tilly-thunderbolt/v2/gen_0010.npz",
+     "traits": {
+      "top_speed": 5,
+      "accel": 4,
+      "handling": 2,
+      "braking": 1,
+      "weight": "light"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 9,
+  "podiums": 18,
+  "best_laps": {
+   "oval": 10.215,
+   "speedway": 12.031,
+   "esses": 14.091,
+   "technical": 22.218,
+   "grandprix": 21.755
+  },
+  "titles": 3
+ },
+ "breeding": {
+  "sire": "barnaby-brick",
+  "dam": "sally-slipstream",
+  "criterion": "learner",
+  "seed": 3243304247,
+  "traits_from": {
+   "top_speed": "sire",
+   "accel": "dam",
+   "handling": "sire",
+   "braking": "dam",
+   "weight": "sire"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "barnaby-brick",
+   "name": "Barnaby Brick",
+   "aggression": 0.6,
+   "caution": 0.4,
+   "traits": {
+    "top_speed": 3,
+    "accel": 2,
+    "handling": 3,
+    "braking": 4,
+    "weight": "heavy"
+   },
+   "rating": {
+    "rating": 1099.8832940205616,
+    "sigma": 55.557604705432205,
+    "races": 20,
+    "peak": 1328.267238625241,
+    "tracks": {
+     "oval": 1053.0059326776081,
+     "speedway": 1141.6731837340897,
+     "esses": 1137.4406482986233,
+     "technical": 1025.5061657432866,
+     "grandprix": 1011.0308999480998
+    }
+   },
+   "races": 20,
+   "wins": 5,
+   "podiums": 16,
+   "best_laps": {
+    "oval": 10.68,
+    "speedway": 12.413,
+    "esses": 13.828,
+    "technical": 21.842,
+    "grandprix": 21.94
+   },
+   "parents": [],
+   "pace": 0.9118,
+   "track_pace": {
+    "oval": 0.9413,
+    "speedway": 0.8921,
+    "esses": 0.8208,
+    "technical": 0.9864,
+    "grandprix": 0.9186
+   },
+   "passes": 2.0,
+   "hits": 2.9,
+   "damage": 0.16960000000000003
+  },
+  "dam": {
+   "id": "sally-slipstream",
+   "name": "Sally Slipstream",
+   "aggression": 0.5,
+   "caution": 0.5,
+   "traits": {
+    "top_speed": 4,
+    "accel": 2,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   },
+   "rating": {
+    "rating": 1093.6621542397593,
+    "sigma": 55.62449010081718,
+    "races": 20,
+    "peak": 1255.2243874622732,
+    "tracks": {
+     "oval": 1034.1271223919327,
+     "speedway": 800.9374365018836,
+     "esses": 1047.2747657272694,
+     "technical": 1028.2747774132556,
+     "grandprix": 1172.2104680888729
+    }
+   },
+   "races": 20,
+   "wins": 4,
+   "podiums": 16,
+   "best_laps": {
+    "oval": 10.364,
+    "speedway": 12.508,
+    "esses": 14.169,
+    "technical": 21.819,
+    "grandprix": 22.267
+   },
+   "parents": [],
+   "pace": 0.9461,
+   "track_pace": {
+    "oval": 0.9171,
+    "speedway": 0.9276,
+    "esses": 0.8959,
+    "technical": 1.0195,
+    "grandprix": 0.9703
+   },
+   "passes": 0.0,
+   "hits": 0.0,
+   "damage": 0.012
+  },
+  "grandparents": {
+   "Barnaby Brick": [],
+   "Sally Slipstream": []
+  },
+  "litter": 20,
+  "shortlist": 5,
+  "criterion": "learner",
+  "criterion_text": "Quickest learner: fewest generations to match its parents' pace",
+  "target_pace": 0.929,
+  "candidates": [
+   {
+    "foal": 18,
+    "trial_rank": 1,
+    "trial_score": 2.508,
+    "pace": 0.915,
+    "gens_to_target": 2,
+    "race_place": 2.8,
+    "passes": 1.4,
+    "hits": 1.1,
+    "damage": 0.074,
+    "run": "cand_17",
+    "chosen": false
+   },
+   {
+    "foal": 19,
+    "trial_rank": 2,
+    "trial_score": 2.227,
+    "pace": 0.9226,
+    "gens_to_target": 2,
+    "race_place": 1.6,
+    "passes": 3.4,
+    "hits": 3.6,
+    "damage": 0.188,
+    "run": "cand_18",
+    "chosen": false
+   },
+   {
+    "foal": 14,
+    "trial_rank": 3,
+    "trial_score": 2.097,
+    "pace": 0.9181,
+    "gens_to_target": 1,
+    "race_place": 1.0,
+    "passes": 3.8,
+    "hits": 5.2,
+    "damage": 0.246,
+    "run": "cand_13",
+    "chosen": false
+   },
+   {
+    "foal": 12,
+    "trial_rank": 4,
+    "trial_score": 2.078,
+    "pace": 0.9325,
+    "gens_to_target": null,
+    "race_place": 2.8,
+    "passes": 1.6,
+    "hits": 2.4,
+    "damage": 0.207,
+    "run": "cand_11",
+    "chosen": false
+   },
+   {
+    "foal": 15,
+    "trial_rank": 5,
+    "trial_score": 2.037,
+    "pace": 0.91,
+    "gens_to_target": 1,
+    "race_place": 1.0,
+    "passes": 3.6,
+    "hits": 3.3,
+    "damage": 0.229,
+    "run": "cand_14",
+    "chosen": true
+   }
+  ],
+  "winner": {
+   "foal": 15,
+   "trial_rank": 5,
+   "trial_score": 2.037,
+   "pace": 0.91,
+   "gens_to_target": 1,
+   "race_place": 1.0,
+   "passes": 3.6,
+   "hits": 3.3,
+   "damage": 0.229,
+   "run": "cand_14",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.55,
+   "caution": 0.42
+  },
+  "traits": {
+   "top_speed": 2,
+   "accel": 4,
+   "handling": 3,
+   "braking": 3,
+   "weight": "heavy"
+  },
+  "traits_from": {
+   "top_speed": "sire",
+   "accel": "dam",
+   "handling": "sire",
+   "braking": "dam",
+   "weight": "sire"
+  },
+  "livery": {
+   "colour": "lime",
+   "trim": "band",
+   "trim_colour": "yellow",
+   "number": 18
+  },
+  "expectations": [
+   "Pace: its parents are 9% quicker than scripted and 5% quicker than scripted; expect similar speed.",
+   "Style: balanced; no strong leaning either way.",
+   "Car: strongest at acceleration; should suit Grand Prix and Technical.",
+   "Car: heavy. Wins shoving matches, slower to accelerate and stop.",
+   "Winning stock: its parents have 9 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Esses and least quick at Technical."
+  ]
+ },
+ "status": "dead",
+ "retired_at": 80,
+ "retired_reason": "after 20 races",
+ "breedings": 4,
+ "died_at": 120,
+ "died": "2026-11-13",
+ "death_cause": "of old age"
+}

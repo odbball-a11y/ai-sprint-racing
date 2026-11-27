@@ -1,0 +1,411 @@
+{
+ "id": "sparks-velvet",
+ "name": "Sparks Velvet",
+ "created": "2026-11-13",
+ "aggression": 0.31,
+ "caution": 0.45,
+ "traits": {
+  "top_speed": 5,
+  "accel": 1,
+  "handling": 3,
+  "braking": 3,
+  "weight": "heavy"
+ },
+ "livery": {
+  "colour": "purple",
+  "trim": "nose",
+  "trim_colour": "lime",
+  "number": 16
+ },
+ "parents": [
+  "orbit-slipstream",
+  "rocket-velvet"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.31,
+   "caution": 0.45,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 8,
+   "aggression": 0.31,
+   "caution": 0.45,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v3",
+   "generations": 10,
+   "aggression": 0.31,
+   "caution": 0.45,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Vortex Brick",
+     "kind": "file",
+     "file": "stable/vortex-brick/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v4",
+   "generations": 10,
+   "aggression": 0.31,
+   "caution": 0.45,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Comet Velvet",
+     "kind": "file",
+     "file": "stable/comet-velvet/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 2,
+      "braking": 4,
+      "weight": "heavy"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v5",
+   "generations": 10,
+   "aggression": 0.31,
+   "caution": 0.45,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Sally Slipstream",
+     "kind": "file",
+     "file": "stable/sally-slipstream/v2/gen_0010.npz",
+     "traits": {
+      "top_speed": 4,
+      "accel": 2,
+      "handling": 3,
+      "braking": 3,
+      "weight": "medium"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 2,
+  "podiums": 12,
+  "best_laps": {
+   "oval": 10.59,
+   "speedway": 12.378,
+   "esses": 15.167,
+   "technical": 21.401,
+   "grandprix": 23.631
+  }
+ },
+ "breeding": {
+  "sire": "orbit-slipstream",
+  "dam": "rocket-velvet",
+  "criterion": "fastest",
+  "seed": 541326299,
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "sire",
+   "handling": "sire",
+   "braking": "sire",
+   "weight": "sire"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "orbit-slipstream",
+   "name": "Orbit Slipstream",
+   "aggression": 0.43,
+   "caution": 0.62,
+   "traits": {
+    "top_speed": 4,
+    "accel": 1,
+    "handling": 4,
+    "braking": 3,
+    "weight": "heavy"
+   },
+   "rating": {
+    "rating": 1035.748894904455,
+    "sigma": 50.08635233233648,
+    "races": 20,
+    "peak": 1104.0712781357634,
+    "tracks": {
+     "oval": 884.4334706481391,
+     "speedway": 820.3075652328495,
+     "esses": 1308.1710479780452,
+     "technical": 893.209068822177,
+     "grandprix": 984.4327776147533
+    }
+   },
+   "races": 20,
+   "wins": 5,
+   "podiums": 14,
+   "best_laps": {
+    "oval": 10.603,
+    "speedway": 12.025,
+    "esses": 14.125,
+    "technical": 21.482,
+    "grandprix": 22.27
+   },
+   "parents": [
+    "comet-brick",
+    "zigzag-slipstream"
+   ],
+   "pace": 0.9041,
+   "track_pace": {
+    "oval": 0.925,
+    "speedway": 0.8594,
+    "esses": 0.848,
+    "technical": 0.9576,
+    "grandprix": 0.9308
+   },
+   "passes": 0.0,
+   "hits": 1.1,
+   "damage": 0.16240000000000002
+  },
+  "dam": {
+   "id": "rocket-velvet",
+   "name": "Rocket Velvet",
+   "aggression": 0.44,
+   "caution": 0.39,
+   "traits": {
+    "top_speed": 5,
+    "accel": 3,
+    "handling": 2,
+    "braking": 2,
+    "weight": "light"
+   },
+   "rating": {
+    "rating": 1046.3959150172934,
+    "sigma": 64.99681685715696,
+    "races": 20,
+    "peak": 1342.0330334900236,
+    "tracks": {
+     "oval": 809.1635756762396,
+     "speedway": 903.0813861277238,
+     "esses": 576.7507525632379,
+     "technical": 1369.278037096095,
+     "grandprix": 917.0897425096412
+    }
+   },
+   "races": 20,
+   "wins": 4,
+   "podiums": 9,
+   "best_laps": {
+    "oval": 10.508,
+    "speedway": 12.664,
+    "esses": 14.749,
+    "technical": 20.523,
+    "grandprix": 22.8
+   },
+   "parents": [
+    "comet-velvet",
+    "fury-thunderbolt"
+   ],
+   "pace": 0.9212,
+   "track_pace": {
+    "oval": 0.9221,
+    "speedway": 0.9334,
+    "esses": 0.831,
+    "technical": 0.9378,
+    "grandprix": 0.9819
+   },
+   "passes": 0.0,
+   "hits": 0.0,
+   "damage": 0.056799999999999996
+  },
+  "grandparents": {
+   "Orbit Slipstream": [
+    "Comet Brick",
+    "Zigzag Slipstream"
+   ],
+   "Rocket Velvet": [
+    "Comet Velvet",
+    "Fury Thunderbolt"
+   ]
+  },
+  "litter": 20,
+  "shortlist": 5,
+  "criterion": "fastest",
+  "criterion_text": "Fastest pace over the five tracks after its mini-camp",
+  "target_pace": 0.9126,
+  "candidates": [
+   {
+    "foal": 5,
+    "trial_rank": 1,
+    "trial_score": 2.538,
+    "pace": 0.9505,
+    "gens_to_target": null,
+    "race_place": 2.0,
+    "passes": 3.6,
+    "hits": 6.5,
+    "damage": 0.299,
+    "run": "cand_04",
+    "chosen": false
+   },
+   {
+    "foal": 18,
+    "trial_rank": 2,
+    "trial_score": 2.066,
+    "pace": 0.9203,
+    "gens_to_target": null,
+    "race_place": 3.4,
+    "passes": 0.8,
+    "hits": 1.0,
+    "damage": 0.158,
+    "run": "cand_17",
+    "chosen": false
+   },
+   {
+    "foal": 11,
+    "trial_rank": 3,
+    "trial_score": 1.986,
+    "pace": 0.9383,
+    "gens_to_target": null,
+    "race_place": 2.4,
+    "passes": 1.6,
+    "hits": 1.5,
+    "damage": 0.17,
+    "run": "cand_10",
+    "chosen": false
+   },
+   {
+    "foal": 16,
+    "trial_rank": 4,
+    "trial_score": 1.83,
+    "pace": 0.9235,
+    "gens_to_target": null,
+    "race_place": 3.2,
+    "passes": 0.8,
+    "hits": 0.6,
+    "damage": 0.173,
+    "run": "cand_15",
+    "chosen": false
+   },
+   {
+    "foal": 1,
+    "trial_rank": 5,
+    "trial_score": 1.489,
+    "pace": 0.9169,
+    "gens_to_target": null,
+    "race_place": 2.2,
+    "passes": 1.8,
+    "hits": 3.5,
+    "damage": 0.239,
+    "run": "cand_00",
+    "chosen": true
+   }
+  ],
+  "winner": {
+   "foal": 1,
+   "trial_rank": 5,
+   "trial_score": 1.489,
+   "pace": 0.9169,
+   "gens_to_target": null,
+   "race_place": 2.2,
+   "passes": 1.8,
+   "hits": 3.5,
+   "damage": 0.239,
+   "run": "cand_00",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.31,
+   "caution": 0.45
+  },
+  "traits": {
+   "top_speed": 5,
+   "accel": 1,
+   "handling": 3,
+   "braking": 3,
+   "weight": "heavy"
+  },
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "sire",
+   "handling": "sire",
+   "braking": "sire",
+   "weight": "sire"
+  },
+  "livery": {
+   "colour": "purple",
+   "trim": "nose",
+   "trim_colour": "lime",
+   "number": 16
+  },
+  "expectations": [
+   "Pace: its parents are 10% quicker than scripted and 8% quicker than scripted; expect similar speed.",
+   "Style: balanced; no strong leaning either way.",
+   "Car: strongest at top speed; should suit Oval and Speedway.",
+   "Car: heavy. Wins shoving matches, slower to accelerate and stop.",
+   "Winning stock: its parents have 9 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Esses and least quick at Grand Prix."
+  ]
+ },
+ "status": "dead",
+ "retired_at": 180,
+ "retired_reason": "after 20 races",
+ "breedings": 0,
+ "died_at": 220,
+ "died": "2026-11-14",
+ "death_cause": "of old age"
+}

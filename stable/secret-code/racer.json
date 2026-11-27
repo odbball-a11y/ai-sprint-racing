@@ -1,0 +1,357 @@
+{
+ "id": "secret-code",
+ "name": "Secret_Code",
+ "created": "2026-11-27",
+ "aggression": 0.81,
+ "caution": 0.37,
+ "traits": {
+  "top_speed": 2,
+  "accel": 3,
+  "handling": 4,
+  "braking": 3,
+  "weight": "medium",
+  "balance": -1
+ },
+ "livery": {
+  "colour": "lime",
+  "trim": "band",
+  "trim_colour": "cyan",
+  "number": 27
+ },
+ "parents": [
+  "himself",
+  "morse-code"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.81,
+   "caution": 0.37,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "grandprix",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 47,
+   "aggression": 0.81,
+   "caution": 0.37,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Argentine_Tamgo",
+     "kind": "file",
+     "file": "stable/argentine-tamgo/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 1,
+      "handling": 5,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "HIMSELF",
+     "kind": "file",
+     "file": "stable/himself/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 4,
+      "braking": 4,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "grandprix",
+   "focus": null,
+   "physics": {
+    "brake_lock": true,
+    "tyre_wear": true,
+    "tyre_wear_rate": 0.5,
+    "tyre_grip_loss": 0.3,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   }
+  }
+ ],
+ "career": {
+  "races": 0,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {}
+ },
+ "breeding": {
+  "sire": "himself",
+  "dam": "morse-code",
+  "criterion": "fastest",
+  "seed": 3181635273,
+  "traits_from": {
+   "top_speed": "sire",
+   "accel": "dam",
+   "handling": "dam",
+   "braking": "sire",
+   "weight": "dam",
+   "balance": "dam"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "himself",
+   "name": "HIMSELF",
+   "aggression": 0.56,
+   "caution": 0.32,
+   "traits": {
+    "top_speed": 2,
+    "accel": 2,
+    "handling": 4,
+    "braking": 4,
+    "weight": "medium",
+    "balance": 0
+   },
+   "rating": {
+    "rating": 1248.9784954058669,
+    "sigma": 31.678423845748057,
+    "races": 50,
+    "peak": 1554.2078071202934,
+    "tracks": {
+     "speedway": 1447.9620668141238,
+     "esses": 1273.1005816204079,
+     "technical": 1198.9618965861766,
+     "grandprix": 1114.4423389697938,
+     "national": 1080.3102854413396,
+     "oval": 1098.0060728900173
+    }
+   },
+   "races": 50,
+   "wins": 15,
+   "podiums": 29,
+   "best_laps": {
+    "speedway": 12.034,
+    "esses": 14.666,
+    "technical": 21.808,
+    "grandprix": 23.104,
+    "national": 12.589,
+    "oval": 10.121
+   },
+   "parents": [
+    "confused-clementin",
+    "zoe-zoe-zoe"
+   ],
+   "pace": 0.916,
+   "track_pace": {
+    "technical": 0.9944,
+    "esses": 0.8487,
+    "oval": 0.8861,
+    "grandprix": 0.9769,
+    "speedway": 0.874
+   },
+   "passes": 3.0,
+   "hits": 3.1,
+   "damage": 0.1988
+  },
+  "dam": {
+   "id": "morse-code",
+   "name": "Morse_Code",
+   "aggression": 0.8,
+   "caution": 0.2,
+   "traits": {
+    "top_speed": 1,
+    "accel": 4,
+    "handling": 4,
+    "braking": 3,
+    "weight": "medium",
+    "balance": 0
+   },
+   "rating": {
+    "rating": 1278.6658883893338,
+    "sigma": 31.1901344070355,
+    "races": 50,
+    "peak": 1278.6658883893338,
+    "tracks": {
+     "oval": 1041.735969393173,
+     "speedway": 1269.438099315887,
+     "technical": 1209.3442299691205,
+     "grandprix": 1242.743337502327,
+     "national": 1305.1705813267222,
+     "esses": 1212.6413061138553
+    }
+   },
+   "races": 50,
+   "wins": 10,
+   "podiums": 30,
+   "best_laps": {
+    "oval": 10.555,
+    "speedway": 12.591,
+    "technical": 22.702,
+    "grandprix": 23.286,
+    "national": 13.162,
+    "esses": 15.163
+   },
+   "parents": [
+    "zappy-zappy-zappy",
+    "zoe-zoe-zoe"
+   ],
+   "pace": 0.9485,
+   "track_pace": {
+    "oval": 0.9713,
+    "speedway": 0.9541,
+    "esses": 0.863,
+    "technical": 1.0012,
+    "grandprix": 0.9528
+   },
+   "passes": 2.6,
+   "hits": 3.0,
+   "damage": 0.1688
+  },
+  "grandparents": {
+   "HIMSELF": [
+    "Confused_Clementin",
+    "ZOE_ZOE_ZOE"
+   ],
+   "Morse_Code": [
+    "ZAPPY_ZAPPY_ZAPPY",
+    "ZOE_ZOE_ZOE"
+   ]
+  },
+  "litter": 50,
+  "shortlist": 3,
+  "criterion": "fastest",
+  "method": "mixed",
+  "trial": {
+   "parents_pace": [
+    0.9217,
+    1.7477
+   ],
+   "foal_pace": 0.9156,
+   "vs_parents": -0.314,
+   "litter_best": 0.9156
+  },
+  "criterion_text": "Fastest pace over the five tracks after its mini-camp",
+  "target_pace": 0.9323,
+  "candidates": [
+   {
+    "foal": 8,
+    "trial_rank": 1,
+    "trial_score": -0.987,
+    "trial_pace": 0.9287,
+    "made_by": "dominant",
+    "race_check": {
+     "place": 1.4,
+     "damage": 0.307
+    },
+    "pace": 0.9241,
+    "gens_to_target": 2,
+    "race_place": 2.2,
+    "passes": 3.6,
+    "hits": 3.9,
+    "damage": 0.369,
+    "run": "cand_07",
+    "chosen": false
+   },
+   {
+    "foal": 3,
+    "trial_rank": 2,
+    "trial_score": -1.016,
+    "trial_pace": 0.9156,
+    "made_by": "blend",
+    "race_check": {
+     "place": 2.4,
+     "damage": 0.451
+    },
+    "pace": 0.9118,
+    "gens_to_target": 1,
+    "race_place": 1.4,
+    "passes": 4.2,
+    "hits": 4.4,
+    "damage": 0.317,
+    "run": "cand_02",
+    "chosen": true
+   },
+   {
+    "foal": 40,
+    "trial_rank": 3,
+    "trial_score": -1.032,
+    "trial_pace": 0.9507,
+    "made_by": "dominant",
+    "race_check": {
+     "place": 2.0,
+     "damage": 0.399
+    },
+    "pace": 0.945,
+    "gens_to_target": null,
+    "race_place": 2.8,
+    "passes": 2.6,
+    "hits": 2.9,
+    "damage": 0.367,
+    "run": "cand_39",
+    "chosen": false
+   }
+  ],
+  "winner": {
+   "foal": 3,
+   "trial_rank": 2,
+   "trial_score": -1.016,
+   "trial_pace": 0.9156,
+   "made_by": "blend",
+   "race_check": {
+    "place": 2.4,
+    "damage": 0.451
+   },
+   "pace": 0.9118,
+   "gens_to_target": 1,
+   "race_place": 1.4,
+   "passes": 4.2,
+   "hits": 4.4,
+   "damage": 0.317,
+   "run": "cand_02",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.81,
+   "caution": 0.37
+  },
+  "traits": {
+   "top_speed": 2,
+   "accel": 3,
+   "handling": 4,
+   "braking": 3,
+   "weight": "medium",
+   "balance": -1
+  },
+  "traits_from": {
+   "top_speed": "sire",
+   "accel": "dam",
+   "handling": "dam",
+   "braking": "sire",
+   "weight": "dam",
+   "balance": "dam"
+  },
+  "livery": {
+   "colour": "lime",
+   "trim": "band",
+   "trim_colour": "cyan",
+   "number": 27
+  },
+  "expectations": [
+   "Pace: its parents are 8% quicker than scripted and 5% quicker than scripted; expect similar speed.",
+   "Style: likely an attacker. Expect passes, and some knocks.",
+   "Overtaking: both sides of the family pass well in traffic.",
+   "Car: strongest at handling; should suit Esses and the hairpins.",
+   "Winning stock: its parents have 25 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Esses and least quick at Technical.",
+   "Close relatives: the parents share a parent. Expect little variety."
+  ]
+ }
+}

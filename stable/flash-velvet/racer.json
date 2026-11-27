@@ -1,0 +1,340 @@
+{
+ "id": "flash-velvet",
+ "name": "Flash Velvet",
+ "created": "2026-11-12",
+ "aggression": 0.53,
+ "caution": 0.46,
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "heavy"
+ },
+ "livery": {
+  "colour": "blue",
+  "trim": "nose",
+  "trim_colour": "yellow",
+  "number": 19
+ },
+ "parents": [
+  "barnaby-brick",
+  "vera-velvet"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.53,
+   "caution": 0.46,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 8,
+   "aggression": 0.53,
+   "caution": 0.46,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v3",
+   "generations": 10,
+   "aggression": 0.53,
+   "caution": 0.46,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Vera Velvet",
+     "kind": "file",
+     "file": "stable/vera-velvet/v2/gen_0010.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "medium"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 6,
+  "podiums": 15,
+  "best_laps": {
+   "oval": 10.325,
+   "speedway": 12.158,
+   "esses": 13.876,
+   "technical": 21.705,
+   "grandprix": 21.832
+  },
+  "titles": 2
+ },
+ "breeding": {
+  "sire": "barnaby-brick",
+  "dam": "vera-velvet",
+  "criterion": "fastest",
+  "seed": 3005509229,
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "dam",
+   "braking": "dam",
+   "weight": "sire"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "barnaby-brick",
+   "name": "Barnaby Brick",
+   "aggression": 0.6,
+   "caution": 0.4,
+   "traits": {
+    "top_speed": 3,
+    "accel": 2,
+    "handling": 3,
+    "braking": 4,
+    "weight": "heavy"
+   },
+   "rating": {
+    "rating": 1099.8832940205616,
+    "sigma": 55.557604705432205,
+    "races": 20,
+    "peak": 1328.267238625241,
+    "tracks": {
+     "oval": 1053.0059326776081,
+     "speedway": 1141.6731837340897,
+     "esses": 1137.4406482986233,
+     "technical": 1025.5061657432866,
+     "grandprix": 1011.0308999480998
+    }
+   },
+   "races": 20,
+   "wins": 5,
+   "podiums": 16,
+   "best_laps": {
+    "oval": 10.68,
+    "speedway": 12.413,
+    "esses": 13.828,
+    "technical": 21.842,
+    "grandprix": 21.94
+   },
+   "parents": [],
+   "pace": 0.9118,
+   "track_pace": {
+    "oval": 0.9413,
+    "speedway": 0.8921,
+    "esses": 0.8208,
+    "technical": 0.9864,
+    "grandprix": 0.9186
+   },
+   "passes": 2.0,
+   "hits": 2.9,
+   "damage": 0.16960000000000003
+  },
+  "dam": {
+   "id": "vera-velvet",
+   "name": "Vera Velvet",
+   "aggression": 0.4,
+   "caution": 0.5,
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   },
+   "rating": {
+    "rating": 1146.081008770801,
+    "sigma": 58.87270637331591,
+    "races": 20,
+    "peak": 1373.8863461010174,
+    "tracks": {
+     "oval": 1032.3649385996778,
+     "speedway": 1351.7446236451246,
+     "esses": 1086.9343656662436,
+     "technical": 947.1883235179326,
+     "grandprix": 997.1501157402868
+    }
+   },
+   "races": 20,
+   "wins": 8,
+   "podiums": 15,
+   "best_laps": {
+    "oval": 10.278,
+    "speedway": 11.939,
+    "esses": 14.411,
+    "technical": 22.16,
+    "grandprix": 22.906
+   },
+   "parents": [],
+   "pace": 0.8979,
+   "track_pace": {
+    "oval": 0.9243,
+    "speedway": 0.8549,
+    "esses": 0.8022,
+    "technical": 0.9695,
+    "grandprix": 0.9387
+   },
+   "passes": 2.0,
+   "hits": 1.5,
+   "damage": 0.1024
+  },
+  "grandparents": {
+   "Barnaby Brick": [],
+   "Vera Velvet": []
+  },
+  "litter": 20,
+  "shortlist": 5,
+  "criterion": "fastest",
+  "criterion_text": "Fastest pace over the five tracks after its mini-camp",
+  "target_pace": 0.9049,
+  "candidates": [
+   {
+    "foal": 5,
+    "trial_rank": 1,
+    "trial_score": 3.005,
+    "pace": 0.9082,
+    "gens_to_target": null,
+    "race_place": 1.6,
+    "passes": 2.6,
+    "hits": 2.3,
+    "damage": 0.166,
+    "run": "cand_04",
+    "chosen": false
+   },
+   {
+    "foal": 13,
+    "trial_rank": 2,
+    "trial_score": 2.795,
+    "pace": 0.8916,
+    "gens_to_target": 1,
+    "race_place": 2.2,
+    "passes": 2.0,
+    "hits": 1.2,
+    "damage": 0.145,
+    "run": "cand_12",
+    "chosen": true
+   },
+   {
+    "foal": 8,
+    "trial_rank": 3,
+    "trial_score": 2.658,
+    "pace": 0.9019,
+    "gens_to_target": 1,
+    "race_place": 2.8,
+    "passes": 2.2,
+    "hits": 2.4,
+    "damage": 0.248,
+    "run": "cand_07",
+    "chosen": false
+   },
+   {
+    "foal": 6,
+    "trial_rank": 4,
+    "trial_score": 2.577,
+    "pace": 0.9238,
+    "gens_to_target": null,
+    "race_place": 1.8,
+    "passes": 3.0,
+    "hits": 2.2,
+    "damage": 0.237,
+    "run": "cand_05",
+    "chosen": false
+   },
+   {
+    "foal": 19,
+    "trial_rank": 5,
+    "trial_score": 2.52,
+    "pace": 0.9143,
+    "gens_to_target": null,
+    "race_place": 2.2,
+    "passes": 2.8,
+    "hits": 3.4,
+    "damage": 0.278,
+    "run": "cand_18",
+    "chosen": false
+   }
+  ],
+  "winner": {
+   "foal": 13,
+   "trial_rank": 2,
+   "trial_score": 2.795,
+   "pace": 0.8916,
+   "gens_to_target": 1,
+   "race_place": 2.2,
+   "passes": 2.0,
+   "hits": 1.2,
+   "damage": 0.145,
+   "run": "cand_12",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.53,
+   "caution": 0.46
+  },
+  "traits": {
+   "top_speed": 3,
+   "accel": 3,
+   "handling": 3,
+   "braking": 3,
+   "weight": "heavy"
+  },
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "dam",
+   "braking": "dam",
+   "weight": "sire"
+  },
+  "livery": {
+   "colour": "blue",
+   "trim": "nose",
+   "trim_colour": "yellow",
+   "number": 19
+  },
+  "expectations": [
+   "Pace: its parents are 9% quicker than scripted and 10% quicker than scripted; expect similar speed.",
+   "Style: balanced; no strong leaning either way.",
+   "Overtaking: both sides of the family pass well in traffic.",
+   "Car: heavy. Wins shoving matches, slower to accelerate and stop.",
+   "Winning stock: its parents have 13 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Esses and least quick at Technical."
+  ]
+ },
+ "status": "dead",
+ "retired_at": 70,
+ "retired_reason": "after 20 races",
+ "breedings": 0,
+ "died_at": 110,
+ "died": "2026-11-13",
+ "death_cause": "of old age"
+}

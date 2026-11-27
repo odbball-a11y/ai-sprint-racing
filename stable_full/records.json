@@ -1,0 +1,69 @@
+{
+ "speedway": {
+  "time": 14.283,
+  "name": "Scripted 1",
+  "livery": {
+   "colour": "orange",
+   "trim": "stripe",
+   "trim_colour": "dark",
+   "number": 12
+  },
+  "season": 1
+ },
+ "esses": {
+  "time": 17.679,
+  "name": "Scripted 1",
+  "livery": {
+   "colour": "orange",
+   "trim": "stripe",
+   "trim_colour": "dark",
+   "number": 12
+  },
+  "season": 1
+ },
+ "technical": {
+  "time": 22.332,
+  "name": "Scripted 1",
+  "livery": {
+   "colour": "orange",
+   "trim": "stripe",
+   "trim_colour": "dark",
+   "number": 12
+  },
+  "season": 1
+ },
+ "grandprix": {
+  "time": 24.659,
+  "name": "Scripted 1",
+  "livery": {
+   "colour": "orange",
+   "trim": "stripe",
+   "trim_colour": "dark",
+   "number": 12
+  },
+  "season": 1
+ },
+ "national": {
+  "time": 13.371,
+  "name": "DANNY_BOY (removed)",
+  "livery": {
+   "colour": "lime",
+   "trim": "wing",
+   "trim_colour": "dark",
+   "number": 16
+  },
+  "season": 4
+ },
+ "oval": {
+  "time": 11.241,
+  "name": "DANNY_BOY (removed)",
+  "livery": {
+   "colour": "lime",
+   "trim": "wing",
+   "trim_colour": "dark",
+   "number": 16
+  },
+  "season": 4
+ },
+ "_physics": 5
+}

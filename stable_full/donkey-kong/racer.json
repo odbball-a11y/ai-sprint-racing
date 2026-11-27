@@ -1,0 +1,88 @@
+{
+ "id": "donkey-kong",
+ "name": "DONKEY_KONG",
+ "created": "2026-11-25",
+ "aggression": 0.7,
+ "caution": 0.5,
+ "traits": {
+  "top_speed": 2,
+  "accel": 4,
+  "handling": 3,
+  "braking": 3,
+  "weight": "light"
+ },
+ "livery": {
+  "colour": "blue",
+  "trim": "band",
+  "trim_colour": "white",
+  "number": 17
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 10,
+   "aggression": 0.7,
+   "caution": 0.5,
+   "partners": [
+    {
+     "name": "Chunkz",
+     "kind": "file",
+     "file": "stable_full/chunkz/v1/gen_0009.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "medium"
+     }
+    },
+    {
+     "name": "IMPERIAL_COMMANDER",
+     "kind": "file",
+     "file": "stable_full/imperial-commander/v5/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true,
+    "tyre_grip_loss": 0.7,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   },
+   "academy_test": {
+    "score": 0.0469,
+    "modules": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.125,
+     "4": 0.125,
+     "5": 0.0,
+     "6": 0.125,
+     "7": 0.0,
+     "8": 0.0
+    }
+   }
+  }
+ ],
+ "career": {
+  "races": 0,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {}
+ },
+ "hands": {
+  "limits": true,
+  "delay": 0.1
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "id": "comet-brick",
+ "name": "Comet Brick",
+ "created": "2026-11-13",
+ "aggression": 0.46,
+ "caution": 0.45,
+ "traits": {
+  "top_speed": 2,
+  "accel": 2,
+  "handling": 4,
+  "braking": 4,
+  "weight": "heavy"
+ },
+ "livery": {
+  "colour": "purple",
+  "trim": "nose",
+  "trim_colour": "lime",
+  "number": 16
+ },
+ "parents": [
+  "zephyr-brick",
+  "kestrel-velvet"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.46,
+   "caution": 0.45,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 8,
+   "aggression": 0.46,
+   "caution": 0.45,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v3",
+   "generations": 20,
+   "aggression": 0.46,
+   "caution": 0.45,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Zephyr Brick",
+     "kind": "file",
+     "file": "stable/zephyr-brick/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": "technical"
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 8,
+  "podiums": 13,
+  "best_laps": {
+   "oval": 10.779,
+   "speedway": 12.678,
+   "esses": 14.51,
+   "technical": 21.25,
+   "grandprix": 22.923
+  },
+  "titles": 2
+ },
+ "breeding": {
+  "sire": "zephyr-brick",
+  "dam": "kestrel-velvet",
+  "criterion": "fastest",
+  "seed": 470375464,
+  "traits_from": {
+   "top_speed": "sire",
+   "accel": "dam",
+   "handling": "dam",
+   "braking": "dam",
+   "weight": "dam"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "zephyr-brick",
+   "name": "Zephyr Brick",
+   "aggression": 0.55,
+   "caution": 0.42,
+   "traits": {
+    "top_speed": 2,
+    "accel": 4,
+    "handling": 3,
+    "braking": 3,
+    "weight": "heavy"
+   },
+   "rating": {
+    "rating": 1227.3200873095655,
+    "sigma": 52.634072297199744,
+    "races": 20,
+    "peak": 1343.5917668123616,
+    "tracks": {
+     "oval": 1126.7054807756908,
+     "speedway": 1592.6249038612239,
+     "esses": 1064.0808331561782,
+     "technical": 1109.2469226166459,
+     "grandprix": 1145.2130027054532
+    }
+   },
+   "races": 20,
+   "wins": 9,
+   "podiums": 18,
+   "best_laps": {
+    "oval": 10.215,
+    "speedway": 12.031,
+    "esses": 14.091,
+    "technical": 22.218,
+    "grandprix": 21.755
+   },
+   "parents": [
+    "barnaby-brick",
+    "sally-slipstream"
+   ],
+   "pace": 0.9111,
+   "track_pace": {
+    "oval": 0.9546,
+    "speedway": 0.8853,
+    "esses": 0.8097,
+    "technical": 0.9713,
+    "grandprix": 0.9345
+   },
+   "passes": 3.6,
+   "hits": 5.7,
+   "damage": 0.2712
+  },
+  "dam": {
+   "id": "kestrel-velvet",
+   "name": "Kestrel Velvet",
+   "aggression": 0.43,
+   "caution": 0.4,
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "heavy"
+   },
+   "rating": {
+    "rating": 1056.5205551841734,
+    "sigma": 64.87326575045245,
+    "races": 20,
+    "peak": 1165.2312008438134,
+    "tracks": {
+     "oval": 611.0556523933345,
+     "speedway": 888.9119289618604,
+     "esses": 1020.2234649111472,
+     "technical": 1060.8202719879503,
+     "grandprix": 1119.5353670779705
+    }
+   },
+   "races": 20,
+   "wins": 4,
+   "podiums": 16,
+   "best_laps": {
+    "oval": 10.759,
+    "speedway": 12.292,
+    "esses": 14.036,
+    "technical": 22.147,
+    "grandprix": 23.677
+   },
+   "parents": [
+    "gus-granite",
+    "vera-velvet"
+   ],
+   "pace": 0.9463,
+   "track_pace": {
+    "oval": 0.9589,
+    "speedway": 0.9235,
+    "esses": 0.8805,
+    "technical": 1.0065,
+    "grandprix": 0.962
+   },
+   "passes": 0.0,
+   "hits": 0.0,
+   "damage": 0.008
+  },
+  "grandparents": {
+   "Zephyr Brick": [
+    "Barnaby Brick",
+    "Sally Slipstream"
+   ],
+   "Kestrel Velvet": [
+    "Gus Granite",
+    "Vera Velvet"
+   ]
+  },
+  "litter": 20,
+  "shortlist": 5,
+  "criterion": "fastest",
+  "criterion_text": "Fastest pace over the five tracks after its mini-camp",
+  "target_pace": 0.9287,
+  "candidates": [
+   {
+    "foal": 8,
+    "trial_rank": 1,
+    "trial_score": 2.466,
+    "pace": 0.9366,
+    "gens_to_target": null,
+    "race_place": 2.2,
+    "passes": 2.8,
+    "hits": 4.4,
+    "damage": 0.148,
+    "run": "cand_07",
+    "chosen": false
+   },
+   {
+    "foal": 10,
+    "trial_rank": 2,
+    "trial_score": 2.301,
+    "pace": 0.9176,
+    "gens_to_target": 1,
+    "race_place": 2.2,
+    "passes": 1.8,
+    "hits": 0.9,
+    "damage": 0.145,
+    "run": "cand_09",
+    "chosen": true
+   },
+   {
+    "foal": 12,
+    "trial_rank": 3,
+    "trial_score": 1.954,
+    "pace": 0.9179,
+    "gens_to_target": 2,
+    "race_place": 1.6,
+    "passes": 3.2,
+    "hits": 4.9,
+    "damage": 0.222,
+    "run": "cand_11",
+    "chosen": false
+   },
+   {
+    "foal": 5,
+    "trial_rank": 4,
+    "trial_score": 1.923,
+    "pace": 0.923,
+    "gens_to_target": 2,
+    "race_place": 3.4,
+    "passes": 0.6,
+    "hits": 0.2,
+    "damage": 0.042,
+    "run": "cand_04",
+    "chosen": false
+   },
+   {
+    "foal": 9,
+    "trial_rank": 5,
+    "trial_score": 1.916,
+    "pace": 0.9242,
+    "gens_to_target": 1,
+    "race_place": 2.6,
+    "passes": 1.8,
+    "hits": 4.2,
+    "damage": 0.208,
+    "run": "cand_08",
+    "chosen": false
+   }
+  ],
+  "winner": {
+   "foal": 10,
+   "trial_rank": 2,
+   "trial_score": 2.301,
+   "pace": 0.9176,
+   "gens_to_target": 1,
+   "race_place": 2.2,
+   "passes": 1.8,
+   "hits": 0.9,
+   "damage": 0.145,
+   "run": "cand_09",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.46,
+   "caution": 0.45
+  },
+  "traits": {
+   "top_speed": 2,
+   "accel": 2,
+   "handling": 4,
+   "braking": 4,
+   "weight": "heavy"
+  },
+  "traits_from": {
+   "top_speed": "sire",
+   "accel": "dam",
+   "handling": "dam",
+   "braking": "dam",
+   "weight": "dam"
+  },
+  "livery": {
+   "colour": "purple",
+   "trim": "nose",
+   "trim_colour": "lime",
+   "number": 16
+  },
+  "expectations": [
+   "Pace: its parents are 9% quicker than scripted and 5% quicker than scripted; expect similar speed.",
+   "Style: balanced; no strong leaning either way.",
+   "Car: strongest at handling; should suit Esses and the hairpins.",
+   "Car: heavy. Wins shoving matches, slower to accelerate and stop.",
+   "Winning stock: its parents have 13 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Esses and least quick at Technical."
+  ]
+ },
+ "status": "dead",
+ "retired_at": 120,
+ "retired_reason": "after 20 races",
+ "breedings": 3,
+ "died_at": 160,
+ "died": "2026-11-13",
+ "death_cause": "of old age"
+}

@@ -1,0 +1,572 @@
+{
+ "id": "zappy-zappy-zappy",
+ "name": "ZAPPY_ZAPPY_ZAPPY",
+ "created": "2026-11-24",
+ "aggression": 0.55,
+ "caution": 0.49,
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium",
+  "balance": 0
+ },
+ "livery": {
+  "colour": "yellow",
+  "trim": "band",
+  "trim_colour": "orange",
+  "number": 22
+ },
+ "parents": [
+  "house-zappy-zoe",
+  "confused-zoe"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.55,
+   "caution": 0.49,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 20,
+   "aggression": 0.55,
+   "caution": 0.49,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "tyre_wear",
+      "label": "tyre wear per lap (six-lap stint, wear on)",
+      "area": "tyres",
+      "unit": "%",
+      "value": 0.1645,
+      "percentile": 0.0,
+      "noise": 0.001
+     },
+     {
+      "key": "tyre_fade",
+      "label": "lap time lost as the tyres wear (last 2 laps v best 2)",
+      "area": "tyres",
+      "unit": "%",
+      "value": 0.0425,
+      "percentile": 0.25,
+      "noise": 0.0041
+     },
+     {
+      "key": "traffic_pace",
+      "label": "pace with slower cars ahead v alone",
+      "area": "overtaking",
+      "unit": "x",
+      "value": 0.8827,
+      "percentile": 0.27,
+      "noise": 0.0241
+     }
+    ],
+    "stages": {
+     "racecraft-1": 0.0981,
+     "racecraft-3": 0.0981,
+     "racecraft-4": 0.0981,
+     "tyres-1": 0.3528,
+     "tyres-4": 0.3528
+    },
+    "scouted": "2026-11-25 07:56",
+    "before": {
+     "tyre_wear": 0.1645,
+     "tyre_fade": 0.0425,
+     "traffic_pace": 0.8827
+    },
+    "ctx": {
+     "laps": {
+      "oval": 10.66,
+      "speedway": 13.263,
+      "esses": 14.413,
+      "technical": 21.593,
+      "grandprix": 23.69
+     },
+     "scripted": {
+      "oval": 11.312,
+      "speedway": 13.807,
+      "esses": 17.126,
+      "technical": 21.983,
+      "grandprix": 23.745
+     }
+    },
+    "after": {
+     "tyre_wear": {
+      "before": 0.1645,
+      "after": 0.1662,
+      "percentile": 0.0,
+      "verdict": "no clear change"
+     },
+     "tyre_fade": {
+      "before": 0.0425,
+      "after": 0.0389,
+      "percentile": 0.25,
+      "verdict": "no clear change"
+     },
+     "traffic_pace": {
+      "before": 0.8827,
+      "after": 0.915,
+      "percentile": 0.36,
+      "verdict": "no clear change"
+     }
+    }
+   },
+   "academy_test": {
+    "score": 0.3828,
+    "modules": {
+     "1": 0.688,
+     "2": 0.438,
+     "3": 0.375,
+     "4": 0.875,
+     "5": 0.188,
+     "6": 0.25,
+     "7": 0.188,
+     "8": 0.062
+    }
+   }
+  },
+  {
+   "run": "v3",
+   "generations": 27,
+   "aggression": 0.55,
+   "caution": 0.49,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Biologically_Zoe",
+     "kind": "file",
+     "file": "stable/biologically-zoe/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Confused_Zoe",
+     "kind": "file",
+     "file": "stable/confused-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 3,
+      "braking": 4,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "tyre_wear",
+      "label": "tyre wear per lap (six-lap stint, wear on)",
+      "area": "tyres",
+      "unit": "%",
+      "value": 0.1662,
+      "percentile": 0.0,
+      "noise": 0.0018
+     },
+     {
+      "key": "tyre_fade",
+      "label": "lap time lost as the tyres wear (last 2 laps v best 2)",
+      "area": "tyres",
+      "unit": "%",
+      "value": 0.0389,
+      "percentile": 0.25,
+      "noise": 0.0031
+     }
+    ],
+    "stages": {
+     "tyres-1": 0.5,
+     "tyres-4": 0.5
+    },
+    "scouted": "2026-11-25 08:04",
+    "before": {
+     "tyre_wear": 0.1662,
+     "tyre_fade": 0.0389
+    },
+    "ctx": {
+     "laps": {
+      "oval": 10.635,
+      "speedway": 12.819,
+      "esses": 14.706,
+      "technical": 22.243,
+      "grandprix": 22.739
+     },
+     "scripted": {
+      "oval": 11.312,
+      "speedway": 13.807,
+      "esses": 17.126,
+      "technical": 21.983,
+      "grandprix": 23.745
+     }
+    },
+    "after": {
+     "tyre_wear": {
+      "before": 0.1662,
+      "after": 0.1433,
+      "percentile": 0.5,
+      "verdict": "better"
+     },
+     "tyre_fade": {
+      "before": 0.0389,
+      "after": 0.0573,
+      "percentile": 0.12,
+      "verdict": "worse"
+     }
+    }
+   },
+   "physics": {
+    "brake_lock": true,
+    "tyre_wear": true,
+    "tyre_wear_rate": 0.5,
+    "tyre_grip_loss": 0.7,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   },
+   "academy_test": {
+    "score": 0.3984,
+    "modules": {
+     "1": 0.625,
+     "2": 0.5,
+     "3": 0.75,
+     "4": 0.688,
+     "5": 0.188,
+     "6": 0.312,
+     "7": 0.125,
+     "8": 0.0
+    }
+   }
+  }
+ ],
+ "career": {
+  "races": 50,
+  "wins": 9,
+  "podiums": 32,
+  "best_laps": {
+   "oval": 10.205,
+   "speedway": 12.546,
+   "technical": 21.73,
+   "grandprix": 23.357,
+   "national": 12.618,
+   "esses": 14.488
+  },
+  "titles": 1
+ },
+ "breeding": {
+  "sire": "house-zappy-zoe",
+  "dam": "confused-zoe",
+  "criterion": "academy",
+  "seed": 2643538749,
+  "traits_from": {
+   "top_speed": "sire",
+   "accel": "sire",
+   "handling": "sire",
+   "braking": "sire",
+   "weight": "sire",
+   "balance": "sire"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "house-zappy-zoe",
+   "name": "Zappy Zoe",
+   "aggression": 0.5,
+   "caution": 0.5,
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   },
+   "rating": null,
+   "races": 0,
+   "wins": 0,
+   "podiums": 0,
+   "best_laps": {},
+   "parents": [],
+   "pace": 0.9234,
+   "track_pace": {
+    "oval": 0.9087,
+    "speedway": 0.8805,
+    "esses": 0.8966,
+    "technical": 0.9658,
+    "grandprix": 0.9655
+   },
+   "passes": 2.0,
+   "hits": 1.4,
+   "damage": 0.1282
+  },
+  "dam": {
+   "id": "confused-zoe",
+   "name": "Confused_Zoe",
+   "aggression": 0.67,
+   "caution": 0.38,
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 3,
+    "braking": 4,
+    "weight": "medium",
+    "balance": 0
+   },
+   "rating": {
+    "rating": 1120.4045135543506,
+    "sigma": 30.816159238321156,
+    "races": 51,
+    "peak": 1155.933485884752,
+    "tracks": {
+     "oval": 1033.6318953273992,
+     "speedway": 1118.1831012250595,
+     "esses": 920.8360996155711,
+     "technical": 1229.0117308897313,
+     "national": 998.3114731870364,
+     "grandprix": 1001.3249116661971
+    }
+   },
+   "races": 51,
+   "wins": 9,
+   "podiums": 19,
+   "best_laps": {
+    "oval": 10.265,
+    "esses": 15.966,
+    "technical": 21.516,
+    "national": 12.946,
+    "speedway": 12.881,
+    "grandprix": 23.48
+   },
+   "parents": [
+    "confused-racer",
+    "house-zappy-zoe"
+   ],
+   "pace": 0.9456,
+   "track_pace": {
+    "oval": 0.8946,
+    "speedway": 0.9572,
+    "esses": 0.8991,
+    "technical": 0.9997,
+    "grandprix": 0.9774
+   },
+   "passes": 2.0,
+   "hits": 1.7,
+   "damage": 0.1542
+  },
+  "grandparents": {
+   "Zappy Zoe": [],
+   "Confused_Zoe": [
+    "Confused_Racer",
+    "Zappy Zoe"
+   ]
+  },
+  "litter": 50,
+  "shortlist": 3,
+  "criterion": "academy",
+  "method": "mixed",
+  "trial": {
+   "parents_pace": [
+    0.9163,
+    1.054
+   ],
+   "foal_pace": 0.9155,
+   "vs_parents": -0.0707,
+   "litter_best": 0.9155
+  },
+  "criterion_text": "Best Racing Academy test score; the winner then takes the Academy course",
+  "target_pace": 0.9345,
+  "candidates": [
+   {
+    "foal": 6,
+    "trial_rank": 1,
+    "trial_score": -0.921,
+    "trial_pace": 0.9155,
+    "made_by": "dominant",
+    "race_check": {
+     "place": 3.0,
+     "damage": 0.183
+    },
+    "pace": 0.9133,
+    "gens_to_target": 1,
+    "race_place": 2.6,
+    "passes": 3.4,
+    "hits": 3.5,
+    "damage": 0.196,
+    "run": "cand_05",
+    "academy": 0.4297,
+    "academy_modules": {
+     "1": 0.812,
+     "2": 0.562,
+     "3": 0.5,
+     "4": 0.812,
+     "5": 0.125,
+     "6": 0.312,
+     "7": 0.25,
+     "8": 0.062
+    },
+    "chosen": true
+   },
+   {
+    "foal": 4,
+    "trial_rank": 2,
+    "trial_score": -0.923,
+    "trial_pace": 0.9167,
+    "made_by": "dominant",
+    "race_check": {
+     "place": 3.8,
+     "damage": 0.165
+    },
+    "pace": 0.9135,
+    "gens_to_target": 1,
+    "race_place": 3.4,
+    "passes": 1.4,
+    "hits": 2.3,
+    "damage": 0.177,
+    "run": "cand_03",
+    "academy": 0.4062,
+    "academy_modules": {
+     "1": 0.688,
+     "2": 0.625,
+     "3": 0.438,
+     "4": 0.875,
+     "5": 0.25,
+     "6": 0.25,
+     "7": 0.062,
+     "8": 0.062
+    },
+    "chosen": false
+   },
+   {
+    "foal": 24,
+    "trial_rank": 3,
+    "trial_score": -0.946,
+    "trial_pace": 0.9322,
+    "made_by": "dominant",
+    "race_check": {
+     "place": 3.0,
+     "damage": 0.176
+    },
+    "pace": 0.9118,
+    "gens_to_target": 1,
+    "race_place": 2.8,
+    "passes": 2.2,
+    "hits": 2.2,
+    "damage": 0.179,
+    "run": "cand_23",
+    "academy": 0.4062,
+    "academy_modules": {
+     "1": 0.625,
+     "2": 0.625,
+     "3": 0.5,
+     "4": 0.875,
+     "5": 0.062,
+     "6": 0.312,
+     "7": 0.25,
+     "8": 0.0
+    },
+    "chosen": false
+   }
+  ],
+  "winner": {
+   "foal": 6,
+   "trial_rank": 1,
+   "trial_score": -0.921,
+   "trial_pace": 0.9155,
+   "made_by": "dominant",
+   "race_check": {
+    "place": 3.0,
+    "damage": 0.183
+   },
+   "pace": 0.9133,
+   "gens_to_target": 1,
+   "race_place": 2.6,
+   "passes": 3.4,
+   "hits": 3.5,
+   "damage": 0.196,
+   "run": "cand_05",
+   "academy": 0.4297,
+   "academy_modules": {
+    "1": 0.812,
+    "2": 0.562,
+    "3": 0.5,
+    "4": 0.812,
+    "5": 0.125,
+    "6": 0.312,
+    "7": 0.25,
+    "8": 0.062
+   },
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.55,
+   "caution": 0.49
+  },
+  "traits": {
+   "top_speed": 3,
+   "accel": 3,
+   "handling": 3,
+   "braking": 3,
+   "weight": "medium",
+   "balance": 0
+  },
+  "traits_from": {
+   "top_speed": "sire",
+   "accel": "sire",
+   "handling": "sire",
+   "braking": "sire",
+   "weight": "sire",
+   "balance": "sire"
+  },
+  "livery": {
+   "colour": "yellow",
+   "trim": "band",
+   "trim_colour": "orange",
+   "number": 22
+  },
+  "expectations": [
+   "Pace: its parents are 8% quicker than scripted and 5% quicker than scripted; expect similar speed.",
+   "Style: balanced; no strong leaning either way.",
+   "Overtaking: both sides of the family pass well in traffic.",
+   "Winning stock: its parents have 9 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Esses and least quick at Technical."
+  ]
+ },
+ "status": "dead",
+ "retired_at": 541,
+ "retired_reason": "after 50 races",
+ "breedings": 2,
+ "died_at": 581,
+ "died": "2026-11-27",
+ "death_cause": "of old age"
+}

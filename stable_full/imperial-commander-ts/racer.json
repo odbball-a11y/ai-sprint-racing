@@ -1,0 +1,238 @@
+{
+ "id": "imperial-commander-ts",
+ "name": "IMPERIAL_COMMANDER TS",
+ "created": "2026-11-23",
+ "aggression": 0.6,
+ "caution": 0.6,
+ "traits": {
+  "top_speed": 2,
+  "accel": 4,
+  "handling": 3,
+  "braking": 3,
+  "weight": "light"
+ },
+ "livery": {
+  "colour": "pink",
+  "trim": "nose",
+  "trim_colour": "dark",
+  "number": 15
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 10,
+   "aggression": 0.6,
+   "caution": 0.6,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true,
+    "tyre_grip_loss": true,
+    "tyre_grip_curve": true,
+    "tyre_slide_wear": true
+   }
+  },
+  {
+   "run": "v2",
+   "generations": 2,
+   "aggression": 0.6,
+   "caution": 0.6,
+   "partners": [],
+   "track": "grandprix",
+   "focus": null,
+   "watched": {
+    "by": "race_academy",
+    "track": "grandprix",
+    "focus": null,
+    "tracks": [
+     "technical",
+     "oval",
+     "grandprix",
+     "esses",
+     "speedway"
+    ],
+    "scoring": "sliders",
+    "gen": 2,
+    "date": "2026-11-22"
+   }
+  },
+  {
+   "run": "v3",
+   "generations": 10,
+   "aggression": 0.6,
+   "caution": 0.6,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    }
+   ],
+   "track": "grandprix",
+   "focus": null,
+   "plan": {
+    "plan": {
+     "scoring": "sliders",
+     "focus": null,
+     "laps": 10,
+     "field": 6,
+     "solo_share": 0.2,
+     "partners": [
+      "self"
+     ]
+    },
+    "base": {
+     "aggression": null,
+     "caution": null
+    },
+    "pace": {
+     "pace": 1.5,
+     "clean_pass": 0.5,
+     "place": 1.5,
+     "wall": 1.5,
+     "fault": 0.5,
+     "damage": 12.0,
+     "dnf": 60.0,
+     "offtrack": 1.0,
+     "smooth": 4.0
+    },
+    "sliders": {
+     "place": 0.8,
+     "laps": 0.8,
+     "clean_pass": 3.0,
+     "reach": 1.2,
+     "overtake": 1.2,
+     "passed": 0.8,
+     "damage": 2.3,
+     "fault": 1.3,
+     "walls": 2.3,
+     "attack_contact": 0.8
+    }
+   },
+   "physics": {
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true,
+    "tyre_grip_loss": 0.7,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   },
+   "academy_test": {
+    "score": 0.0,
+    "modules": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0
+    }
+   }
+  },
+  {
+   "run": "v4",
+   "generations": 0,
+   "aggression": 0.6,
+   "caution": 0.6,
+   "partners": [],
+   "track": "grandprix",
+   "focus": null,
+   "watched": {
+    "by": "revert",
+    "from": "v2",
+    "gen": 2,
+    "reason": "v3 learned to park against the wall",
+    "date": "2026-11-22"
+   }
+  },
+  {
+   "run": "v5",
+   "generations": 20,
+   "aggression": 0.6,
+   "caution": 0.6,
+   "partners": [],
+   "track": "grandprix",
+   "focus": null,
+   "watched": {
+    "by": "race_academy",
+    "track": "grandprix",
+    "focus": null,
+    "tracks": [
+     "grandprix",
+     "esses",
+     "oval",
+     "technical",
+     "speedway"
+    ],
+    "scoring": "pace",
+    "gen": 20,
+    "date": "2026-11-23"
+   }
+  },
+  {
+   "run": "v6",
+   "generations": 0,
+   "aggression": 0.6,
+   "caution": 0.6,
+   "partners": [],
+   "track": "grandprix",
+   "focus": "grandprix",
+   "track_school": {
+    "track": "grandprix",
+    "gen": 1465,
+    "lap": null,
+    "from": "IMPERIAL_COMMANDER",
+    "laps": 10,
+    "physics": {
+     "brake_lock": true,
+     "dirty_air": true,
+     "tyre_wear": true,
+     "tyre_grip_loss": 0.7,
+     "tyre_grip_curve": 3.0,
+     "tyre_slide_wear": 3.0
+    }
+   }
+  }
+ ],
+ "career": {
+  "races": 1,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {
+   "oval": 13.645
+  }
+ },
+ "hands": {
+  "limits": true,
+  "delay": 0.1
+ },
+ "copied_from": "imperial-commander",
+ "track_school": [
+  {
+   "track": "grandprix",
+   "gen": 1465,
+   "lap": null,
+   "from": "IMPERIAL_COMMANDER",
+   "laps": 10,
+   "physics": {
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true,
+    "tyre_grip_loss": 0.7,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   },
+   "date": "20261123-101932"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "house-clinical-clara",
+ "name": "Clinical Clara",
+ "house_stud": "clinical-clara",
+ "created": "2026-11-14",
+ "aggression": 1.0,
+ "caution": 0.45,
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium"
+ },
+ "livery": {
+  "colour": "pink",
+  "trim": "wing",
+  "trim_colour": "dark",
+  "number": 15
+ },
+ "parents": [],
+ "status": "stud",
+ "retired_at": 270,
+ "retired_reason": "house stud",
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 0,
+   "aggression": 1.0,
+   "caution": 0.45,
+   "partners": [],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 0,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {}
+ },
+ "breedings": 5
+}

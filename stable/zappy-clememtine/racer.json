@@ -1,0 +1,354 @@
+{
+ "id": "zappy-clememtine",
+ "name": "Zappy_Clememtine",
+ "created": "2026-11-23",
+ "aggression": 0.89,
+ "caution": 0.3,
+ "traits": {
+  "top_speed": 4,
+  "accel": 2,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium",
+  "balance": -2
+ },
+ "livery": {
+  "colour": "pink",
+  "trim": "wing",
+  "trim_colour": "white",
+  "number": 47
+ },
+ "parents": [
+  "knew-clementine",
+  "zappy-racer"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.89,
+   "caution": 0.54,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 47,
+   "aggression": 0.89,
+   "caution": 0.3,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_Physics",
+     "kind": "file",
+     "file": "stable/knew-physics/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Knew_Chemistry",
+     "kind": "file",
+     "file": "stable/knew-chemistry/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Confused_Chemistry",
+     "kind": "file",
+     "file": "stable/confused-chemistry/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 4,
+      "braking": 4,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Biologically_Zoe",
+     "kind": "file",
+     "file": "stable/biologically-zoe/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": "technical",
+   "academy_test": {
+    "score": 0.1953,
+    "modules": {
+     "1": 0.188,
+     "2": 0.125,
+     "3": 0.375,
+     "4": 0.438,
+     "5": 0.125,
+     "6": 0.125,
+     "7": 0.188,
+     "8": 0.0
+    }
+   }
+  }
+ ],
+ "career": {
+  "races": 30,
+  "wins": 0,
+  "podiums": 2,
+  "best_laps": {
+   "oval": 10.303,
+   "speedway": 14.2,
+   "esses": 16.96,
+   "technical": 25.149,
+   "national": 14.445,
+   "grandprix": 32.951
+  }
+ },
+ "breeding": {
+  "sire": "knew-clementine",
+  "dam": "zappy-racer",
+  "criterion": "learner",
+  "seed": 3344952871,
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "sire",
+   "braking": "sire",
+   "weight": "sire",
+   "balance": "sire"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "knew-clementine",
+   "name": "Knew_Clementine",
+   "aggression": 0.86,
+   "caution": 0.56,
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium",
+    "balance": -1
+   },
+   "rating": {
+    "rating": 997.3061417732049,
+    "sigma": 46.830820211410746,
+    "races": 51,
+    "peak": 1478.250453089956,
+    "tracks": {
+     "oval": 1030.9713901204152,
+     "speedway": 1071.072480506691,
+     "esses": 916.8214449664862,
+     "technical": 1068.0804916907878,
+     "national": 717.4890847675365,
+     "grandprix": 931.597577857995
+    }
+   },
+   "races": 51,
+   "wins": 8,
+   "podiums": 24,
+   "best_laps": {
+    "oval": 10.256,
+    "speedway": 12.718,
+    "esses": 14.341,
+    "technical": 23.597,
+    "national": 12.198,
+    "grandprix": 26.763
+   },
+   "parents": [
+    "house-clinical-clara",
+    "knew-clara"
+   ],
+   "pace": 1.0301,
+   "track_pace": {
+    "oval": 0.97,
+    "speedway": 0.9699,
+    "esses": 0.9819,
+    "technical": 1.0894,
+    "grandprix": 1.1393
+   },
+   "passes": 0.8,
+   "hits": 1.4,
+   "damage": 0.5514
+  },
+  "dam": {
+   "id": "zappy-racer",
+   "name": "Zappy_Racer",
+   "aggression": 0.75,
+   "caution": 0.43,
+   "traits": {
+    "top_speed": 4,
+    "accel": 2,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium",
+    "balance": 0
+   },
+   "rating": {
+    "rating": 1074.3733659857044,
+    "sigma": 31.694824919964503,
+    "races": 50,
+    "peak": 1257.9445222312486,
+    "tracks": {
+     "oval": 1077.6900303078592,
+     "speedway": 920.87086867074,
+     "esses": 1003.6730095716541,
+     "technical": 962.4620916456239,
+     "grandprix": 966.2400665148853,
+     "national": 1067.777097570963
+    }
+   },
+   "races": 50,
+   "wins": 3,
+   "podiums": 14,
+   "best_laps": {
+    "oval": 10.268,
+    "speedway": 12.405,
+    "esses": 14.263,
+    "technical": 22.396,
+    "grandprix": 24.66,
+    "national": 13.332
+   },
+   "parents": [
+    "house-zappy-zoe",
+    "confused-racer"
+   ],
+   "pace": 0.9427,
+   "track_pace": {
+    "oval": 0.92,
+    "speedway": 0.8834,
+    "esses": 0.8996,
+    "technical": 0.9997,
+    "grandprix": 1.011
+   },
+   "passes": 1.8,
+   "hits": 0.9,
+   "damage": 0.20460000000000003
+  },
+  "grandparents": {
+   "Knew_Clementine": [
+    "Clinical Clara",
+    "Knew_Clara"
+   ],
+   "Zappy_Racer": [
+    "Zappy Zoe",
+    "Confused_Racer"
+   ]
+  },
+  "litter": 50,
+  "shortlist": 1,
+  "criterion": "learner",
+  "method": "mixed",
+  "trial": {
+   "parents_pace": [
+    1.128,
+    1.3737
+   ],
+   "foal_pace": 1.222,
+   "vs_parents": -0.0231,
+   "litter_best": 1.0973
+  },
+  "criterion_text": "Quickest learner: fewest generations to match its parents' pace",
+  "target_pace": 0.9864,
+  "candidates": [
+   {
+    "foal": 24,
+    "trial_rank": 1,
+    "trial_score": -1.43,
+    "trial_pace": 1.222,
+    "made_by": "dominant",
+    "race_check": {
+     "place": 4.0,
+     "damage": 0.493
+    },
+    "pace": 1.1331,
+    "gens_to_target": null,
+    "race_place": 4.0,
+    "passes": 0.6,
+    "hits": 1.2,
+    "damage": 0.556,
+    "run": "cand_23",
+    "chosen": true
+   }
+  ],
+  "winner": {
+   "foal": 24,
+   "trial_rank": 1,
+   "trial_score": -1.43,
+   "trial_pace": 1.222,
+   "made_by": "dominant",
+   "race_check": {
+    "place": 4.0,
+    "damage": 0.493
+   },
+   "pace": 1.1331,
+   "gens_to_target": null,
+   "race_place": 4.0,
+   "passes": 0.6,
+   "hits": 1.2,
+   "damage": 0.556,
+   "run": "cand_23",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.89,
+   "caution": 0.54
+  },
+  "traits": {
+   "top_speed": 4,
+   "accel": 2,
+   "handling": 3,
+   "braking": 3,
+   "weight": "medium",
+   "balance": -2
+  },
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "sire",
+   "braking": "sire",
+   "weight": "sire",
+   "balance": "sire"
+  },
+  "livery": {
+   "colour": "pink",
+   "trim": "wing",
+   "trim_colour": "white",
+   "number": 47
+  },
+  "expectations": [
+   "Pace: its parents are 3% slower than scripted and 6% quicker than scripted; expect similar speed.",
+   "Style: bold but tidy, if the mix works. Could be special, could be confused.",
+   "Car: strongest at top speed; should suit Oval and Speedway.",
+   "Winning stock: its parents have 11 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Speedway and least quick at Grand Prix."
+  ]
+ }
+}

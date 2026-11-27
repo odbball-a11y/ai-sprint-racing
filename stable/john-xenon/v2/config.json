@@ -1,0 +1,339 @@
+{
+ "format": 2,
+ "population": 80,
+ "elites": 6,
+ "seed": 1,
+ "tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "phase2_from": 1,
+ "phase2_start": 1,
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11,
+  "notes": [
+   [
+    "esses",
+    9,
+    "4e911b9a5559e957"
+   ],
+   [
+    "grandprix",
+    9,
+    "cc67893c5a62f5e1"
+   ],
+   [
+    "oval",
+    4,
+    "013dc500ef767b91"
+   ],
+   [
+    "speedway",
+    5,
+    "6a236c863f55517b"
+   ],
+   [
+    "technical",
+    7,
+    "49d3b277bcb65c92"
+   ],
+   [
+    "national",
+    4,
+    "6c1a844c21e805bc"
+   ],
+   [
+    "hatch",
+    7,
+    "7a246f1871607829"
+   ],
+   [
+    "monza",
+    10,
+    "6178d1f78907e0e8"
+   ]
+  ]
+ },
+ "races_per_track": 1,
+ "race_bonuses": false,
+ "race_weights": {
+  "place": [
+   3.47,
+   2.161,
+   0.852,
+   0.0
+  ],
+  "laps": 0.5,
+  "damage": 1.934,
+  "fault": 0.3595,
+  "walls": 0.066,
+  "overtake": 0.294,
+  "passed": 0.21,
+  "draft": 0.0,
+  "bonus_overtake": 0.06,
+  "bonus_passed": 0.06,
+  "bonus_draft": 0.0,
+  "clean_pass": 0.0,
+  "reach": 0.0,
+  "attack_contact": 0.0
+ },
+ "race_seconds": {
+  "oval": 34.5,
+  "speedway": 42.0,
+  "esses": 52.5,
+  "technical": 69.0,
+  "grandprix": 72.0
+ },
+ "partners": [
+  {
+   "name": "Careful Keith",
+   "kind": "file",
+   "file": "house/rivals/careful-keith.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Clinical Clara",
+   "kind": "file",
+   "file": "house/rivals/clinical-clara.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Dangerous Dave",
+   "kind": "file",
+   "file": "house/rivals/dangerous-dave.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Dave_weakness",
+   "kind": "file",
+   "file": "house/rivals/dave-weakness.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Zappy Zoe",
+   "kind": "file",
+   "file": "house/rivals/zappy-zoe.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Bold Zoe",
+   "kind": "file",
+   "file": "house/rivals/zoe-bold.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Itself (its own best so far)",
+   "kind": "self"
+  },
+  {
+   "name": "ZAPPY_ZAPPY_ZAPPY",
+   "kind": "file",
+   "file": "stable/zappy-zappy-zappy/v3/gen_0027.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium",
+    "balance": 0
+   }
+  },
+  {
+   "name": "ZOE_ZOE_ZOE",
+   "kind": "file",
+   "file": "stable/zoe-zoe-zoe/v5/gen_0007.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 3,
+    "braking": 4,
+    "weight": "medium",
+    "balance": 0
+   }
+  }
+ ],
+ "car": {
+  "top_speed": 4,
+  "accel": 3,
+  "handling": 1,
+  "braking": 4,
+  "weight": "light",
+  "balance": 0
+ },
+ "exam_tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "solo_share": 0.5,
+ "notes_only": false,
+ "field": 4,
+ "drill_prior": [
+  {
+   "clean_passes": 6,
+   "passes": 7,
+   "passed": 0,
+   "contacts": 3.0,
+   "place": 1,
+   "of": 8,
+   "damage": 0.095
+  },
+  {
+   "clean_passes": 4,
+   "passes": 7,
+   "passed": 4,
+   "contacts": 5.0,
+   "place": 5,
+   "of": 8,
+   "damage": 0.13
+  },
+  {
+   "clean_passes": 4,
+   "passes": 7,
+   "passed": 0,
+   "contacts": 4.0,
+   "place": 1,
+   "of": 8,
+   "damage": 0.097
+  }
+ ],
+ "academy": true,
+ "academy_driver": "john-xenon",
+ "academy_partners": [
+  "careful-keith",
+  "clinical-clara",
+  "dangerous-dave",
+  "dave-weakness",
+  "zappy-zoe",
+  "zoe-bold"
+ ],
+ "academy_generations": 10,
+ "academy_challenges": null,
+ "academy_lesson_share": 0.6,
+ "academy_emphasis": {},
+ "academy_curriculum": null,
+ "academy_weakness": {
+  "targets": [
+   {
+    "key": "tyre_wear",
+    "label": "tyre wear per lap (six-lap stint, wear on)",
+    "area": "tyres",
+    "unit": "%",
+    "value": 0.1692,
+    "percentile": 0.0,
+    "noise": 0.0007
+   },
+   {
+    "key": "tailgate",
+    "label": "time tailgating in traffic",
+    "area": "awareness",
+    "unit": "%",
+    "value": 0.0597,
+    "percentile": 0.11,
+    "noise": 0.011
+   },
+   {
+    "key": "traffic_caused",
+    "label": "contacts caused in traffic, per race",
+    "area": "awareness",
+    "unit": "",
+    "value": 5.8,
+    "percentile": 0.12,
+    "noise": 0.9257
+   },
+   {
+    "key": "traffic_damage",
+    "label": "damage in traffic",
+    "area": "awareness",
+    "unit": "%",
+    "value": 0.2839,
+    "percentile": 0.24,
+    "noise": 0.047
+   }
+  ],
+  "stages": {
+   "racecraft-1": 0.0718,
+   "racecraft-2": 0.4485,
+   "racecraft-8": 0.1964,
+   "tyres-1": 0.1416,
+   "tyres-4": 0.1416
+  },
+  "scouted": "2026-11-25 18:24",
+  "before": {
+   "tyre_wear": 0.1692,
+   "tailgate": 0.0597,
+   "traffic_caused": 5.8,
+   "traffic_damage": 0.2839
+  },
+  "ctx": {
+   "laps": {
+    "oval": 11.034,
+    "speedway": 13.54,
+    "esses": 15.101,
+    "technical": 22.301,
+    "grandprix": 24.487
+   },
+   "scripted": {
+    "oval": 11.433,
+    "speedway": 13.977,
+    "esses": 17.533,
+    "technical": 22.125,
+    "grandprix": 24.175
+   }
+  }
+ },
+ "academy_tyre_ctx": null,
+ "style": "balanced",
+ "name": "JOHN_XENON",
+ "parent": {
+  "file": "stable/john-xenon/v1/gen_0003.npz"
+ },
+ "inputs": 65,
+ "tuning_id": "74efa01b9b203cc6"
+}

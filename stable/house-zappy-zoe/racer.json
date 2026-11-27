@@ -1,0 +1,43 @@
+{
+ "id": "house-zappy-zoe",
+ "name": "Zappy Zoe",
+ "house_stud": "zappy-zoe",
+ "created": "2026-11-13",
+ "aggression": 0.5,
+ "caution": 0.5,
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium"
+ },
+ "livery": {
+  "colour": "orange",
+  "trim": "band",
+  "trim_colour": "dark",
+  "number": 12
+ },
+ "parents": [],
+ "status": "stud",
+ "retired_at": 250,
+ "retired_reason": "house stud",
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 0,
+   "aggression": 0.5,
+   "caution": 0.5,
+   "partners": [],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 0,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {}
+ },
+ "breedings": 7
+}

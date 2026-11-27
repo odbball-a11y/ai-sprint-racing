@@ -1,0 +1,34 @@
+{
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11
+ },
+ "tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "race_seconds": {
+  "oval": 34.5,
+  "speedway": 42.0,
+  "esses": 52.5,
+  "technical": 69.0,
+  "grandprix": 72.0
+ },
+ "races_per_track": 1,
+ "source": "scripts/full_graduate.py: school g126 d0; Full Physics stable rules, hands and delay",
+ "physics": 3,
+ "measured": {
+  "speed": 0.9934,
+  "worst": 0.8309,
+  "off": 0.034,
+  "damage": 0.1089,
+  "score": 1.193
+ }
+}

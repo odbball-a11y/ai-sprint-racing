@@ -1,0 +1,231 @@
+{
+ "format": 2,
+ "population": 80,
+ "elites": 6,
+ "seed": 2,
+ "tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "phase2_from": 1,
+ "phase2_start": 1,
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11,
+  "hands": {
+   "limits": true,
+   "delay": 0.1
+  },
+  "notes": [
+   [
+    "esses",
+    9,
+    "4e911b9a5559e957"
+   ],
+   [
+    "grandprix",
+    9,
+    "cc67893c5a62f5e1"
+   ],
+   [
+    "oval",
+    4,
+    "013dc500ef767b91"
+   ],
+   [
+    "speedway",
+    5,
+    "6a236c863f55517b"
+   ],
+   [
+    "technical",
+    7,
+    "49d3b277bcb65c92"
+   ],
+   [
+    "national",
+    4,
+    "6c1a844c21e805bc"
+   ],
+   [
+    "hatch",
+    7,
+    "7a246f1871607829"
+   ],
+   [
+    "monza",
+    10,
+    "6178d1f78907e0e8"
+   ]
+  ]
+ },
+ "races_per_track": 1,
+ "race_bonuses": false,
+ "race_weights": {
+  "place": [
+   2.4000000000000004,
+   1.504,
+   0.6080000000000001,
+   0.0
+  ],
+  "laps": 0.4,
+  "damage": 6.808,
+  "fault": 0.754,
+  "walls": 0.2208,
+  "overtake": 0.0,
+  "passed": 0.12,
+  "draft": 0.0,
+  "bonus_overtake": 0.0,
+  "bonus_passed": 0.06,
+  "bonus_draft": 0.0,
+  "clean_pass": 3.1500000000000004,
+  "reach": 0.504,
+  "attack_contact": 0.0,
+  "craft_tailgate": 0.5,
+  "passing": true
+ },
+ "race_seconds": {
+  "oval": 115.0,
+  "speedway": 140.0,
+  "esses": 175.0,
+  "technical": 230.0,
+  "grandprix": 240.0
+ },
+ "partners": [
+  {
+   "name": "Itself (its own best so far)",
+   "kind": "self"
+  }
+ ],
+ "car": {
+  "top_speed": 2,
+  "accel": 4,
+  "handling": 3,
+  "braking": 3,
+  "weight": "light"
+ },
+ "exam_tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "solo_share": 0.2,
+ "notes_only": false,
+ "field": 6,
+ "drill_prior": [
+  {
+   "clean_passes": 0,
+   "passes": 0,
+   "passed": 0,
+   "contacts": 0.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.2
+  },
+  {
+   "clean_passes": 0,
+   "passes": 0,
+   "passed": 0,
+   "contacts": 0.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.167
+  },
+  {
+   "clean_passes": 0,
+   "passes": 0,
+   "passed": 0,
+   "contacts": 0.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.079
+  },
+  {
+   "clean_passes": 0,
+   "passes": 0,
+   "passed": 0,
+   "contacts": 0.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.057
+  },
+  {
+   "clean_passes": 0,
+   "passes": 0,
+   "passed": 0,
+   "contacts": 2.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.298
+  },
+  {
+   "clean_passes": 0,
+   "passes": 0,
+   "passed": 0,
+   "contacts": 0.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.0
+  },
+  {
+   "clean_passes": 0,
+   "passes": 0,
+   "passed": 0,
+   "contacts": 0.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.0
+  },
+  {
+   "clean_passes": 0,
+   "passes": 0,
+   "passed": 0,
+   "contacts": 0.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.082
+  },
+  {
+   "clean_passes": 0,
+   "passes": 0,
+   "passed": 0,
+   "contacts": 4.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.353
+  },
+  {
+   "clean_passes": 0,
+   "passes": 0,
+   "passed": 0,
+   "contacts": 4.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.353
+  }
+ ],
+ "physics": {
+  "brake_lock": true,
+  "dirty_air": true,
+  "tyre_wear": true,
+  "tyre_grip_loss": 0.7,
+  "tyre_grip_curve": 3.0,
+  "tyre_slide_wear": 3.0
+ },
+ "style": "balanced",
+ "name": "IMPERIAL_COMMANDER",
+ "parent": {
+  "file": "stable_full/imperial-commander/v2/gen_0002.npz"
+ },
+ "inputs": 65,
+ "tuning_id": "74efa01b9b203cc6"
+}

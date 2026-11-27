@@ -1,0 +1,300 @@
+{
+ "id": "flying-zoe",
+ "name": "Flying_Zoe",
+ "created": "2026-11-24",
+ "aggression": 0.67,
+ "caution": 0.48,
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 5,
+  "braking": 1,
+  "weight": "medium",
+  "balance": 1
+ },
+ "livery": {
+  "colour": "lime",
+  "trim": "band",
+  "trim_colour": "blue",
+  "number": 20
+ },
+ "parents": [
+  "flying-faris",
+  "confused-zoe"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.67,
+   "caution": 0.48,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 0,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {}
+ },
+ "breeding": {
+  "sire": "flying-faris",
+  "dam": "confused-zoe",
+  "criterion": "fastest",
+  "seed": 3204128828,
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "sire",
+   "braking": "sire",
+   "weight": "dam",
+   "balance": "dam"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "flying-faris",
+   "name": "FLYING_FARIS",
+   "aggression": 0.7,
+   "caution": 0.4,
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 5,
+    "braking": 2,
+    "weight": "light"
+   },
+   "rating": {
+    "rating": 1157.0771695990416,
+    "sigma": 44.79122038159677,
+    "races": 51,
+    "peak": 1241.6786664523913,
+    "tracks": {
+     "oval": 974.467951817449,
+     "speedway": 955.5083436782172,
+     "technical": 1063.0308286385618,
+     "grandprix": 1314.3759659756768,
+     "national": 1060.4068694094672,
+     "esses": 1081.4139058844203
+    }
+   },
+   "races": 51,
+   "wins": 7,
+   "podiums": 22,
+   "best_laps": {
+    "oval": 10.268,
+    "speedway": 12.661,
+    "technical": 22.881,
+    "grandprix": 22.545,
+    "national": 12.4,
+    "esses": 15.123
+   },
+   "parents": [],
+   "pace": 0.9252,
+   "track_pace": {
+    "oval": 0.8939,
+    "speedway": 0.915,
+    "esses": 0.895,
+    "technical": 0.9453,
+    "grandprix": 0.9768
+   },
+   "passes": 0.0,
+   "hits": 0.0,
+   "damage": 0.015
+  },
+  "dam": {
+   "id": "confused-zoe",
+   "name": "Confused_Zoe",
+   "aggression": 0.67,
+   "caution": 0.38,
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 3,
+    "braking": 4,
+    "weight": "medium",
+    "balance": 0
+   },
+   "rating": {
+    "rating": 1120.4045135543506,
+    "sigma": 30.816159238321156,
+    "races": 51,
+    "peak": 1155.933485884752,
+    "tracks": {
+     "oval": 1033.6318953273992,
+     "speedway": 1118.1831012250595,
+     "esses": 920.8360996155711,
+     "technical": 1229.0117308897313,
+     "national": 998.3114731870364,
+     "grandprix": 1001.3249116661971
+    }
+   },
+   "races": 51,
+   "wins": 9,
+   "podiums": 19,
+   "best_laps": {
+    "oval": 10.265,
+    "esses": 15.966,
+    "technical": 21.516,
+    "national": 12.946,
+    "speedway": 12.881,
+    "grandprix": 23.48
+   },
+   "parents": [
+    "confused-racer",
+    "house-zappy-zoe"
+   ],
+   "pace": 0.9456,
+   "track_pace": {
+    "oval": 0.8946,
+    "speedway": 0.9572,
+    "esses": 0.8991,
+    "technical": 0.9997,
+    "grandprix": 0.9774
+   },
+   "passes": 2.0,
+   "hits": 1.7,
+   "damage": 0.1542
+  },
+  "grandparents": {
+   "FLYING_FARIS": [],
+   "Confused_Zoe": [
+    "Confused_Racer",
+    "Zappy Zoe"
+   ]
+  },
+  "litter": 50,
+  "shortlist": 3,
+  "criterion": "fastest",
+  "method": "mixed",
+  "trial": {
+   "parents_pace": [
+    0.9605,
+    1.5482
+   ],
+   "foal_pace": 0.9635,
+   "vs_parents": -0.2319,
+   "litter_best": 0.948
+  },
+  "criterion_text": "Fastest pace over the five tracks after its mini-camp",
+  "target_pace": 0.9354,
+  "candidates": [
+   {
+    "foal": 12,
+    "trial_rank": 1,
+    "trial_score": -0.977,
+    "trial_pace": 0.9635,
+    "made_by": "dominant",
+    "race_check": {
+     "place": 3.0,
+     "damage": 0.204
+    },
+    "pace": 0.9571,
+    "gens_to_target": null,
+    "race_place": 3.4,
+    "passes": 3.2,
+    "hits": 4.6,
+    "damage": 0.379,
+    "run": "cand_11",
+    "chosen": true
+   },
+   {
+    "foal": 28,
+    "trial_rank": 2,
+    "trial_score": -0.982,
+    "trial_pace": 0.948,
+    "made_by": "dominant",
+    "race_check": {
+     "place": 3.6,
+     "damage": 0.097
+    },
+    "pace": 0.9601,
+    "gens_to_target": null,
+    "race_place": 4.0,
+    "passes": 0.6,
+    "hits": 1.3,
+    "damage": 0.094,
+    "run": "cand_27",
+    "chosen": false
+   },
+   {
+    "foal": 26,
+    "trial_rank": 3,
+    "trial_score": -0.998,
+    "trial_pace": 0.972,
+    "made_by": "dominant",
+    "race_check": {
+     "place": 3.4,
+     "damage": 0.15
+    },
+    "pace": 0.9659,
+    "gens_to_target": null,
+    "race_place": 3.0,
+    "passes": 1.8,
+    "hits": 2.2,
+    "damage": 0.15,
+    "run": "cand_25",
+    "chosen": false
+   }
+  ],
+  "winner": {
+   "foal": 12,
+   "trial_rank": 1,
+   "trial_score": -0.977,
+   "trial_pace": 0.9635,
+   "made_by": "dominant",
+   "race_check": {
+    "place": 3.0,
+    "damage": 0.204
+   },
+   "pace": 0.9571,
+   "gens_to_target": null,
+   "race_place": 3.4,
+   "passes": 3.2,
+   "hits": 4.6,
+   "damage": 0.379,
+   "run": "cand_11",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.67,
+   "caution": 0.48
+  },
+  "traits": {
+   "top_speed": 3,
+   "accel": 3,
+   "handling": 5,
+   "braking": 1,
+   "weight": "medium",
+   "balance": 1
+  },
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "sire",
+   "braking": "sire",
+   "weight": "dam",
+   "balance": "dam"
+  },
+  "livery": {
+   "colour": "lime",
+   "trim": "band",
+   "trim_colour": "blue",
+   "number": 20
+  },
+  "expectations": [
+   "Pace: its parents are 7% quicker than scripted and 5% quicker than scripted; expect similar speed.",
+   "Style: likely an attacker. Expect passes, and some knocks.",
+   "Car: strongest at handling; should suit Esses and the hairpins.",
+   "Winning stock: its parents have 16 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Oval and least quick at Grand Prix."
+  ]
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "format": 2,
+ "population": 16,
+ "elites": 2,
+ "seed": 41223,
+ "tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "phase2_from": 1,
+ "phase2_start": 1,
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11,
+  "notes": [
+   [
+    "esses",
+    9,
+    "4e911b9a5559e957"
+   ],
+   [
+    "grandprix",
+    9,
+    "cc67893c5a62f5e1"
+   ],
+   [
+    "oval",
+    4,
+    "013dc500ef767b91"
+   ],
+   [
+    "speedway",
+    5,
+    "6a236c863f55517b"
+   ],
+   [
+    "technical",
+    7,
+    "49d3b277bcb65c92"
+   ],
+   [
+    "national",
+    4,
+    "6c1a844c21e805bc"
+   ],
+   [
+    "hatch",
+    7,
+    "7a246f1871607829"
+   ],
+   [
+    "monza",
+    10,
+    "6178d1f78907e0e8"
+   ]
+  ]
+ },
+ "races_per_track": 1,
+ "race_bonuses": false,
+ "race_weights": {
+  "place": [
+   3.27,
+   2.045,
+   0.82,
+   0.0
+  ],
+  "laps": 0.5,
+  "damage": 2.342,
+  "fault": 0.4435,
+  "walls": 0.0768,
+  "overtake": 0.252,
+  "passed": 0.18,
+  "draft": 0.0,
+  "bonus_overtake": 0.06,
+  "bonus_passed": 0.06,
+  "bonus_draft": 0.0,
+  "clean_pass": 0.0,
+  "reach": 0.0,
+  "attack_contact": 0.0
+ },
+ "race_seconds": {
+  "oval": 34.5,
+  "speedway": 42.0,
+  "esses": 52.5,
+  "technical": 69.0,
+  "grandprix": 72.0
+ },
+ "partners": [
+  {
+   "name": "Scripted car",
+   "kind": "scripted"
+  }
+ ],
+ "car": {
+  "top_speed": 2,
+  "accel": 2,
+  "handling": 4,
+  "braking": 4,
+  "weight": "light",
+  "balance": 2
+ },
+ "exam_tracks": null,
+ "solo_share": 0.5,
+ "notes_only": false,
+ "field": 4,
+ "drill_prior": [],
+ "style": "balanced",
+ "name": null,
+ "parent": {
+  "file": "stable/dragon-slayer/foal.npz"
+ },
+ "inputs": 65,
+ "tuning_id": "74efa01b9b203cc6"
+}

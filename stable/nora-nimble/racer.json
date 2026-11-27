@@ -1,0 +1,86 @@
+{
+ "id": "nora-nimble",
+ "name": "Nora Nimble",
+ "created": "2026-11-12",
+ "aggression": 0.3,
+ "caution": 0.6,
+ "traits": {
+  "top_speed": 2,
+  "accel": 3,
+  "handling": 5,
+  "braking": 2,
+  "weight": "light"
+ },
+ "livery": {
+  "colour": "purple",
+  "trim": "stripe",
+  "trim_colour": "white",
+  "number": 14
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 10,
+   "aggression": 0.3,
+   "caution": 0.6,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 20,
+   "aggression": 0.3,
+   "caution": 0.6,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Tilly Thunderbolt",
+     "kind": "file",
+     "file": "stable/tilly-thunderbolt/v1/gen_0010.npz",
+     "traits": {
+      "top_speed": 5,
+      "accel": 4,
+      "handling": 2,
+      "braking": 1,
+      "weight": "light"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": "speedway"
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 4,
+  "podiums": 13,
+  "best_laps": {
+   "oval": 10.391,
+   "speedway": 11.927,
+   "esses": 13.698,
+   "technical": 21.782,
+   "grandprix": 24.37
+  }
+ },
+ "status": "dead",
+ "retired_at": 35,
+ "retired_reason": "after 20 races",
+ "breedings": 0,
+ "died_at": 75,
+ "died": "2026-11-13",
+ "death_cause": "of old age"
+}

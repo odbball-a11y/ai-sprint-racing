@@ -1,0 +1,348 @@
+{
+ "id": "indigo-slipstream",
+ "name": "Indigo Slipstream",
+ "created": "2026-11-13",
+ "aggression": 0.37,
+ "caution": 0.23,
+ "traits": {
+  "top_speed": 3,
+  "accel": 2,
+  "handling": 3,
+  "braking": 4,
+  "weight": "medium"
+ },
+ "livery": {
+  "colour": "pink",
+  "trim": "nose",
+  "trim_colour": "yellow",
+  "number": 23
+ },
+ "parents": [
+  "storm-slipstream",
+  "zigzag-brick"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.37,
+   "caution": 0.23,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 8,
+   "aggression": 0.37,
+   "caution": 0.23,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v3",
+   "generations": 10,
+   "aggression": 0.37,
+   "caution": 0.23,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Vera Velvet",
+     "kind": "file",
+     "file": "stable/vera-velvet/v2/gen_0010.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "medium"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 1,
+  "podiums": 13,
+  "best_laps": {
+   "oval": 10.281,
+   "speedway": 12.21,
+   "esses": 14.838,
+   "technical": 21.871,
+   "grandprix": 23.874
+  }
+ },
+ "breeding": {
+  "sire": "storm-slipstream",
+  "dam": "zigzag-brick",
+  "criterion": "fastest",
+  "seed": 3959046635,
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "sire",
+   "handling": "dam",
+   "braking": "dam",
+   "weight": "dam"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "storm-slipstream",
+   "name": "Storm Slipstream",
+   "aggression": 0.49,
+   "caution": 0.35,
+   "traits": {
+    "top_speed": 5,
+    "accel": 1,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   },
+   "rating": {
+    "rating": 1110.411872798455,
+    "sigma": 49.850202324550594,
+    "races": 20,
+    "peak": 1360.6081917304336,
+    "tracks": {
+     "oval": 1024.0188096105537,
+     "speedway": 1108.1208220235023,
+     "esses": 990.4327313338274,
+     "technical": 1066.135000896563,
+     "grandprix": 1014.6278425544098
+    }
+   },
+   "races": 20,
+   "wins": 5,
+   "podiums": 20,
+   "best_laps": {
+    "oval": 10.749,
+    "speedway": 12.057,
+    "esses": 14.095,
+    "technical": 22.494,
+    "grandprix": 24.068
+   },
+   "parents": [
+    "mischief-brick",
+    "zigzag-slipstream"
+   ],
+   "pace": 0.9806,
+   "track_pace": {
+    "oval": 0.9488,
+    "speedway": 0.8882,
+    "esses": 0.8509,
+    "technical": 1.1551,
+    "grandprix": 1.0599
+   },
+   "passes": 5.2,
+   "hits": 7.8,
+   "damage": 0.3554
+  },
+  "dam": {
+   "id": "zigzag-brick",
+   "name": "Zigzag Brick",
+   "aggression": 0.56,
+   "caution": 0.35,
+   "traits": {
+    "top_speed": 3,
+    "accel": 5,
+    "handling": 1,
+    "braking": 3,
+    "weight": "medium"
+   },
+   "rating": {
+    "rating": 1181.1072343855833,
+    "sigma": 84.96881779832142,
+    "races": 20,
+    "peak": 1214.3732432379536,
+    "tracks": {
+     "oval": 1203.732326135923,
+     "speedway": 915.8036956466423,
+     "esses": 1003.2664114798156,
+     "technical": 1455.3315230846692,
+     "grandprix": 907.9199972206811
+    }
+   },
+   "races": 20,
+   "wins": 3,
+   "podiums": 15,
+   "best_laps": {
+    "oval": 10.596,
+    "speedway": 12.343,
+    "esses": 14.615,
+    "technical": 21.601,
+    "grandprix": 24.549
+   },
+   "parents": [
+    "ace-thunderbolt",
+    "kestrel-brick"
+   ],
+   "pace": 0.9014,
+   "track_pace": {
+    "oval": 0.9199,
+    "speedway": 0.8828
+   },
+   "passes": 3.0,
+   "hits": 5.1,
+   "damage": 0.2924
+  },
+  "grandparents": {
+   "Storm Slipstream": [
+    "Mischief Brick",
+    "Zigzag Slipstream"
+   ],
+   "Zigzag Brick": [
+    "Ace Thunderbolt",
+    "Kestrel Brick"
+   ]
+  },
+  "litter": 20,
+  "shortlist": 5,
+  "criterion": "fastest",
+  "criterion_text": "Fastest pace over the five tracks after its mini-camp",
+  "target_pace": 0.941,
+  "candidates": [
+   {
+    "foal": 17,
+    "trial_rank": 1,
+    "trial_score": 1.128,
+    "pace": 0.9741,
+    "gens_to_target": null,
+    "race_place": 2.8,
+    "passes": 1.2,
+    "hits": 1.4,
+    "damage": 0.28,
+    "run": "cand_16",
+    "chosen": false
+   },
+   {
+    "foal": 18,
+    "trial_rank": 2,
+    "trial_score": 1.098,
+    "pace": 0.984,
+    "gens_to_target": null,
+    "race_place": 3.2,
+    "passes": 1.0,
+    "hits": 0.2,
+    "damage": 0.504,
+    "run": "cand_17",
+    "chosen": false
+   },
+   {
+    "foal": 19,
+    "trial_rank": 3,
+    "trial_score": 1.089,
+    "pace": 1.0453,
+    "gens_to_target": null,
+    "race_place": 2.4,
+    "passes": 2.6,
+    "hits": 3.7,
+    "damage": 0.27,
+    "run": "cand_18",
+    "chosen": false
+   },
+   {
+    "foal": 5,
+    "trial_rank": 4,
+    "trial_score": 0.883,
+    "pace": 1.0204,
+    "gens_to_target": null,
+    "race_place": 3.2,
+    "passes": 3.2,
+    "hits": 4.3,
+    "damage": 0.461,
+    "run": "cand_04",
+    "chosen": false
+   },
+   {
+    "foal": 8,
+    "trial_rank": 5,
+    "trial_score": 0.878,
+    "pace": 0.9703,
+    "gens_to_target": null,
+    "race_place": 2.4,
+    "passes": 2.2,
+    "hits": 5.2,
+    "damage": 0.369,
+    "run": "cand_07",
+    "chosen": true
+   }
+  ],
+  "winner": {
+   "foal": 8,
+   "trial_rank": 5,
+   "trial_score": 0.878,
+   "pace": 0.9703,
+   "gens_to_target": null,
+   "race_place": 2.4,
+   "passes": 2.2,
+   "hits": 5.2,
+   "damage": 0.369,
+   "run": "cand_07",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.37,
+   "caution": 0.23
+  },
+  "traits": {
+   "top_speed": 3,
+   "accel": 2,
+   "handling": 3,
+   "braking": 4,
+   "weight": "medium"
+  },
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "sire",
+   "handling": "dam",
+   "braking": "dam",
+   "weight": "dam"
+  },
+  "livery": {
+   "colour": "pink",
+   "trim": "nose",
+   "trim_colour": "yellow",
+   "number": 23
+  },
+  "expectations": [
+   "Pace: its parents are 2% quicker than scripted and 10% quicker than scripted; expect similar speed.",
+   "Style: balanced; no strong leaning either way.",
+   "Overtaking: both sides of the family pass well in traffic.",
+   "Car: strongest at braking; should suit Grand Prix.",
+   "Winning stock: its parents have 8 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Esses and least quick at Technical."
+  ]
+ },
+ "status": "dead",
+ "retired_at": 200,
+ "retired_reason": "after 20 races",
+ "breedings": 0,
+ "died_at": 240,
+ "died": "2026-11-14",
+ "death_cause": "of old age"
+}

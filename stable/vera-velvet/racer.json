@@ -1,0 +1,87 @@
+{
+ "id": "vera-velvet",
+ "name": "Vera Velvet",
+ "created": "2026-11-12",
+ "aggression": 0.4,
+ "caution": 0.5,
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium"
+ },
+ "livery": {
+  "colour": "cyan",
+  "trim": "nose",
+  "trim_colour": "dark",
+  "number": 16
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 10,
+   "aggression": 0.4,
+   "caution": 0.5,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 10,
+   "aggression": 0.4,
+   "caution": 0.5,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Gus Granite",
+     "kind": "file",
+     "file": "stable/gus-granite/v1/gen_0010.npz",
+     "traits": {
+      "top_speed": 4,
+      "accel": 3,
+      "handling": 2,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 8,
+  "podiums": 15,
+  "best_laps": {
+   "oval": 10.278,
+   "speedway": 11.939,
+   "esses": 14.411,
+   "technical": 22.16,
+   "grandprix": 22.906
+  },
+  "titles": 2
+ },
+ "status": "dead",
+ "retired_at": 45,
+ "retired_reason": "after 20 races",
+ "breedings": 5,
+ "died_at": 75,
+ "died": "2026-11-13",
+ "death_cause": "after 5 litters"
+}

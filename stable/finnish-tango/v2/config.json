@@ -1,0 +1,197 @@
+{
+ "format": 2,
+ "population": 80,
+ "elites": 6,
+ "seed": 1,
+ "tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "phase2_from": 1,
+ "phase2_start": 1,
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11,
+  "notes": [
+   [
+    "esses",
+    9,
+    "4e911b9a5559e957"
+   ],
+   [
+    "grandprix",
+    9,
+    "cc67893c5a62f5e1"
+   ],
+   [
+    "oval",
+    4,
+    "013dc500ef767b91"
+   ],
+   [
+    "speedway",
+    5,
+    "6a236c863f55517b"
+   ],
+   [
+    "technical",
+    7,
+    "49d3b277bcb65c92"
+   ],
+   [
+    "national",
+    4,
+    "6c1a844c21e805bc"
+   ],
+   [
+    "hatch",
+    7,
+    "7a246f1871607829"
+   ],
+   [
+    "monza",
+    10,
+    "6178d1f78907e0e8"
+   ],
+   [
+    "national2x",
+    5,
+    "47c1b7c23c4e027a"
+   ]
+  ]
+ },
+ "races_per_track": 1,
+ "race_bonuses": false,
+ "race_weights": {
+  "place": [
+   3.972,
+   2.4708,
+   0.9696,
+   0.0
+  ],
+  "laps": 0.25,
+  "damage": 5.835,
+  "fault": 0.9944000000000001,
+  "walls": 0.18330999999999997,
+  "overtake": 0.0,
+  "passed": 0.15800000000000003,
+  "draft": 0.0,
+  "bonus_overtake": 0.0,
+  "bonus_passed": 0.06,
+  "bonus_draft": 0.0,
+  "clean_pass": 3.435,
+  "reach": 1.0992,
+  "attack_contact": 0.0,
+  "craft_tailgate": 0.5,
+  "passing": true,
+  "tyre_care": 2.5
+ },
+ "race_seconds": {
+  "oval": 230.0,
+  "speedway": 280.0,
+  "esses": 350.0,
+  "technical": 460.0,
+  "grandprix": 480.0
+ },
+ "partners": [
+  {
+   "name": "Itself (its own best so far)",
+   "kind": "self"
+  },
+  {
+   "name": "Argentine_Tamgo",
+   "kind": "file",
+   "file": "stable/argentine-tamgo/v2/gen_0047.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 1,
+    "handling": 5,
+    "braking": 3,
+    "weight": "light",
+    "balance": -1
+   }
+  },
+  {
+   "name": "HIMSELF",
+   "kind": "file",
+   "file": "stable/himself/v2/gen_0047.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 2,
+    "handling": 4,
+    "braking": 4,
+    "weight": "medium",
+    "balance": 0
+   }
+  }
+ ],
+ "car": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium",
+  "balance": 0
+ },
+ "exam_tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "solo_share": 0.0,
+ "notes_only": false,
+ "field": 6,
+ "drill_prior": [
+  {
+   "clean_passes": 5,
+   "passes": 7,
+   "passed": 0,
+   "contacts": 7.0,
+   "place": 1,
+   "of": 8,
+   "damage": 0.065
+  },
+  {
+   "clean_passes": 4,
+   "passes": 9,
+   "passed": 3,
+   "contacts": 11.0,
+   "place": 2,
+   "of": 8,
+   "damage": 0.232
+  },
+  {
+   "clean_passes": 2,
+   "passes": 8,
+   "passed": 4,
+   "contacts": 11.0,
+   "place": 4,
+   "of": 8,
+   "damage": 0.369
+  }
+ ],
+ "physics": {
+  "brake_lock": true,
+  "tyre_wear": true,
+  "tyre_wear_rate": 0.5,
+  "tyre_grip_loss": 0.3,
+  "tyre_grip_curve": 3.0,
+  "tyre_slide_wear": 3.0
+ },
+ "style": "balanced",
+ "name": "Finnish_Tango",
+ "parent": {
+  "file": "stable/finnish-tango/v1/gen_0003.npz"
+ },
+ "inputs": 65,
+ "tuning_id": "74efa01b9b203cc6"
+}

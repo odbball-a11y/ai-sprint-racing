@@ -1,0 +1,87 @@
+{
+ "id": "sally-slipstream",
+ "name": "Sally Slipstream",
+ "created": "2026-11-12",
+ "aggression": 0.5,
+ "caution": 0.5,
+ "traits": {
+  "top_speed": 4,
+  "accel": 2,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium"
+ },
+ "livery": {
+  "colour": "orange",
+  "trim": "band",
+  "trim_colour": "dark",
+  "number": 12
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 10,
+   "aggression": 0.5,
+   "caution": 0.5,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 10,
+   "aggression": 0.5,
+   "caution": 0.5,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Gus Granite",
+     "kind": "file",
+     "file": "stable/gus-granite/v1/gen_0010.npz",
+     "traits": {
+      "top_speed": 4,
+      "accel": 3,
+      "handling": 2,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 4,
+  "podiums": 16,
+  "best_laps": {
+   "oval": 10.364,
+   "speedway": 12.508,
+   "esses": 14.169,
+   "technical": 21.819,
+   "grandprix": 22.267
+  },
+  "titles": 1
+ },
+ "status": "dead",
+ "retired_at": 40,
+ "retired_reason": "after 20 races",
+ "breedings": 2,
+ "died_at": 80,
+ "died": "2026-11-13",
+ "death_cause": "of old age"
+}

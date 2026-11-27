@@ -1,0 +1,87 @@
+{
+ "id": "barnaby-brick",
+ "name": "Barnaby Brick",
+ "created": "2026-11-12",
+ "aggression": 0.6,
+ "caution": 0.4,
+ "traits": {
+  "top_speed": 3,
+  "accel": 2,
+  "handling": 3,
+  "braking": 4,
+  "weight": "heavy"
+ },
+ "livery": {
+  "colour": "yellow",
+  "trim": "wing",
+  "trim_colour": "dark",
+  "number": 11
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 10,
+   "aggression": 0.6,
+   "caution": 0.4,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 10,
+   "aggression": 0.6,
+   "caution": 0.4,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Nora Nimble",
+     "kind": "file",
+     "file": "stable/nora-nimble/v1/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 5,
+  "podiums": 16,
+  "best_laps": {
+   "oval": 10.68,
+   "speedway": 12.413,
+   "esses": 13.828,
+   "technical": 21.842,
+   "grandprix": 21.94
+  },
+  "titles": 2
+ },
+ "status": "dead",
+ "retired_at": 35,
+ "retired_reason": "after 20 races",
+ "breedings": 3,
+ "died_at": 75,
+ "died": "2026-11-13",
+ "death_cause": "of old age"
+}

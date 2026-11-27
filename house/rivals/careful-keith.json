@@ -1,0 +1,143 @@
+{
+ "name": "Careful Keith",
+ "aggression": 0.0,
+ "caution": 1.0,
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium"
+ },
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11,
+  "notes": [
+   [
+    "esses",
+    9,
+    "4e911b9a5559e957"
+   ],
+   [
+    "grandprix",
+    9,
+    "cc67893c5a62f5e1"
+   ],
+   [
+    "oval",
+    4,
+    "013dc500ef767b91"
+   ],
+   [
+    "speedway",
+    5,
+    "6a236c863f55517b"
+   ],
+   [
+    "technical",
+    7,
+    "49d3b277bcb65c92"
+   ]
+  ]
+ },
+ "created": "2026-11-12",
+ "generations": 50,
+ "exam": {
+  "oval": {
+   "solo_laps": 2.353,
+   "solo_best_lap": 10.58196959650285,
+   "solo_damage": 0.0,
+   "race_place": 4,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 41.839517658165136,
+   "race_best_lap": 11.948783622921642,
+   "race_hits": 0.0,
+   "race_fault": 0.0,
+   "race_walls": 0,
+   "race_overtakes": 0,
+   "race_passed": 0,
+   "race_draft": 0.017,
+   "race_damage": 0.0
+  },
+  "speedway": {
+   "solo_laps": 2.439,
+   "solo_best_lap": 12.17973140969896,
+   "solo_damage": 0.0,
+   "race_place": 4,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 45.611549683775706,
+   "race_best_lap": 13.67026300018096,
+   "race_hits": 0.0,
+   "race_fault": 0.0,
+   "race_walls": 0,
+   "race_overtakes": 0,
+   "race_passed": 0,
+   "race_draft": 0.014,
+   "race_damage": 0.0
+  },
+  "esses": {
+   "solo_laps": 2.519,
+   "solo_best_lap": 14.125252216980302,
+   "solo_damage": 0.0,
+   "race_place": 4,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 56.242266450339855,
+   "race_best_lap": 17.605300405370357,
+   "race_hits": 0.0,
+   "race_fault": 0.0,
+   "race_walls": 0,
+   "race_overtakes": 0,
+   "race_passed": 0,
+   "race_draft": 0.021,
+   "race_damage": 0.0
+  },
+  "technical": {
+   "solo_laps": 2.26,
+   "solo_best_lap": 20.585805423041588,
+   "solo_damage": 0.0,
+   "race_place": 4,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 70.15669755303747,
+   "race_best_lap": 22.571944347168227,
+   "race_hits": 0.0,
+   "race_fault": 0.0,
+   "race_walls": 0,
+   "race_overtakes": 0,
+   "race_passed": 0,
+   "race_draft": 0.015,
+   "race_damage": 0.0
+  },
+  "grandprix": {
+   "solo_laps": 2.289,
+   "solo_best_lap": 21.521444055704745,
+   "solo_damage": 0.184,
+   "race_place": 4,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 85.92502961029021,
+   "race_best_lap": 25.949835851051212,
+   "race_hits": 3.0,
+   "race_fault": 0.0,
+   "race_walls": 3,
+   "race_overtakes": 0,
+   "race_passed": 0,
+   "race_draft": 0.008,
+   "race_damage": 0.109
+  }
+ },
+ "livery": {
+  "colour": "green",
+  "trim": "nose",
+  "trim_colour": "white",
+  "number": 5
+ },
+ "notes_generations": 20
+}

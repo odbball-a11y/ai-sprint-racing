@@ -1,0 +1,61 @@
+{
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium"
+ },
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 0,
+   "aggression": 0.5,
+   "caution": 0.5,
+   "partners": [],
+   "track": "technical",
+   "focus": "technical",
+   "race_academy": {
+    "track": "technical",
+    "gen": 9,
+    "from": "Chunkz",
+    "scoring": "pace"
+   }
+  }
+ ],
+ "aggression": 0.5,
+ "caution": 0.5,
+ "id": "chunkz",
+ "name": "Chunkz",
+ "created": "2026-11-22",
+ "parents": [],
+ "copied_from": "house:chunkz",
+ "career": {
+  "races": 10,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {
+   "oval": 21.479,
+   "speedway": 29.251,
+   "national": 17.197,
+   "esses": 69.676,
+   "grandprix": 32.999
+  }
+ },
+ "livery": {
+  "colour": "orange",
+  "trim": "stripe",
+  "trim_colour": "dark",
+  "number": 12
+ },
+ "race_academy": {
+  "from": "Chunkz",
+  "track": "technical",
+  "gen": 9,
+  "date": "20261122-183358"
+ },
+ "hands": {
+  "limits": true,
+  "delay": 0.1
+ }
+}

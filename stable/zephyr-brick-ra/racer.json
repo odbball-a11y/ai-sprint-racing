@@ -1,0 +1,120 @@
+{
+ "id": "zephyr-brick-ra",
+ "name": "Zephyr Brick RA",
+ "created": "2026-11-20",
+ "aggression": 0.55,
+ "caution": 0.42,
+ "traits": {
+  "top_speed": 2,
+  "accel": 4,
+  "handling": 3,
+  "braking": 3,
+  "weight": "heavy"
+ },
+ "livery": {
+  "colour": "yellow",
+  "trim": "band",
+  "trim_colour": "dark",
+  "number": 20
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.55,
+   "caution": 0.42,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 8,
+   "aggression": 0.55,
+   "caution": 0.42,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v3",
+   "generations": 10,
+   "aggression": 0.55,
+   "caution": 0.42,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Tilly Thunderbolt",
+     "kind": "file",
+     "file": "stable/tilly-thunderbolt/v2/gen_0010.npz",
+     "traits": {
+      "top_speed": 5,
+      "accel": 4,
+      "handling": 2,
+      "braking": 1,
+      "weight": "light"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v4",
+   "generations": 0,
+   "aggression": 0.55,
+   "caution": 0.42,
+   "partners": [],
+   "track": "speedway",
+   "focus": "speedway",
+   "race_academy": {
+    "track": "speedway",
+    "gen": 739,
+    "from": "Zephyr Brick",
+    "scoring": "sliders"
+   }
+  }
+ ],
+ "career": {
+  "races": 0,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {}
+ },
+ "died_at": 461,
+ "died": "2026-11-23",
+ "death_cause": "of old age",
+ "copied_from": "zephyr-brick",
+ "race_academy": {
+  "from": "Zephyr Brick",
+  "track": "speedway",
+  "gen": 739,
+  "date": "20261120-071954"
+ },
+ "status": "dead",
+ "retired_at": 421,
+ "retired_reason": "retired early",
+ "breedings": 0
+}

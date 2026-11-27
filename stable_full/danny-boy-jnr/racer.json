@@ -1,0 +1,76 @@
+{
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium"
+ },
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 0,
+   "aggression": 0.5,
+   "caution": 0.5,
+   "partners": [],
+   "track": "speedway",
+   "focus": "speedway",
+   "track_school": {
+    "track": "speedway",
+    "gen": 123,
+    "lap": 11.43788281343781,
+    "from": "The graduate",
+    "laps": 5,
+    "physics": {
+     "brake_lock": true,
+     "dirty_air": true,
+     "tyre_wear": true,
+     "tyre_grip_loss": 0.5,
+     "tyre_grip_curve": 3.0,
+     "tyre_slide_wear": 3.0
+    }
+   }
+  }
+ ],
+ "aggression": 0.5,
+ "caution": 0.5,
+ "id": "danny-boy-jnr",
+ "name": "DANNY_BOY_JNR",
+ "created": "2026-11-25",
+ "parents": [],
+ "copied_from": "graduate",
+ "career": {
+  "races": 0,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {}
+ },
+ "livery": {
+  "colour": "orange",
+  "trim": "wing",
+  "trim_colour": "dark",
+  "number": 39
+ },
+ "hands": {
+  "limits": true,
+  "delay": 0.1
+ },
+ "track_school": [
+  {
+   "track": "speedway",
+   "gen": 123,
+   "lap": 11.43788281343781,
+   "from": "The graduate",
+   "laps": 5,
+   "physics": {
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true,
+    "tyre_grip_loss": 0.5,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   },
+   "date": "20261125-192536"
+  }
+ ]
+}

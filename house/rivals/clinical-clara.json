@@ -1,0 +1,152 @@
+{
+ "name": "Clinical Clara",
+ "aggression": 1.0,
+ "caution": 0.45,
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium"
+ },
+ "livery": {
+  "colour": "pink",
+  "trim": "wing",
+  "trim_colour": "dark",
+  "number": 15
+ },
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11,
+  "notes": [
+   [
+    "esses",
+    9,
+    "4e911b9a5559e957"
+   ],
+   [
+    "grandprix",
+    9,
+    "cc67893c5a62f5e1"
+   ],
+   [
+    "oval",
+    4,
+    "013dc500ef767b91"
+   ],
+   [
+    "speedway",
+    5,
+    "6a236c863f55517b"
+   ],
+   [
+    "technical",
+    7,
+    "49d3b277bcb65c92"
+   ]
+  ]
+ },
+ "created": "2026-11-14",
+ "generations": 380,
+ "exam": {
+  "oval": {
+   "solo_laps": 2.376,
+   "solo_best_lap": 10.44868694532921,
+   "solo_damage": 0.0,
+   "solo_jitter": 0.691,
+   "solo_slide": 0.0,
+   "race_place": 4,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 37.69156898312424,
+   "race_best_lap": 11.22142198082768,
+   "race_hits": 3.0,
+   "race_fault": 2.5,
+   "race_walls": 0,
+   "race_overtakes": 1,
+   "race_passed": 1,
+   "race_draft": 0.164,
+   "race_damage": 0.083
+  },
+  "speedway": {
+   "solo_laps": 2.292,
+   "solo_best_lap": 13.175877239997865,
+   "solo_damage": 0.0,
+   "solo_jitter": 0.711,
+   "solo_slide": 0.033,
+   "race_place": 4,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 45.33039019764348,
+   "race_best_lap": 14.343131828208428,
+   "race_hits": 3.0,
+   "race_fault": 0.0,
+   "race_walls": 3,
+   "race_overtakes": 0,
+   "race_passed": 0,
+   "race_draft": 0.07,
+   "race_damage": 0.101
+  },
+  "esses": {
+   "solo_laps": 2.212,
+   "solo_best_lap": 16.6950611200539,
+   "solo_damage": 0.0,
+   "solo_jitter": 0.655,
+   "solo_slide": 0.082,
+   "race_place": 4,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 54.75723477070344,
+   "race_best_lap": 17.606164452135424,
+   "race_hits": 0.0,
+   "race_fault": 0.0,
+   "race_walls": 0,
+   "race_overtakes": 0,
+   "race_passed": 0,
+   "race_draft": 0.25,
+   "race_damage": 0.0
+  },
+  "technical": {
+   "solo_laps": 2.005,
+   "solo_best_lap": 23.42685358037397,
+   "solo_damage": 0.0,
+   "solo_jitter": 0.682,
+   "solo_slide": 0.084,
+   "race_place": 4,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 71.95514770894475,
+   "race_best_lap": 22.70832169960939,
+   "race_hits": 4.0,
+   "race_fault": 0.0,
+   "race_walls": 4,
+   "race_overtakes": 0,
+   "race_passed": 0,
+   "race_draft": 0.184,
+   "race_damage": 0.039
+  },
+  "grandprix": {
+   "solo_laps": 2.188,
+   "solo_best_lap": 23.358745510158794,
+   "solo_damage": 0.037,
+   "solo_jitter": 0.624,
+   "solo_slide": 0.052,
+   "race_place": 4,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 80.40454898760126,
+   "race_best_lap": 25.285946415946036,
+   "race_hits": 6.0,
+   "race_fault": 0.0,
+   "race_walls": 6,
+   "race_overtakes": 0,
+   "race_passed": 0,
+   "race_draft": 0.057,
+   "race_damage": 0.379
+  }
+ }
+}

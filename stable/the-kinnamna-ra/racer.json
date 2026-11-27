@@ -1,0 +1,118 @@
+{
+ "id": "the-kinnamna-ra",
+ "name": "the_kinnamna RA",
+ "created": "2026-11-20",
+ "aggression": 0.3,
+ "caution": 0.3,
+ "traits": {
+  "top_speed": 3,
+  "accel": 5,
+  "handling": 3,
+  "braking": 1,
+  "weight": "medium"
+ },
+ "livery": {
+  "colour": "pink",
+  "trim": "nose",
+  "trim_colour": "dark",
+  "number": 34
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 10,
+   "aggression": 0.3,
+   "caution": 0.3,
+   "partners": [
+    {
+     "name": "Full Physics Phil",
+     "kind": "file",
+     "file": "stable/full-physics-phil/v20/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light",
+      "balance": 0,
+      "brakes": "no-abs"
+     }
+    },
+    {
+     "name": "Confused_ElementRA RA",
+     "kind": "file",
+     "file": "stable/confused-elementra-ra/v4/gen_0022.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "light",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   },
+   "academy_test": {
+    "score": 0.1406,
+    "modules": {
+     "1": 0.125,
+     "2": 0.0,
+     "3": 0.312,
+     "4": 0.25,
+     "5": 0.188,
+     "6": 0.125,
+     "7": 0.062,
+     "8": 0.062
+    }
+   }
+  },
+  {
+   "run": "v2",
+   "generations": 0,
+   "aggression": 0.3,
+   "caution": 0.3,
+   "partners": [],
+   "track": "speedway",
+   "focus": "speedway",
+   "race_academy": {
+    "track": "speedway",
+    "gen": 15,
+    "from": "the_kinnamna",
+    "scoring": "sliders"
+   }
+  }
+ ],
+ "career": {
+  "races": 0,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {}
+ },
+ "hands": {
+  "limits": true,
+  "delay": 0.1
+ },
+ "copied_from": "the-kinnamna",
+ "race_academy": {
+  "from": "the_kinnamna",
+  "track": "speedway",
+  "gen": 15,
+  "date": "20261120-193814"
+ },
+ "championship": false,
+ "status": "dead",
+ "retired_at": 506,
+ "retired_reason": "retired early",
+ "breedings": 0,
+ "died_at": 546,
+ "died": "2026-11-27",
+ "death_cause": "of old age"
+}

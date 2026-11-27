@@ -1,0 +1,383 @@
+{
+ "id": "rocket-velvet",
+ "name": "Rocket Velvet",
+ "created": "2026-11-13",
+ "aggression": 0.44,
+ "caution": 0.39,
+ "traits": {
+  "top_speed": 5,
+  "accel": 3,
+  "handling": 2,
+  "braking": 2,
+  "weight": "light"
+ },
+ "livery": {
+  "colour": "orange",
+  "trim": "nose",
+  "trim_colour": "pink",
+  "number": 21
+ },
+ "parents": [
+  "comet-velvet",
+  "fury-thunderbolt"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.44,
+   "caution": 0.39,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 8,
+   "aggression": 0.44,
+   "caution": 0.39,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v3",
+   "generations": 10,
+   "aggression": 0.44,
+   "caution": 0.39,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Fury Thunderbolt",
+     "kind": "file",
+     "file": "stable/fury-thunderbolt/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 5,
+      "accel": 4,
+      "handling": 2,
+      "braking": 1,
+      "weight": "light"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v4",
+   "generations": 10,
+   "aggression": 0.44,
+   "caution": 0.39,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Orbit Slipstream",
+     "kind": "file",
+     "file": "stable/orbit-slipstream/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 4,
+      "accel": 1,
+      "handling": 4,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 4,
+  "podiums": 9,
+  "best_laps": {
+   "oval": 10.508,
+   "speedway": 12.664,
+   "esses": 14.749,
+   "technical": 20.523,
+   "grandprix": 22.8
+  },
+  "titles": 1
+ },
+ "breeding": {
+  "sire": "comet-velvet",
+  "dam": "fury-thunderbolt",
+  "criterion": "fastest",
+  "seed": 3407433265,
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "sire",
+   "handling": "sire",
+   "braking": "dam",
+   "weight": "dam"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "comet-velvet",
+   "name": "Comet Velvet",
+   "aggression": 0.48,
+   "caution": 0.52,
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 2,
+    "braking": 4,
+    "weight": "heavy"
+   },
+   "rating": {
+    "rating": 1017.7492439592585,
+    "sigma": 50.163403617803944,
+    "races": 20,
+    "peak": 1088.27290567477,
+    "tracks": {
+     "oval": 850.5232624078283,
+     "speedway": 842.7648672022839,
+     "esses": 865.8239680191798,
+     "technical": 1027.5510216511252,
+     "grandprix": 991.5581215787101
+    }
+   },
+   "races": 20,
+   "wins": 2,
+   "podiums": 13,
+   "best_laps": {
+    "oval": 10.757,
+    "speedway": 12.943,
+    "esses": 14.639,
+    "technical": 21.753,
+    "grandprix": 22.738
+   },
+   "parents": [
+    "mischief-brick",
+    "vera-velvet"
+   ],
+   "pace": 0.954,
+   "track_pace": {
+    "oval": 0.9472,
+    "speedway": 0.9379,
+    "esses": 0.8626,
+    "technical": 1.0477,
+    "grandprix": 0.9746
+   },
+   "passes": 0.0,
+   "hits": 0.0,
+   "damage": 0.016
+  },
+  "dam": {
+   "id": "fury-thunderbolt",
+   "name": "Fury Thunderbolt",
+   "aggression": 0.49,
+   "caution": 0.45,
+   "traits": {
+    "top_speed": 5,
+    "accel": 4,
+    "handling": 2,
+    "braking": 1,
+    "weight": "light"
+   },
+   "rating": {
+    "rating": 1013.4170455880998,
+    "sigma": 50.1418369051025,
+    "races": 20,
+    "peak": 1113.671958915044,
+    "tracks": {
+     "oval": 815.8885213643648,
+     "speedway": 917.8908022935004,
+     "esses": 768.8827533971262,
+     "technical": 1217.3256060242911,
+     "grandprix": 817.1938636704562
+    }
+   },
+   "races": 20,
+   "wins": 4,
+   "podiums": 13,
+   "best_laps": {
+    "oval": 9.851,
+    "speedway": 11.495,
+    "esses": 13.687,
+    "technical": 19.912,
+    "grandprix": 25.453
+   },
+   "parents": [
+    "zephyr-brick",
+    "storm-thunderbolt"
+   ],
+   "pace": 0.8709,
+   "track_pace": {
+    "oval": 0.8727,
+    "speedway": 0.8266,
+    "esses": 0.7815,
+    "technical": 0.9079,
+    "grandprix": 0.9656
+   },
+   "passes": 0.0,
+   "hits": 0.0,
+   "damage": 0.10900000000000001
+  },
+  "grandparents": {
+   "Comet Velvet": [
+    "Mischief Brick",
+    "Vera Velvet"
+   ],
+   "Fury Thunderbolt": [
+    "Zephyr Brick",
+    "Storm Thunderbolt"
+   ]
+  },
+  "litter": 20,
+  "shortlist": 5,
+  "criterion": "fastest",
+  "criterion_text": "Fastest pace over the five tracks after its mini-camp",
+  "target_pace": 0.9124,
+  "candidates": [
+   {
+    "foal": 6,
+    "trial_rank": 1,
+    "trial_score": 1.052,
+    "pace": 0.9417,
+    "gens_to_target": null,
+    "race_place": 4.0,
+    "passes": 0.0,
+    "hits": 0.0,
+    "damage": 0.134,
+    "run": "cand_05",
+    "chosen": false
+   },
+   {
+    "foal": 18,
+    "trial_rank": 2,
+    "trial_score": 0.99,
+    "pace": 0.9097,
+    "gens_to_target": 3,
+    "race_place": 4.0,
+    "passes": 0.0,
+    "hits": 0.3,
+    "damage": 0.146,
+    "run": "cand_17",
+    "chosen": true
+   },
+   {
+    "foal": 10,
+    "trial_rank": 3,
+    "trial_score": 0.933,
+    "pace": 1.0643,
+    "gens_to_target": null,
+    "race_place": 4.0,
+    "passes": 0.0,
+    "hits": 0.3,
+    "damage": 0.242,
+    "run": "cand_09",
+    "chosen": false
+   },
+   {
+    "foal": 8,
+    "trial_rank": 4,
+    "trial_score": 0.755,
+    "pace": 0.9706,
+    "gens_to_target": null,
+    "race_place": 4.0,
+    "passes": 0.0,
+    "hits": 0.0,
+    "damage": 0.023,
+    "run": "cand_07",
+    "chosen": false
+   },
+   {
+    "foal": 17,
+    "trial_rank": 5,
+    "trial_score": 0.74,
+    "pace": 0.9648,
+    "gens_to_target": null,
+    "race_place": 4.0,
+    "passes": 0.0,
+    "hits": 0.6,
+    "damage": 0.368,
+    "run": "cand_16",
+    "chosen": false
+   }
+  ],
+  "winner": {
+   "foal": 18,
+   "trial_rank": 2,
+   "trial_score": 0.99,
+   "pace": 0.9097,
+   "gens_to_target": 3,
+   "race_place": 4.0,
+   "passes": 0.0,
+   "hits": 0.3,
+   "damage": 0.146,
+   "run": "cand_17",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.44,
+   "caution": 0.39
+  },
+  "traits": {
+   "top_speed": 5,
+   "accel": 3,
+   "handling": 2,
+   "braking": 2,
+   "weight": "light"
+  },
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "sire",
+   "handling": "sire",
+   "braking": "dam",
+   "weight": "dam"
+  },
+  "livery": {
+   "colour": "orange",
+   "trim": "nose",
+   "trim_colour": "pink",
+   "number": 21
+  },
+  "expectations": [
+   "Pace: its parents are 5% quicker than scripted and 13% quicker than scripted; expect similar speed.",
+   "Style: balanced; no strong leaning either way.",
+   "Consistency: neither parent causes many collisions; should race cleanly.",
+   "Car: strongest at top speed; should suit Oval and Speedway.",
+   "Car: light. Quick to accelerate and stop, but easily pushed around.",
+   "Winning stock: its parents have 6 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Esses and least quick at Technical."
+  ]
+ },
+ "status": "dead",
+ "retired_at": 160,
+ "retired_reason": "after 20 races",
+ "breedings": 1,
+ "died_at": 200,
+ "died": "2026-11-13",
+ "death_cause": "of old age"
+}

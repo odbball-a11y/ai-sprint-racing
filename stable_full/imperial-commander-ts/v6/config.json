@@ -1,0 +1,131 @@
+{
+ "format": 2,
+ "population": 300,
+ "elites": 10,
+ "seed": 7,
+ "tracks": [
+  "grandprix"
+ ],
+ "phase2_from": 1000000000,
+ "phase2_start": 1000000000,
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11,
+  "notes": [
+   [
+    "esses",
+    9,
+    "4e911b9a5559e957"
+   ],
+   [
+    "grandprix",
+    9,
+    "cc67893c5a62f5e1"
+   ],
+   [
+    "oval",
+    4,
+    "013dc500ef767b91"
+   ],
+   [
+    "speedway",
+    5,
+    "6a236c863f55517b"
+   ],
+   [
+    "technical",
+    7,
+    "49d3b277bcb65c92"
+   ],
+   [
+    "national",
+    4,
+    "6c1a844c21e805bc"
+   ],
+   [
+    "hatch",
+    7,
+    "7a246f1871607829"
+   ],
+   [
+    "monza",
+    10,
+    "6178d1f78907e0e8"
+   ]
+  ],
+  "hands": {
+   "limits": true,
+   "delay": 0.1
+  }
+ },
+ "races_per_track": 2,
+ "race_bonuses": true,
+ "race_weights": {
+  "place": [
+   3.0,
+   2.0,
+   1.0,
+   0.0
+  ],
+  "laps": 0.5,
+  "damage": 2.0,
+  "fault": 0.25,
+  "walls": 0.03,
+  "overtake": 0.0,
+  "passed": 0.0,
+  "draft": 0.0,
+  "bonus_overtake": 0.06,
+  "bonus_passed": 0.06,
+  "bonus_draft": 0.0,
+  "clean_pass": 0.0,
+  "reach": 0.0,
+  "attack_contact": 0.0
+ },
+ "race_seconds": {
+  "speedway": 30.0,
+  "technical": 46.0,
+  "esses": 36.0,
+  "grandprix": 50.0,
+  "oval": 25.0,
+  "national": 30.0,
+  "hatch": 30.0,
+  "monza": 40.0
+ },
+ "partners": null,
+ "car": {
+  "top_speed": 2,
+  "accel": 4,
+  "handling": 3,
+  "braking": 3,
+  "weight": "light"
+ },
+ "exam_tracks": [
+  "grandprix"
+ ],
+ "solo_share": null,
+ "notes_only": false,
+ "field": 4,
+ "drill_prior": [],
+ "solo_seconds": {
+  "grandprix": 242.0
+ },
+ "style": "balanced",
+ "name": "IMPERIAL_COMMANDER (track school)",
+ "parent": {
+  "file": "trackschool/imperial-commander-grandprix/start.npz"
+ },
+ "inputs": 65,
+ "tuning_id": "74efa01b9b203cc6",
+ "physics": {
+  "brake_lock": true,
+  "dirty_air": true,
+  "tyre_wear": true,
+  "tyre_grip_loss": 0.7,
+  "tyre_grip_curve": 3.0,
+  "tyre_slide_wear": 3.0
+ }
+}

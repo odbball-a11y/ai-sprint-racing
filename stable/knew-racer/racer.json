@@ -1,0 +1,392 @@
+{
+ "id": "knew-racer",
+ "name": "Knew_Racer",
+ "created": "2026-11-14",
+ "aggression": 0.95,
+ "caution": 0.21,
+ "traits": {
+  "top_speed": 2,
+  "accel": 2,
+  "handling": 5,
+  "braking": 3,
+  "weight": "medium",
+  "balance": 0
+ },
+ "livery": {
+  "colour": "blue",
+  "trim": "wing",
+  "trim_colour": "yellow",
+  "number": 11
+ },
+ "parents": [
+  "knew-physics",
+  "rupert-racer-jnr"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.95,
+   "caution": 0.21,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 20,
+   "aggression": 0.95,
+   "caution": 0.21,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Brick_Physics",
+     "kind": "file",
+     "file": "stable/brick-physics/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v3",
+   "generations": 20,
+   "aggression": 0.95,
+   "caution": 0.21,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Brick_Physics",
+     "kind": "file",
+     "file": "stable/brick-physics/v4/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Knew_Physics",
+     "kind": "file",
+     "file": "stable/knew-physics/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v4",
+   "generations": 7,
+   "aggression": 0.95,
+   "caution": 0.21,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Brick_Physics",
+     "kind": "file",
+     "file": "stable/brick-physics/v5/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 30,
+  "wins": 5,
+  "podiums": 14,
+  "best_laps": {
+   "oval": 10.429,
+   "speedway": 12.759,
+   "esses": 15.275,
+   "technical": 22.513,
+   "grandprix": 23.903
+  }
+ },
+ "breeding": {
+  "sire": "knew-physics",
+  "dam": "rupert-racer-jnr",
+  "criterion": "learner",
+  "seed": 3798245342,
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "dam",
+   "braking": "sire",
+   "weight": "dam",
+   "balance": "sire"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "knew-physics",
+   "name": "Knew_Physics",
+   "aggression": 0.9,
+   "caution": 0.3,
+   "traits": {
+    "top_speed": 2,
+    "accel": 4,
+    "handling": 3,
+    "braking": 3,
+    "weight": "light"
+   },
+   "rating": {
+    "rating": 1277.3888049803668,
+    "sigma": 67.30242938285726,
+    "races": 20,
+    "peak": 1425.395572507075,
+    "tracks": {
+     "oval": 1093.8655738379705,
+     "speedway": 1594.9586976753735,
+     "esses": 1099.259893047454,
+     "technical": 1146.8904296654052,
+     "grandprix": 1154.769408484377
+    }
+   },
+   "races": 20,
+   "wins": 11,
+   "podiums": 15,
+   "best_laps": {
+    "oval": 10.879,
+    "speedway": 13.561,
+    "esses": 15.754,
+    "technical": 22.468,
+    "grandprix": 23.499
+   },
+   "parents": [],
+   "pace": 0.9755,
+   "track_pace": {
+    "oval": 0.9538,
+    "speedway": 1.0143,
+    "esses": 0.9678,
+    "technical": 0.9553,
+    "grandprix": 0.9861
+   },
+   "passes": 4.8,
+   "hits": 5.9,
+   "damage": 0.3672
+  },
+  "dam": {
+   "id": "rupert-racer-jnr",
+   "name": "Rupert_Racer_Jnr",
+   "aggression": 1.0,
+   "caution": 0.1,
+   "traits": {
+    "top_speed": 1,
+    "accel": 1,
+    "handling": 5,
+    "braking": 5,
+    "weight": "medium"
+   },
+   "rating": {
+    "rating": 1211.3409967455032,
+    "sigma": 52.58956051848006,
+    "races": 20,
+    "peak": 1518.9092472391008,
+    "tracks": {
+     "oval": 1030.560056927293,
+     "speedway": 1485.9635455049902,
+     "esses": 1129.7250859784692,
+     "technical": 1120.7165456962143,
+     "grandprix": 981.8021369895156
+    }
+   },
+   "races": 20,
+   "wins": 6,
+   "podiums": 12,
+   "best_laps": {
+    "oval": 10.795,
+    "speedway": 13.07,
+    "esses": 15.834,
+    "technical": 23.169,
+    "grandprix": 38.184
+   },
+   "parents": [],
+   "pace": 0.9794,
+   "track_pace": {
+    "oval": 0.929,
+    "speedway": 0.9307,
+    "esses": 0.8995,
+    "technical": 1.0371,
+    "grandprix": 1.1007
+   },
+   "passes": 0.8,
+   "hits": 1.3,
+   "damage": 0.11779999999999999
+  },
+  "grandparents": {
+   "Knew_Physics": [],
+   "Rupert_Racer_Jnr": []
+  },
+  "litter": 20,
+  "shortlist": 5,
+  "criterion": "learner",
+  "criterion_text": "Quickest learner: fewest generations to match its parents' pace",
+  "target_pace": 0.9775,
+  "candidates": [
+   {
+    "foal": 15,
+    "trial_rank": 1,
+    "trial_score": 1.762,
+    "pace": 0.961,
+    "gens_to_target": 2,
+    "race_place": 3.0,
+    "passes": 3.0,
+    "hits": 3.0,
+    "damage": 0.28,
+    "run": "cand_14",
+    "chosen": true
+   },
+   {
+    "foal": 16,
+    "trial_rank": 2,
+    "trial_score": 1.726,
+    "pace": 0.9815,
+    "gens_to_target": null,
+    "race_place": 2.2,
+    "passes": 2.2,
+    "hits": 2.8,
+    "damage": 0.206,
+    "run": "cand_15",
+    "chosen": false
+   },
+   {
+    "foal": 3,
+    "trial_rank": 3,
+    "trial_score": 1.696,
+    "pace": 0.9956,
+    "gens_to_target": null,
+    "race_place": 2.6,
+    "passes": 3.0,
+    "hits": 4.4,
+    "damage": 0.315,
+    "run": "cand_02",
+    "chosen": false
+   },
+   {
+    "foal": 20,
+    "trial_rank": 4,
+    "trial_score": 1.618,
+    "pace": 1.0039,
+    "gens_to_target": null,
+    "race_place": 4.0,
+    "passes": 0.2,
+    "hits": 0.4,
+    "damage": 0.115,
+    "run": "cand_19",
+    "chosen": false
+   },
+   {
+    "foal": 5,
+    "trial_rank": 5,
+    "trial_score": 1.615,
+    "pace": 1.0105,
+    "gens_to_target": null,
+    "race_place": 3.4,
+    "passes": 2.0,
+    "hits": 3.3,
+    "damage": 0.119,
+    "run": "cand_04",
+    "chosen": false
+   }
+  ],
+  "winner": {
+   "foal": 15,
+   "trial_rank": 1,
+   "trial_score": 1.762,
+   "pace": 0.961,
+   "gens_to_target": 2,
+   "race_place": 3.0,
+   "passes": 3.0,
+   "hits": 3.0,
+   "damage": 0.28,
+   "run": "cand_14",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.95,
+   "caution": 0.21
+  },
+  "traits": {
+   "top_speed": 2,
+   "accel": 2,
+   "handling": 5,
+   "braking": 3,
+   "weight": "medium",
+   "balance": 0
+  },
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "dam",
+   "braking": "sire",
+   "weight": "dam",
+   "balance": "sire"
+  },
+  "livery": {
+   "colour": "blue",
+   "trim": "wing",
+   "trim_colour": "yellow",
+   "number": 11
+  },
+  "expectations": [
+   "Pace: its parents are 2% quicker than scripted and 2% quicker than scripted; expect similar speed.",
+   "Style: likely an attacker. Expect passes, and some knocks.",
+   "Overtaking: both sides of the family pass well in traffic.",
+   "Car: strongest at handling; should suit Esses and the hairpins.",
+   "Winning stock: its parents have 17 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Esses and least quick at Grand Prix."
+  ]
+ },
+ "status": "dead",
+ "retired_at": 250,
+ "retired_reason": "retired early",
+ "breedings": 2,
+ "died_at": 290,
+ "died": "2026-11-15",
+ "death_cause": "of old age"
+}

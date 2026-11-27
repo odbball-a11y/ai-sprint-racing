@@ -1,0 +1,158 @@
+{
+ "name": "Chip_Monster",
+ "aggression": 0.5,
+ "caution": 0.5,
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium"
+ },
+ "livery": {
+  "colour": "white",
+  "trim": "nose",
+  "trim_colour": "dark",
+  "number": 23
+ },
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11,
+  "notes": [
+   [
+    "esses",
+    9,
+    "4e911b9a5559e957"
+   ],
+   [
+    "grandprix",
+    9,
+    "cc67893c5a62f5e1"
+   ],
+   [
+    "oval",
+    4,
+    "013dc500ef767b91"
+   ],
+   [
+    "speedway",
+    5,
+    "6a236c863f55517b"
+   ],
+   [
+    "technical",
+    7,
+    "49d3b277bcb65c92"
+   ],
+   [
+    "national",
+    4,
+    "6c1a844c21e805bc"
+   ],
+   [
+    "hatch",
+    7,
+    "7a246f1871607829"
+   ],
+   [
+    "monza",
+    10,
+    "6178d1f78907e0e8"
+   ]
+  ],
+  "hands": {
+   "limits": true,
+   "delay": 0.1
+  }
+ },
+ "created": "2026-11-22",
+ "copied_from": "The graduate_ACNIGHT",
+ "generations": 82,
+ "exam": {
+  "speedway": {
+   "solo_laps": 1.876,
+   "solo_best_lap": 15.558699695716882,
+   "solo_damage": 0.0,
+   "solo_jitter": 1.972,
+   "solo_slide": 0.0,
+   "solo_wear": 0.107,
+   "solo_lap_times": [
+    15.559
+   ],
+   "race_place": 4,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 49.38448041758312,
+   "race_best_lap": 15.864327303723151,
+   "race_hits": 0.0,
+   "race_fault": 0.0,
+   "race_walls": 0,
+   "race_overtakes": 0,
+   "race_passed": 0,
+   "race_draft": 0.09,
+   "race_damage": 0.0
+  }
+ },
+ "training": [
+  {
+   "by": "race_academy_selfplay",
+   "tracks": [
+    "oval",
+    "speedway",
+    "esses",
+    "technical",
+    "grandprix"
+   ],
+   "laps": 10,
+   "scoring": "pace",
+   "gens": 12,
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true,
+    "tyre_wear_rate": 1.0,
+    "tyre_grip_loss": 0.7,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   },
+   "date": "20261122-151740"
+  }
+ ],
+ "race_academy": [
+  {
+   "gen": 70,
+   "from": "Chip_Monster",
+   "tracks": [
+    "oval",
+    "speedway",
+    "esses",
+    "technical",
+    "grandprix"
+   ],
+   "scoring": "pace",
+   "physics": {
+    "scrub": true,
+    "friction_circle": true,
+    "two_grip": true,
+    "weight_transfer": true,
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true,
+    "tyre_wear_rate": 1.0,
+    "tyre_grip_loss": 0.7,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   },
+   "date": "20261123-072553",
+   "races": 123
+  }
+ ]
+}

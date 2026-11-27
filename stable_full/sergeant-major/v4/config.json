@@ -1,0 +1,231 @@
+{
+ "format": 2,
+ "population": 40,
+ "elites": 4,
+ "seed": 11,
+ "tracks": [
+  "esses",
+  "oval",
+  "grandprix",
+  "speedway",
+  "technical"
+ ],
+ "phase2_from": 1,
+ "phase2_start": 1,
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11,
+  "notes": [
+   [
+    "esses",
+    9,
+    "4e911b9a5559e957"
+   ],
+   [
+    "grandprix",
+    9,
+    "cc67893c5a62f5e1"
+   ],
+   [
+    "oval",
+    4,
+    "013dc500ef767b91"
+   ],
+   [
+    "speedway",
+    5,
+    "6a236c863f55517b"
+   ],
+   [
+    "technical",
+    7,
+    "49d3b277bcb65c92"
+   ],
+   [
+    "national",
+    4,
+    "6c1a844c21e805bc"
+   ],
+   [
+    "hatch",
+    7,
+    "7a246f1871607829"
+   ],
+   [
+    "monza",
+    10,
+    "6178d1f78907e0e8"
+   ]
+  ],
+  "hands": {
+   "limits": true,
+   "delay": 0.1
+  }
+ },
+ "races_per_track": 2,
+ "race_bonuses": true,
+ "race_weights": {
+  "place": [
+   3.3,
+   2.05,
+   0.8,
+   0.0
+  ],
+  "laps": 0.5,
+  "damage": 2.38,
+  "fault": 0.465,
+  "walls": 0.082,
+  "overtake": 0.0,
+  "passed": 0.2,
+  "draft": 0.0,
+  "bonus_overtake": 0.0,
+  "bonus_passed": 0.06,
+  "bonus_draft": 0.0,
+  "clean_pass": 1.15,
+  "reach": 0.45999999999999996,
+  "attack_contact": 0.0,
+  "craft_tailgate": 0.5,
+  "passing": true
+ },
+ "race_seconds": {
+  "speedway": 30.0,
+  "technical": 46.0,
+  "esses": 36.0,
+  "grandprix": 50.0,
+  "oval": 25.0,
+  "national": 30.0,
+  "hatch": 30.0,
+  "monza": 40.0
+ },
+ "partners": [
+  {
+   "name": "Chunkz",
+   "kind": "file",
+   "file": "raceacademy/session/car1/current.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   },
+   "hands": {
+    "limits": true,
+    "delay": 0.1
+   }
+  },
+  {
+   "name": "Rupert_Racer",
+   "kind": "file",
+   "file": "raceacademy/session/car2/current.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 5,
+    "handling": 3,
+    "braking": 1,
+    "weight": "medium"
+   },
+   "hands": {
+    "limits": true,
+    "delay": 0.1
+   }
+  },
+  {
+   "name": "IMPERIAL_COMMANDER",
+   "kind": "file",
+   "file": "raceacademy/session/car3/current.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 4,
+    "handling": 3,
+    "braking": 3,
+    "weight": "light"
+   },
+   "hands": {
+    "limits": true,
+    "delay": 0.1
+   }
+  },
+  {
+   "name": "Chunkz",
+   "kind": "file",
+   "file": "raceacademy/session/car4/current.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   },
+   "hands": {
+    "limits": true,
+    "delay": 0.1
+   }
+  },
+  {
+   "name": "Rupert_Racer",
+   "kind": "file",
+   "file": "raceacademy/session/car5/current.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 5,
+    "handling": 3,
+    "braking": 1,
+    "weight": "medium"
+   },
+   "hands": {
+    "limits": true,
+    "delay": 0.1
+   }
+  }
+ ],
+ "car": {
+  "top_speed": 1,
+  "accel": 3,
+  "handling": 5,
+  "braking": 3,
+  "weight": "light"
+ },
+ "exam_tracks": [
+  "esses",
+  "oval",
+  "grandprix",
+  "speedway",
+  "technical"
+ ],
+ "solo_share": 0.1,
+ "notes_only": false,
+ "field": 4,
+ "drill_prior": [],
+ "derby": {
+  "fixed_field": true,
+  "scoring": "sliders",
+  "laps": 10,
+  "races_per_track": 1,
+  "seconds": 180.0
+ },
+ "physics": {
+  "scrub": true,
+  "friction_circle": true,
+  "two_grip": true,
+  "weight_transfer": true,
+  "brake_lock": true,
+  "dirty_air": true,
+  "tyre_wear": true,
+  "tyre_wear_rate": 1.0,
+  "tyre_grip_loss": 0.7,
+  "tyre_grip_curve": 3.0,
+  "tyre_slide_wear": 3.0
+ },
+ "style": "balanced",
+ "name": "SERGEANT_MAJOR (race academy)",
+ "parent": {
+  "file": "raceacademy/session/car0/start.npz"
+ },
+ "inputs": 65,
+ "tuning_id": "74efa01b9b203cc6"
+}

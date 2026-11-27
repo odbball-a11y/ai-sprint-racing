@@ -1,0 +1,55 @@
+{
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium"
+ },
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 0,
+   "aggression": 0.5,
+   "caution": 0.5,
+   "partners": [],
+   "track": "oval",
+   "focus": "oval",
+   "race_academy": {
+    "track": "oval",
+    "gen": 300,
+    "from": "The graduate",
+    "scoring": "champ"
+   }
+  }
+ ],
+ "aggression": 0.5,
+ "caution": 0.5,
+ "id": "graduate-300",
+ "name": "GRADUATE_300",
+ "created": "2026-11-26",
+ "parents": [],
+ "copied_from": "graduate",
+ "career": {
+  "races": 0,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {}
+ },
+ "livery": {
+  "colour": "lime",
+  "trim": "stripe",
+  "trim_colour": "dark",
+  "number": 16
+ },
+ "hands": {
+  "limits": true,
+  "delay": 0.1
+ },
+ "race_academy": {
+  "from": "The graduate",
+  "track": "oval",
+  "gen": 300,
+  "date": "20261126-103832"
+ }
+}

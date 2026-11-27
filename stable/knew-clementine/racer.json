@@ -1,0 +1,531 @@
+{
+ "id": "knew-clementine",
+ "name": "Knew_Clementine",
+ "created": "2026-11-20",
+ "aggression": 0.86,
+ "caution": 0.56,
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium",
+  "balance": -1
+ },
+ "livery": {
+  "colour": "white",
+  "trim": "wing",
+  "trim_colour": "pink",
+  "number": 16
+ },
+ "parents": [
+  "house-clinical-clara",
+  "knew-clara"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.86,
+   "caution": 0.56,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 20,
+   "aggression": 0.86,
+   "caution": 0.56,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_Chemistry",
+     "kind": "file",
+     "file": "stable/knew-chemistry/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Knew_Clara",
+     "kind": "file",
+     "file": "stable/knew-clara/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Chemistry",
+     "kind": "file",
+     "file": "stable/confused-chemistry/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 4,
+      "braking": 4,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Biologically_Zoe",
+     "kind": "file",
+     "file": "stable/biologically-zoe/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "plan": {
+    "plan": {
+     "scoring": "sliders",
+     "focus": null,
+     "laps": 3,
+     "field": 6,
+     "solo_share": 0.3,
+     "partners": [
+      "self",
+      "racer:knew-chemistry",
+      "racer:knew-zoe",
+      "racer:confused-racer",
+      "racer:knew-clara",
+      "racer:confused-chemistry",
+      "racer:biologically-zoe"
+     ]
+    },
+    "base": {
+     "aggression": null,
+     "caution": null
+    },
+    "pace": {
+     "pace": 1.0,
+     "clean_pass": 1.5,
+     "place": 1.0,
+     "wall": 1.0,
+     "fault": 2.0,
+     "damage": 10.0,
+     "dnf": 30.0,
+     "offtrack": 0.5,
+     "smooth": 1.0
+    },
+    "sliders": {
+     "place": 0.8,
+     "laps": 0.8,
+     "clean_pass": 3.0,
+     "reach": 1.2,
+     "overtake": 1.2,
+     "passed": 0.8,
+     "damage": 2.3,
+     "fault": 1.3,
+     "walls": 2.3,
+     "attack_contact": 0.8
+    }
+   },
+   "academy_test": {
+    "score": 0.1719,
+    "modules": {
+     "1": 0.125,
+     "2": 0.125,
+     "3": 0.312,
+     "4": 0.125,
+     "5": 0.125,
+     "6": 0.25,
+     "7": 0.312,
+     "8": 0.0
+    }
+   }
+  },
+  {
+   "run": "v3",
+   "generations": 27,
+   "aggression": 0.86,
+   "caution": 0.56,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_Chemistry",
+     "kind": "file",
+     "file": "stable/knew-chemistry/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Knew_Clara",
+     "kind": "file",
+     "file": "stable/knew-clara/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Chemistry",
+     "kind": "file",
+     "file": "stable/confused-chemistry/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 4,
+      "braking": 4,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Biologically_Zoe",
+     "kind": "file",
+     "file": "stable/biologically-zoe/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true,
+    "tyre_grip_loss": true,
+    "tyre_grip_curve": true,
+    "tyre_slide_wear": true
+   }
+  }
+ ],
+ "career": {
+  "races": 51,
+  "wins": 8,
+  "podiums": 24,
+  "best_laps": {
+   "oval": 10.256,
+   "speedway": 12.718,
+   "esses": 14.341,
+   "technical": 23.597,
+   "national": 12.198,
+   "grandprix": 26.763
+  },
+  "titles": 2
+ },
+ "breeding": {
+  "sire": "house-clinical-clara",
+  "dam": "knew-clara",
+  "criterion": "fastest",
+  "seed": 4133267825,
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "dam",
+   "braking": "sire",
+   "weight": "sire",
+   "balance": "dam"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "house-clinical-clara",
+   "name": "Clinical Clara",
+   "aggression": 1.0,
+   "caution": 0.45,
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   },
+   "rating": null,
+   "races": 0,
+   "wins": 0,
+   "podiums": 0,
+   "best_laps": {},
+   "parents": [],
+   "pace": 0.9685,
+   "track_pace": {
+    "oval": 0.9102,
+    "speedway": 0.9425,
+    "esses": 0.9611,
+    "technical": 1.0553,
+    "grandprix": 0.9737
+   },
+   "passes": 0.2,
+   "hits": 0.5,
+   "damage": 0.1204
+  },
+  "dam": {
+   "id": "knew-clara",
+   "name": "Knew_Clara",
+   "aggression": 0.87,
+   "caution": 0.44,
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "light",
+    "balance": -1
+   },
+   "rating": {
+    "rating": 1186.742604232599,
+    "sigma": 31.29703272529442,
+    "races": 50,
+    "peak": 1480.1411952036742,
+    "tracks": {
+     "oval": 1167.135774574159,
+     "speedway": 1118.1956190299718,
+     "esses": 1239.9615456309202,
+     "technical": 1009.7145171443881,
+     "grandprix": 1136.9031697825203,
+     "national": 856.5671088216143
+    }
+   },
+   "races": 50,
+   "wins": 9,
+   "podiums": 27,
+   "best_laps": {
+    "oval": 9.898,
+    "speedway": 12.127,
+    "esses": 14.743,
+    "technical": 23.172,
+    "grandprix": 25.016,
+    "national": 13.33
+   },
+   "parents": [
+    "knew-zoe",
+    "house-clinical-clara"
+   ],
+   "pace": 0.9757,
+   "track_pace": {
+    "oval": 0.9051,
+    "speedway": 0.9355,
+    "esses": 0.8865,
+    "technical": 1.0475,
+    "grandprix": 1.1038
+   },
+   "passes": 1.0,
+   "hits": 0.7,
+   "damage": 0.2806
+  },
+  "grandparents": {
+   "Clinical Clara": [],
+   "Knew_Clara": [
+    "Knew_zOE",
+    "Clinical Clara"
+   ]
+  },
+  "litter": 50,
+  "shortlist": 3,
+  "criterion": "fastest",
+  "method": "mixed",
+  "trial": {
+   "parents_pace": [
+    0.9698,
+    1.1112
+   ],
+   "foal_pace": 0.9828,
+   "vs_parents": -0.0555,
+   "litter_best": 0.9634
+  },
+  "criterion_text": "Fastest pace over the five tracks after its mini-camp",
+  "target_pace": 0.9721,
+  "candidates": [
+   {
+    "foal": 22,
+    "trial_rank": 1,
+    "trial_score": -1.113,
+    "trial_pace": 0.9812,
+    "made_by": "dominant",
+    "race_check": {
+     "place": 3.4,
+     "damage": 0.211
+    },
+    "pace": 0.9674,
+    "gens_to_target": 1,
+    "race_place": 3.2,
+    "passes": 1.2,
+    "hits": 1.2,
+    "damage": 0.232,
+    "run": "cand_21",
+    "chosen": false
+   },
+   {
+    "foal": 47,
+    "trial_rank": 2,
+    "trial_score": -1.115,
+    "trial_pace": 0.9828,
+    "made_by": "blend",
+    "race_check": {
+     "place": 2.6,
+     "damage": 0.179
+    },
+    "pace": 0.9554,
+    "gens_to_target": 1,
+    "race_place": 2.2,
+    "passes": 2.0,
+    "hits": 1.1,
+    "damage": 0.221,
+    "run": "cand_46",
+    "chosen": true
+   },
+   {
+    "foal": 23,
+    "trial_rank": 3,
+    "trial_score": -1.118,
+    "trial_pace": 0.9966,
+    "made_by": "blend",
+    "race_check": {
+     "place": 3.0,
+     "damage": 0.236
+    },
+    "pace": 0.9742,
+    "gens_to_target": null,
+    "race_place": 2.4,
+    "passes": 1.6,
+    "hits": 1.1,
+    "damage": 0.311,
+    "run": "cand_22",
+    "chosen": false
+   }
+  ],
+  "winner": {
+   "foal": 47,
+   "trial_rank": 2,
+   "trial_score": -1.115,
+   "trial_pace": 0.9828,
+   "made_by": "blend",
+   "race_check": {
+    "place": 2.6,
+    "damage": 0.179
+   },
+   "pace": 0.9554,
+   "gens_to_target": 1,
+   "race_place": 2.2,
+   "passes": 2.0,
+   "hits": 1.1,
+   "damage": 0.221,
+   "run": "cand_46",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.86,
+   "caution": 0.56
+  },
+  "traits": {
+   "top_speed": 3,
+   "accel": 3,
+   "handling": 3,
+   "braking": 3,
+   "weight": "medium",
+   "balance": -1
+  },
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "dam",
+   "braking": "sire",
+   "weight": "sire",
+   "balance": "dam"
+  },
+  "livery": {
+   "colour": "white",
+   "trim": "wing",
+   "trim_colour": "pink",
+   "number": 16
+  },
+  "expectations": [
+   "Pace: its parents are 3% quicker than scripted and 2% quicker than scripted; expect similar speed.",
+   "Style: bold but tidy, if the mix works. Could be special, could be confused.",
+   "Winning stock: its parents have 9 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Oval and least quick at Technical."
+  ]
+ },
+ "status": "dead",
+ "retired_at": 431,
+ "retired_reason": "after 50 races",
+ "breedings": 3,
+ "died_at": 471,
+ "died": "2026-11-23",
+ "death_cause": "of old age"
+}

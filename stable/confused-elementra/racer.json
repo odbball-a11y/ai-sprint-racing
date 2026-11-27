@@ -1,0 +1,124 @@
+{
+ "id": "confused-elementra",
+ "name": "Confused_ElementRA",
+ "created": "2026-11-20",
+ "aggression": 0.77,
+ "caution": 0.2,
+ "traits": {
+  "top_speed": 2,
+  "accel": 2,
+  "handling": 5,
+  "braking": 3,
+  "weight": "light",
+  "balance": 0
+ },
+ "livery": {
+  "colour": "blue",
+  "trim": "wing",
+  "trim_colour": "white",
+  "number": 19
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.77,
+   "caution": 0.2,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 20,
+   "aggression": 0.77,
+   "caution": 0.2,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Full Physics Phil",
+     "kind": "file",
+     "file": "stable/full-physics-phil/v20/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light",
+      "balance": 0,
+      "brakes": "no-abs"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   },
+   "academy_test": {
+    "score": 0.2266,
+    "modules": {
+     "1": 0.125,
+     "2": 0.25,
+     "3": 0.312,
+     "4": 0.562,
+     "5": 0.25,
+     "6": 0.312,
+     "7": 0.0,
+     "8": 0.0
+    }
+   }
+  },
+  {
+   "run": "v3",
+   "generations": 0,
+   "aggression": 0.77,
+   "caution": 0.2,
+   "partners": [],
+   "track": "speedway",
+   "focus": "speedway",
+   "race_academy": {
+    "track": "speedway",
+    "gen": 720,
+    "from": "Confused_Element",
+    "scoring": "sliders"
+   }
+  }
+ ],
+ "career": {
+  "races": 0,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {}
+ },
+ "hands": {
+  "limits": true,
+  "delay": 0.1
+ },
+ "copied_from": "confused-element",
+ "race_academy": {
+  "from": "Confused_Element",
+  "track": "speedway",
+  "gen": 720,
+  "date": "20261120-071944"
+ },
+ "championship": false,
+ "status": "dead",
+ "retired_at": 506,
+ "retired_reason": "retired early",
+ "breedings": 0,
+ "died_at": 546,
+ "died": "2026-11-27",
+ "death_cause": "of old age"
+}

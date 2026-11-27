@@ -1,0 +1,789 @@
+{
+ "id": "handy-hal",
+ "name": "Handy Hal",
+ "created": "2026-11-17",
+ "aggression": 0.5,
+ "caution": 0.5,
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium",
+  "brakes": "no-abs"
+ },
+ "livery": {
+  "colour": "purple",
+  "trim": "wing",
+  "trim_colour": "white",
+  "number": 28
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 20,
+   "aggression": 0.5,
+   "caution": 0.5,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Barnaby Brick",
+     "kind": "file",
+     "file": "stable/barnaby-brick/v2/gen_0010.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 2,
+      "handling": 3,
+      "braking": 4,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Flash Velvet",
+     "kind": "file",
+     "file": "stable/flash-velvet/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Gus Granite",
+     "kind": "file",
+     "file": "stable/gus-granite/v2/gen_0010.npz",
+     "traits": {
+      "top_speed": 4,
+      "accel": 3,
+      "handling": 2,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Mischief Brick",
+     "kind": "file",
+     "file": "stable/mischief-brick/v4/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 3,
+      "braking": 4,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Nora Nimble",
+     "kind": "file",
+     "file": "stable/nora-nimble/v2/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Sally Slipstream",
+     "kind": "file",
+     "file": "stable/sally-slipstream/v2/gen_0010.npz",
+     "traits": {
+      "top_speed": 4,
+      "accel": 2,
+      "handling": 3,
+      "braking": 3,
+      "weight": "medium"
+     }
+    },
+    {
+     "name": "Tilly Thunderbolt",
+     "kind": "file",
+     "file": "stable/tilly-thunderbolt/v2/gen_0010.npz",
+     "traits": {
+      "top_speed": 5,
+      "accel": 4,
+      "handling": 2,
+      "braking": 1,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Vera Velvet",
+     "kind": "file",
+     "file": "stable/vera-velvet/v2/gen_0010.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "medium"
+     }
+    },
+    {
+     "name": "Zephyr Brick",
+     "kind": "file",
+     "file": "stable/zephyr-brick/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Ace Thunderbolt",
+     "kind": "file",
+     "file": "stable/ace-thunderbolt/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 5,
+      "accel": 4,
+      "handling": 2,
+      "braking": 1,
+      "weight": "medium"
+     }
+    },
+    {
+     "name": "Brick_Physics",
+     "kind": "file",
+     "file": "stable/brick-physics/v5/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Brick_Top",
+     "kind": "file",
+     "file": "stable/brick-top/v1/gen_0003.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 5,
+      "handling": 1,
+      "braking": 3,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Cinder Brick",
+     "kind": "file",
+     "file": "stable/cinder-brick/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 4,
+      "braking": 2,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Comet Brick",
+     "kind": "file",
+     "file": "stable/comet-brick/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 4,
+      "braking": 4,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Comet Velvet",
+     "kind": "file",
+     "file": "stable/comet-velvet/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 2,
+      "braking": 4,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Dash Brick",
+     "kind": "file",
+     "file": "stable/dash-brick/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 2,
+      "handling": 4,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Echo Brick",
+     "kind": "file",
+     "file": "stable/echo-brick/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 4,
+      "handling": 1,
+      "braking": 4,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Flash Brick",
+     "kind": "file",
+     "file": "stable/flash-brick/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 4,
+      "braking": 4,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Fury Thunderbolt",
+     "kind": "file",
+     "file": "stable/fury-thunderbolt/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 5,
+      "accel": 4,
+      "handling": 2,
+      "braking": 1,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Indigo Slipstream",
+     "kind": "file",
+     "file": "stable/indigo-slipstream/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 2,
+      "handling": 3,
+      "braking": 4,
+      "weight": "medium"
+     }
+    },
+    {
+     "name": "Kestrel Brick",
+     "kind": "file",
+     "file": "stable/kestrel-brick/v4/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 5,
+      "handling": 1,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Kestrel Velvet",
+     "kind": "file",
+     "file": "stable/kestrel-velvet/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Knew_Physics",
+     "kind": "file",
+     "file": "stable/knew-physics/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Nova Brick",
+     "kind": "file",
+     "file": "stable/nova-brick/v4/gen_0019.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 5,
+      "handling": 1,
+      "braking": 3,
+      "weight": "medium"
+     }
+    },
+    {
+     "name": "Orbit Slipstream",
+     "kind": "file",
+     "file": "stable/orbit-slipstream/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 4,
+      "accel": 1,
+      "handling": 4,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Rocket Velvet",
+     "kind": "file",
+     "file": "stable/rocket-velvet/v4/gen_0010.npz",
+     "traits": {
+      "top_speed": 5,
+      "accel": 3,
+      "handling": 2,
+      "braking": 2,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Rupert_Racer_Jnr",
+     "kind": "file",
+     "file": "stable/rupert-racer-jnr/v2/gen_0020.npz",
+     "traits": {
+      "top_speed": 1,
+      "accel": 1,
+      "handling": 5,
+      "braking": 5,
+      "weight": "medium"
+     }
+    },
+    {
+     "name": "Sparks Velvet",
+     "kind": "file",
+     "file": "stable/sparks-velvet/v5/gen_0010.npz",
+     "traits": {
+      "top_speed": 5,
+      "accel": 1,
+      "handling": 3,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Storm Slipstream",
+     "kind": "file",
+     "file": "stable/storm-slipstream/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 5,
+      "accel": 1,
+      "handling": 3,
+      "braking": 3,
+      "weight": "medium"
+     }
+    },
+    {
+     "name": "Storm Thunderbolt",
+     "kind": "file",
+     "file": "stable/storm-thunderbolt/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 5,
+      "accel": 4,
+      "handling": 2,
+      "braking": 1,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Vortex Brick",
+     "kind": "file",
+     "file": "stable/vortex-brick/v3/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Xena Brick",
+     "kind": "file",
+     "file": "stable/xena-brick/v4/gen_0010.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 2,
+      "braking": 4,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Zigzag Brick",
+     "kind": "file",
+     "file": "stable/zigzag-brick/v4/gen_0020.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 5,
+      "handling": 1,
+      "braking": 3,
+      "weight": "medium"
+     }
+    },
+    {
+     "name": "Zigzag Slipstream",
+     "kind": "file",
+     "file": "stable/zigzag-slipstream/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 5,
+      "accel": 2,
+      "handling": 3,
+      "braking": 2,
+      "weight": "medium"
+     }
+    },
+    {
+     "name": "Full_Throttle",
+     "kind": "file",
+     "file": "stable/full-throttle/v2/gen_0030.npz",
+     "traits": {
+      "top_speed": 4,
+      "accel": 4,
+      "handling": 2,
+      "braking": 2,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Knew_Chemistry",
+     "kind": "file",
+     "file": "stable/knew-chemistry/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Knew_Racer",
+     "kind": "file",
+     "file": "stable/knew-racer/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Knew_zOE",
+     "kind": "file",
+     "file": "stable/knew-zoe/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Brick_layer",
+     "kind": "file",
+     "file": "stable/brick-layer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 5,
+      "handling": 2,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Knew_Clara",
+     "kind": "file",
+     "file": "stable/knew-clara/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "Zappy_Clara",
+     "kind": "file",
+     "file": "stable/zappy-clara/v2/gen_0020.npz",
+     "traits": {
+      "top_speed": 4,
+      "accel": 3,
+      "handling": 3,
+      "braking": 2,
+      "weight": "medium",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Confused_Chemistry",
+     "kind": "file",
+     "file": "stable/confused-chemistry/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 4,
+      "braking": 4,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Zappy_Racer",
+     "kind": "file",
+     "file": "stable/zappy-racer/v3/gen_0017.npz",
+     "traits": {
+      "top_speed": 4,
+      "accel": 2,
+      "handling": 3,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Apex Ada",
+     "kind": "file",
+     "file": "stable/apex-ada/v1/gen_0050.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 4,
+      "braking": 2,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Momentum Max",
+     "kind": "file",
+     "file": "stable/momentum-max/v1/gen_0050.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 4,
+      "handling": 2,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Physical_Chemist",
+     "kind": "file",
+     "file": "stable/physical-chemist/v2/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light",
+      "balance": -2
+     }
+    },
+    {
+     "name": "Velocity Vic",
+     "kind": "file",
+     "file": "stable/velocity-vic/v1/gen_0050.npz",
+     "traits": {
+      "top_speed": 4,
+      "accel": 3,
+      "handling": 3,
+      "braking": 2,
+      "weight": "medium"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 0,
+   "aggression": 0.5,
+   "caution": 0.5,
+   "partners": [],
+   "track": "speedway",
+   "focus": null,
+   "academy": {
+    "gen": 20
+   }
+  },
+  {
+   "run": "v3",
+   "generations": 20,
+   "aggression": 0.5,
+   "caution": 0.5,
+   "partners": [],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "pass_share",
+      "label": "share of slower cars passed cleanly",
+      "area": "overtaking",
+      "unit": "%",
+      "value": 0.0,
+      "percentile": 0.0,
+      "noise": 0.0825
+     },
+     {
+      "key": "race_place",
+      "label": "place in a six-car race with the house rivals",
+      "area": "racing",
+      "unit": "",
+      "value": 5.4,
+      "percentile": 0.0,
+      "noise": 0.5185
+     },
+     {
+      "key": "recover_walls",
+      "label": "barrier hits after a big moment",
+      "area": "recovery",
+      "unit": "",
+      "value": 1.0,
+      "percentile": 0.05,
+      "noise": 0.1296
+     },
+     {
+      "key": "pace",
+      "label": "lap pace v the scripted car (same car)",
+      "area": "pace",
+      "unit": "x",
+      "value": 1.0153,
+      "percentile": 0.09,
+      "noise": 0.0027
+     }
+    ],
+    "stages": {
+     "control-2": 0.0393,
+     "control-3": 0.0393,
+     "control-4": 0.0393,
+     "grip-2": 0.0393,
+     "grip-3": 0.0393,
+     "grip-4": 0.0393,
+     "racecraft-10": 0.1295,
+     "racecraft-3": 0.0518,
+     "racecraft-4": 0.0518,
+     "racecraft-5": 0.0518,
+     "racecraft-6": 0.0518,
+     "racecraft-8": 0.1813,
+     "recovery-2": 0.082,
+     "recovery-3": 0.082,
+     "recovery-4": 0.082
+    },
+    "scouted": "2026-11-17 23:44",
+    "before": {
+     "pass_share": 0.0,
+     "race_place": 5.4,
+     "recover_walls": 1.0,
+     "pace": 1.0153
+    },
+    "ctx": {
+     "laps": {
+      "oval": 11.741,
+      "speedway": 13.473,
+      "esses": 16.848,
+      "technical": 26.196,
+      "grandprix": 31.524
+     },
+     "scripted": {
+      "oval": 11.317,
+      "speedway": 13.905,
+      "esses": 17.142,
+      "technical": 22.04,
+      "grandprix": 23.867
+     }
+    },
+    "after": {
+     "pass_share": {
+      "before": 0.0,
+      "after": 0.0,
+      "percentile": 0.0,
+      "verdict": "no clear change"
+     },
+     "race_place": {
+      "before": 5.4,
+      "after": 4.9,
+      "percentile": 0.0,
+      "verdict": "no clear change"
+     },
+     "recover_walls": {
+      "before": 1.0,
+      "after": 0.6,
+      "percentile": 0.27,
+      "verdict": "better"
+     },
+     "pace": {
+      "before": 1.0153,
+      "after": 1.0265,
+      "percentile": 0.09,
+      "verdict": "worse"
+     }
+    }
+   }
+  }
+ ],
+ "career": {
+  "races": 0,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {}
+ },
+ "hands": {
+  "delay": 0.1,
+  "steer_rate": 5.0,
+  "pedal_rate": 12.0,
+  "limits": true
+ },
+ "academy": {
+  "gen": 20,
+  "date": "20261117-234338",
+  "unseen_pass_rate": 0.24
+ },
+ "status": "dead",
+ "retired_at": 421,
+ "retired_reason": "retired early",
+ "breedings": 0,
+ "died_at": 461,
+ "died": "2026-11-23",
+ "death_cause": "of old age"
+}

@@ -1,0 +1,525 @@
+{
+ "season": 17,
+ "seed": 141219,
+ "entrants": [
+  {
+   "kind": "racer",
+   "id": "vortex-brick",
+   "name": "Vortex Brick",
+   "livery": {
+    "colour": "cyan",
+    "trim": "nose",
+    "trim_colour": "lime",
+    "number": 10
+   }
+  },
+  {
+   "kind": "racer",
+   "id": "comet-velvet",
+   "name": "Comet Velvet",
+   "livery": {
+    "colour": "pink",
+    "trim": "nose",
+    "trim_colour": "white",
+    "number": 11
+   }
+  },
+  {
+   "kind": "racer",
+   "id": "zigzag-slipstream",
+   "name": "Zigzag Slipstream",
+   "livery": {
+    "colour": "yellow",
+    "trim": "nose",
+    "trim_colour": "orange",
+    "number": 20
+   }
+  },
+  {
+   "kind": "house",
+   "id": "careful-keith",
+   "name": "Careful Keith",
+   "livery": {
+    "colour": "green",
+    "trim": "nose",
+    "trim_colour": "white",
+    "number": 5
+   }
+  }
+ ],
+ "tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "races": [
+  {
+   "track": "oval",
+   "order": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "results": [
+    {
+     "entrant": 2,
+     "place": 1,
+     "finished": true,
+     "time": 54.44722782605189,
+     "best_lap": 10.669471853297349,
+     "fastest": false,
+     "points": 10,
+     "grid": 1,
+     "damage": 0.044,
+     "rating": [
+      1103.2,
+      1121.1
+     ],
+     "track_rating": [
+      997.6,
+      1050.3
+     ],
+     "sigma": 55.9
+    },
+    {
+     "entrant": 1,
+     "place": 2,
+     "finished": true,
+     "time": 56.60781347614658,
+     "best_lap": 10.75702819938956,
+     "fastest": false,
+     "points": 7,
+     "grid": 2,
+     "damage": 0.0,
+     "rating": [
+      1034.6,
+      1053.7
+     ],
+     "track_rating": [
+      550.7,
+      737.5
+     ],
+     "sigma": 92.5
+    },
+    {
+     "entrant": 0,
+     "place": 3,
+     "finished": true,
+     "time": 59.596283359368556,
+     "best_lap": 10.569378682855884,
+     "fastest": true,
+     "points": 6,
+     "grid": 3,
+     "damage": 0.0,
+     "rating": [
+      1000.0,
+      970.3
+     ],
+     "track_rating": [
+      1000.0,
+      736.6
+     ],
+     "sigma": 180.3,
+     "track_record": false
+    },
+    {
+     "entrant": 3,
+     "place": 4,
+     "finished": true,
+     "time": 69.38374938182123,
+     "best_lap": 10.814338896635697,
+     "fastest": false,
+     "points": 3,
+     "grid": 4,
+     "damage": 0.044,
+     "rating": [
+      1019.1,
+      1012.3
+     ],
+     "track_rating": [
+      578.4,
+      552.7
+     ],
+     "sigma": 30.8
+    }
+   ]
+  },
+  {
+   "track": "speedway",
+   "order": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "results": [
+    {
+     "entrant": 3,
+     "place": 1,
+     "finished": true,
+     "time": 62.73822279236322,
+     "best_lap": 12.193430472598479,
+     "fastest": true,
+     "points": 11,
+     "grid": 1,
+     "damage": 0.0,
+     "rating": [
+      1012.3,
+      1019.9
+     ],
+     "track_rating": [
+      935.8,
+      974.4
+     ],
+     "sigma": 30.7,
+     "track_record": false
+    },
+    {
+     "entrant": 0,
+     "place": 2,
+     "finished": true,
+     "time": 65.72172902839458,
+     "best_lap": 12.588491488521237,
+     "fastest": false,
+     "points": 7,
+     "grid": 2,
+     "damage": 0.0,
+     "rating": [
+      970.3,
+      1043.2
+     ],
+     "track_rating": [
+      1000.0,
+      1012.5
+     ],
+     "sigma": 136.2
+    },
+    {
+     "entrant": 1,
+     "place": 3,
+     "finished": true,
+     "time": 70.37963833645354,
+     "best_lap": 12.964373958285776,
+     "fastest": false,
+     "points": 5,
+     "grid": 3,
+     "damage": 0.057,
+     "rating": [
+      1053.7,
+      1038.8
+     ],
+     "track_rating": [
+      1241.9,
+      1011.9
+     ],
+     "sigma": 84.9
+    },
+    {
+     "entrant": 2,
+     "place": 4,
+     "finished": true,
+     "time": 71.94387482129389,
+     "best_lap": 13.117090418567017,
+     "fastest": false,
+     "points": 3,
+     "grid": 4,
+     "damage": 0.0,
+     "rating": [
+      1121.1,
+      1094.7
+     ],
+     "track_rating": [
+      633.4,
+      595.6
+     ],
+     "sigma": 54.4
+    }
+   ]
+  },
+  {
+   "track": "esses",
+   "order": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "results": [
+    {
+     "entrant": 1,
+     "place": 1,
+     "finished": true,
+     "time": 77.06773779326934,
+     "best_lap": 14.638645992963355,
+     "fastest": true,
+     "points": 11,
+     "grid": 1,
+     "damage": 0.032,
+     "rating": [
+      1038.8,
+      1088.3
+     ],
+     "track_rating": [
+      629.9,
+      1002.1
+     ],
+     "sigma": 80.0,
+     "track_record": false
+    },
+    {
+     "entrant": 0,
+     "place": 2,
+     "finished": true,
+     "time": 83.04907206091526,
+     "best_lap": 15.44245233923732,
+     "fastest": false,
+     "points": 7,
+     "grid": 2,
+     "damage": 0.04,
+     "rating": [
+      1043.2,
+      1078.7
+     ],
+     "track_rating": [
+      1000.0,
+      1037.0
+     ],
+     "sigma": 114.5
+    },
+    {
+     "entrant": 2,
+     "place": 3,
+     "finished": true,
+     "time": 84.25021033705292,
+     "best_lap": 15.561317216212558,
+     "fastest": false,
+     "points": 5,
+     "grid": 3,
+     "damage": 0.0,
+     "rating": [
+      1094.7,
+      1086.2
+     ],
+     "track_rating": [
+      961.0,
+      938.6
+     ],
+     "sigma": 52.8
+    },
+    {
+     "entrant": 3,
+     "place": 4,
+     "finished": true,
+     "time": 86.75762998038519,
+     "best_lap": 15.617695010350104,
+     "fastest": false,
+     "points": 3,
+     "grid": 4,
+     "damage": 0.0,
+     "rating": [
+      1019.9,
+      1014.3
+     ],
+     "track_rating": [
+      938.8,
+      909.3
+     ],
+     "sigma": 30.6
+    }
+   ]
+  },
+  {
+   "track": "technical",
+   "order": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "results": [
+    {
+     "entrant": 3,
+     "place": 1,
+     "finished": true,
+     "time": 104.2122709260562,
+     "best_lap": 20.50783417750816,
+     "fastest": true,
+     "points": 11,
+     "grid": 1,
+     "damage": 0.0,
+     "rating": [
+      1014.3,
+      1021.9
+     ],
+     "track_rating": [
+      1050.3,
+      1086.0
+     ],
+     "sigma": 30.5,
+     "track_record": false
+    },
+    {
+     "entrant": 2,
+     "place": 2,
+     "finished": true,
+     "time": 112.05678503033907,
+     "best_lap": 21.83886359071656,
+     "fastest": false,
+     "points": 7,
+     "grid": 2,
+     "damage": 0.533,
+     "rating": [
+      1086.2,
+      1088.9
+     ],
+     "track_rating": [
+      1222.3,
+      1190.9
+     ],
+     "sigma": 51.3
+    },
+    {
+     "entrant": 0,
+     "place": 3,
+     "finished": true,
+     "time": 112.90669714882546,
+     "best_lap": 21.75539747619411,
+     "fastest": false,
+     "points": 5,
+     "grid": 3,
+     "damage": 0.269,
+     "rating": [
+      1078.7,
+      1051.5
+     ],
+     "track_rating": [
+      1000.0,
+      978.2
+     ],
+     "sigma": 100.5
+    },
+    {
+     "entrant": 1,
+     "place": 4,
+     "finished": true,
+     "time": 116.70978885233313,
+     "best_lap": 21.75260650124836,
+     "fastest": false,
+     "points": 3,
+     "grid": 4,
+     "damage": 0.047,
+     "rating": [
+      1088.3,
+      1043.4
+     ],
+     "track_rating": [
+      1129.6,
+      943.8
+     ],
+     "sigma": 75.8
+    }
+   ]
+  },
+  {
+   "track": "grandprix",
+   "order": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "results": [
+    {
+     "entrant": 0,
+     "place": 1,
+     "finished": true,
+     "time": 155.7303711722062,
+     "best_lap": 22.07117608306049,
+     "fastest": true,
+     "points": 11,
+     "grid": 1,
+     "damage": 0.165,
+     "rating": [
+      1051.5,
+      1114.3
+     ],
+     "track_rating": [
+      1000.0,
+      1362.3
+     ],
+     "sigma": 92.7,
+     "track_record": false
+    },
+    {
+     "entrant": 2,
+     "place": 2,
+     "finished": true,
+     "time": 156.98206262524292,
+     "best_lap": 23.383982864998416,
+     "fastest": false,
+     "points": 7,
+     "grid": 2,
+     "damage": 0.158,
+     "rating": [
+      1088.9,
+      1092.6
+     ],
+     "track_rating": [
+      1083.9,
+      1125.7
+     ],
+     "sigma": 50.0
+    },
+    {
+     "entrant": 1,
+     "place": 3,
+     "finished": true,
+     "time": 184.74651648451822,
+     "best_lap": 22.737626642459986,
+     "fastest": false,
+     "points": 5,
+     "grid": 3,
+     "damage": 0.337,
+     "rating": [
+      1043.4,
+      1035.4
+     ],
+     "track_rating": [
+      1062.8,
+      1036.0
+     ],
+     "sigma": 71.4
+    },
+    {
+     "entrant": 3,
+     "place": 4,
+     "finished": false,
+     "time": null,
+     "best_lap": 28.678356592905207,
+     "fastest": false,
+     "points": 0,
+     "grid": 4,
+     "damage": 0.232,
+     "rating": [
+      1021.9,
+      1016.1
+     ],
+     "track_rating": [
+      986.0,
+      964.3
+     ],
+     "sigma": 30.5
+    }
+   ]
+  }
+ ],
+ "done": true,
+ "news": [
+  "Vortex Brick is the champion!",
+  "Zigzag Slipstream retires to stud after 20 races."
+ ],
+ "champion": 0
+}

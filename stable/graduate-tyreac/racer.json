@@ -1,0 +1,103 @@
+{
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium"
+ },
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 0,
+   "aggression": 0.5,
+   "caution": 0.5,
+   "partners": [],
+   "track": "speedway",
+   "focus": "speedway",
+   "track_school": {
+    "track": "speedway",
+    "gen": 75,
+    "lap": 11.6229077362168,
+    "from": "The graduate",
+    "laps": 3,
+    "physics": {
+     "brake_lock": true,
+     "dirty_air": true,
+     "tyre_wear": true,
+     "tyre_wear_rate": 1.25,
+     "tyre_grip_loss": 0.26,
+     "tyre_grip_curve": 3.0,
+     "tyre_slide_wear": 3.0
+    }
+   }
+  },
+  {
+   "run": "v2",
+   "generations": 0,
+   "aggression": 0.5,
+   "caution": 0.5,
+   "partners": [],
+   "track": "speedway",
+   "focus": "speedway",
+   "race_academy": {
+    "track": "speedway",
+    "gen": 4737,
+    "from": "The graduate TS",
+    "scoring": "sliders"
+   }
+  },
+  {
+   "run": "v3",
+   "generations": 0,
+   "aggression": 0.5,
+   "caution": 0.5,
+   "partners": [],
+   "track": "speedway",
+   "focus": "speedway",
+   "race_academy": {
+    "track": "speedway",
+    "gen": 559,
+    "from": "The graduate_ACNIGHT",
+    "scoring": "sliders"
+   }
+  }
+ ],
+ "aggression": 0.5,
+ "caution": 0.5,
+ "id": "graduate-tyreac",
+ "name": "Graduate TyreAC",
+ "created": "2026-11-22",
+ "parents": [],
+ "copied_from": "the-graduate-acnight",
+ "career": {
+  "races": 0,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {}
+ },
+ "livery": {
+  "colour": "lime",
+  "trim": "twin",
+  "trim_colour": "dark",
+  "number": 43
+ },
+ "hands": {
+  "limits": true,
+  "delay": 0.1
+ },
+ "race_academy": {
+  "from": "The graduate_ACNIGHT",
+  "track": "speedway",
+  "gen": 559,
+  "date": "20261122-125002"
+ },
+ "championship": false,
+ "status": "dead",
+ "retired_at": 506,
+ "retired_reason": "retired early",
+ "breedings": 0,
+ "died_at": 546,
+ "died": "2026-11-27",
+ "death_cause": "of old age"
+}

@@ -1,0 +1,464 @@
+{
+ "id": "flying-faris",
+ "name": "FLYING_FARIS",
+ "created": "2026-11-21",
+ "aggression": 0.7,
+ "caution": 0.4,
+ "traits": {
+  "top_speed": 2,
+  "accel": 3,
+  "handling": 5,
+  "braking": 2,
+  "weight": "light"
+ },
+ "livery": {
+  "colour": "blue",
+  "trim": "twin",
+  "trim_colour": "white",
+  "number": 38,
+  "badge": "pace"
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 10,
+   "aggression": 0.7,
+   "caution": 0.4,
+   "partners": [
+    {
+     "name": "Knew_Chemistry",
+     "kind": "file",
+     "file": "stable/knew-chemistry/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Clinical_Physics",
+     "kind": "file",
+     "file": "stable/clinical-physics/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "academy_test": {
+    "score": 0.2188,
+    "modules": {
+     "1": 0.25,
+     "2": 0.25,
+     "3": 0.312,
+     "4": 0.75,
+     "5": 0.062,
+     "6": 0.125,
+     "7": 0.0,
+     "8": 0.0
+    }
+   }
+  },
+  {
+   "run": "v2",
+   "generations": 30,
+   "aggression": 0.7,
+   "caution": 0.4,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Confused_Chemistry",
+     "kind": "file",
+     "file": "stable/confused-chemistry/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 4,
+      "braking": 4,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Biologically_Zoe",
+     "kind": "file",
+     "file": "stable/biologically-zoe/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "Knew_Tango",
+     "kind": "file",
+     "file": "stable/knew-tango/v3/gen_0017.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 2,
+      "handling": 4,
+      "braking": 3,
+      "weight": "medium",
+      "balance": -1
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "overtake_caused",
+      "label": "contacts caused per slower car caught",
+      "area": "overtaking",
+      "unit": "",
+      "value": 2.3125,
+      "percentile": 0.13,
+      "noise": 0.4571
+     },
+     {
+      "key": "traffic_pace",
+      "label": "pace with slower cars ahead v alone",
+      "area": "overtaking",
+      "unit": "x",
+      "value": 0.8686,
+      "percentile": 0.21,
+      "noise": 0.0243
+     },
+     {
+      "key": "pass_share",
+      "label": "share of slower cars passed cleanly",
+      "area": "overtaking",
+      "unit": "%",
+      "value": 0.1,
+      "percentile": 0.26,
+      "noise": 0.0854
+     },
+     {
+      "key": "walls_per_min",
+      "label": "barrier hits per minute alone",
+      "area": "mistakes",
+      "unit": "",
+      "value": 1.326,
+      "percentile": 0.32,
+      "noise": 0.1166
+     }
+    ],
+    "stages": {
+     "control-3": 0.0736,
+     "grip-1": 0.0736,
+     "grip-4": 0.0736,
+     "racecraft-1": 0.1962,
+     "racecraft-2": 0.0706,
+     "racecraft-3": 0.1255,
+     "racecraft-4": 0.1255,
+     "racecraft-5": 0.1107,
+     "racecraft-6": 0.04,
+     "racecraft-7": 0.0706,
+     "racecraft-8": 0.04
+    },
+    "scouted": "2026-11-23 20:13",
+    "before": {
+     "overtake_caused": 2.3125,
+     "traffic_pace": 0.8686,
+     "pass_share": 0.1,
+     "walls_per_min": 1.326
+    },
+    "ctx": {
+     "laps": {
+      "oval": 10.595,
+      "speedway": 13.456,
+      "esses": 16.816,
+      "technical": 22.002,
+      "grandprix": 24.173
+     },
+     "scripted": {
+      "oval": 11.187,
+      "speedway": 13.626,
+      "esses": 16.713,
+      "technical": 21.703,
+      "grandprix": 23.235
+     }
+    },
+    "after": {
+     "overtake_caused": {
+      "before": 2.3125,
+      "after": 1.3472,
+      "percentile": 0.66,
+      "verdict": "better"
+     },
+     "traffic_pace": {
+      "before": 0.8686,
+      "after": 0.8609,
+      "percentile": 0.21,
+      "verdict": "no clear change"
+     },
+     "pass_share": {
+      "before": 0.1,
+      "after": 0.05,
+      "percentile": 0.22,
+      "verdict": "no clear change"
+     },
+     "walls_per_min": {
+      "before": 1.326,
+      "after": 0.5683,
+      "percentile": 0.75,
+      "verdict": "better"
+     }
+    }
+   },
+   "physics": {
+    "brake_lock": true,
+    "tyre_wear": true,
+    "tyre_wear_rate": 0.5,
+    "tyre_grip_loss": 0.7,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   },
+   "academy_test": {
+    "score": 0.3906,
+    "modules": {
+     "1": 0.625,
+     "2": 0.5,
+     "3": 0.812,
+     "4": 0.75,
+     "5": 0.062,
+     "6": 0.375,
+     "7": 0.0,
+     "8": 0.0
+    }
+   }
+  },
+  {
+   "run": "v3",
+   "generations": 10,
+   "aggression": 0.7,
+   "caution": 0.4,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Knew_Chemistry",
+     "kind": "file",
+     "file": "stable/knew-chemistry/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Confused_Racer",
+     "kind": "file",
+     "file": "stable/confused-racer/v3/gen_0027.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Confused_Chemistry",
+     "kind": "file",
+     "file": "stable/confused-chemistry/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 4,
+      "braking": 4,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Biologically_Zoe",
+     "kind": "file",
+     "file": "stable/biologically-zoe/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "weakness": {
+    "targets": [
+     {
+      "key": "lap_spread",
+      "label": "lap-time spread",
+      "area": "consistency",
+      "unit": "%",
+      "value": 0.0596,
+      "percentile": 0.04,
+      "noise": 0.0058
+     },
+     {
+      "key": "traffic_pace",
+      "label": "pace with slower cars ahead v alone",
+      "area": "overtaking",
+      "unit": "x",
+      "value": 0.8609,
+      "percentile": 0.21,
+      "noise": 0.0244
+     },
+     {
+      "key": "pass_share",
+      "label": "share of slower cars passed cleanly",
+      "area": "overtaking",
+      "unit": "%",
+      "value": 0.05,
+      "percentile": 0.22,
+      "noise": 0.0864
+     },
+     {
+      "key": "grip_offtrack",
+      "label": "time off the tarmac when greasy",
+      "area": "adverse",
+      "unit": "%",
+      "value": 0.0852,
+      "percentile": 0.27,
+      "noise": 0.0126
+     }
+    ],
+    "stages": {
+     "adverse-2": 0.112,
+     "adverse-3": 0.112,
+     "control-2": 0.0982,
+     "control-4": 0.0982,
+     "grip-4": 0.0982,
+     "racecraft-1": 0.1207,
+     "racecraft-3": 0.1207,
+     "racecraft-4": 0.1207,
+     "racecraft-5": 0.0399,
+     "racecraft-6": 0.0399,
+     "racecraft-8": 0.0399
+    },
+    "scouted": "2026-11-23 21:01",
+    "before": {
+     "lap_spread": 0.0596,
+     "traffic_pace": 0.8609,
+     "pass_share": 0.05,
+     "grip_offtrack": 0.0852
+    },
+    "ctx": {
+     "laps": {
+      "oval": 10.524,
+      "speedway": 13.406,
+      "esses": 14.6,
+      "technical": 20.912,
+      "grandprix": 42.194
+     },
+     "scripted": {
+      "oval": 11.187,
+      "speedway": 13.626,
+      "esses": 16.713,
+      "technical": 21.703,
+      "grandprix": 23.235
+     }
+    },
+    "after": {
+     "lap_spread": {
+      "before": 0.0596,
+      "after": 0.0198,
+      "percentile": 0.59,
+      "verdict": "better"
+     },
+     "traffic_pace": {
+      "before": 0.8609,
+      "after": 0.8731,
+      "percentile": 0.23,
+      "verdict": "no clear change"
+     },
+     "pass_share": {
+      "before": 0.05,
+      "after": 0.05,
+      "percentile": 0.22,
+      "verdict": "no clear change"
+     },
+     "grip_offtrack": {
+      "before": 0.0852,
+      "after": 0.0544,
+      "percentile": 0.46,
+      "verdict": "better"
+     }
+    }
+   },
+   "physics": {
+    "brake_lock": true,
+    "tyre_wear": true,
+    "tyre_wear_rate": 0.5,
+    "tyre_grip_loss": 0.7,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   },
+   "academy_test": {
+    "score": 0.3125,
+    "modules": {
+     "1": 0.25,
+     "2": 0.25,
+     "3": 0.625,
+     "4": 0.625,
+     "5": 0.188,
+     "6": 0.375,
+     "7": 0.188,
+     "8": 0.0
+    }
+   }
+  }
+ ],
+ "career": {
+  "races": 51,
+  "wins": 7,
+  "podiums": 22,
+  "best_laps": {
+   "oval": 10.268,
+   "speedway": 12.661,
+   "technical": 22.881,
+   "grandprix": 22.545,
+   "national": 12.4,
+   "esses": 15.123
+  },
+  "titles": 1
+ },
+ "breed": "pace",
+ "status": "dead",
+ "retired_at": 471,
+ "retired_reason": "after 50 races",
+ "breedings": 1,
+ "died_at": 511,
+ "died": "2026-11-25",
+ "death_cause": "of old age"
+}

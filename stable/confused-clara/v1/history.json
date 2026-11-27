@@ -1,0 +1,836 @@
+[
+ {
+  "gen": 1,
+  "mode": "race",
+  "best": 1.5249,
+  "mean": 1.0577,
+  "median": 1.1857,
+  "bonus": 0.0,
+  "solo_setup": {
+   "slot": 0,
+   "damage": 0.0
+  },
+  "car": {
+   "top_speed": 3,
+   "accel": 3,
+   "handling": 3,
+   "braking": 3,
+   "weight": "light",
+   "balance": 0
+  },
+  "exam": {
+   "oval": {
+    "solo_laps": 2.115,
+    "solo_best_lap": 10.56852577719592,
+    "solo_damage": 0.0,
+    "solo_jitter": 0.602,
+    "solo_slide": 0.013,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     13.387,
+     10.569
+    ],
+    "race_place": 4,
+    "race_finished": true,
+    "race_laps": 3,
+    "race_time": 37.42647706418386,
+    "race_best_lap": 10.547909552780727,
+    "race_hits": 1.0,
+    "race_fault": 0.0,
+    "race_walls": 1,
+    "race_overtakes": 0,
+    "race_passed": 0,
+    "race_draft": 0.029,
+    "race_damage": 0.0
+   },
+   "speedway": {
+    "solo_laps": 1.963,
+    "solo_best_lap": 16.96938009470535,
+    "solo_damage": 0.0,
+    "solo_jitter": 0.53,
+    "solo_slide": 0.048,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     16.969
+    ],
+    "race_place": 4,
+    "race_finished": true,
+    "race_laps": 3,
+    "race_time": 45.240851667908416,
+    "race_best_lap": 13.341213488606233,
+    "race_hits": 1.0,
+    "race_fault": 0.0,
+    "race_walls": 1,
+    "race_overtakes": 0,
+    "race_passed": 0,
+    "race_draft": 0.07,
+    "race_damage": 0.049
+   },
+   "esses": {
+    "solo_laps": 1.936,
+    "solo_best_lap": 18.67762968391184,
+    "solo_damage": 0.105,
+    "solo_jitter": 0.497,
+    "solo_slide": 0.051,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     18.678
+    ],
+    "race_place": 4,
+    "race_finished": true,
+    "race_laps": 3,
+    "race_time": 56.094190168252716,
+    "race_best_lap": 17.935136968293918,
+    "race_hits": 5.0,
+    "race_fault": 0.0,
+    "race_walls": 5,
+    "race_overtakes": 0,
+    "race_passed": 0,
+    "race_draft": 0.133,
+    "race_damage": 0.248
+   },
+   "technical": {
+    "solo_laps": 1.945,
+    "solo_best_lap": 24.644121963748304,
+    "solo_damage": 0.033,
+    "solo_jitter": 0.465,
+    "solo_slide": 0.088,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     24.644
+    ],
+    "race_place": 4,
+    "race_finished": true,
+    "race_laps": 3,
+    "race_time": 85.44935982675844,
+    "race_best_lap": 23.800220387460413,
+    "race_hits": 5.0,
+    "race_fault": 0.0,
+    "race_walls": 5,
+    "race_overtakes": 0,
+    "race_passed": 0,
+    "race_draft": 0.045,
+    "race_damage": 0.203
+   },
+   "grandprix": {
+    "solo_laps": 2.038,
+    "solo_best_lap": 23.36267884309263,
+    "solo_damage": 0.188,
+    "solo_jitter": 0.463,
+    "solo_slide": 0.081,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     26.1,
+     23.363
+    ],
+    "race_place": 4,
+    "race_finished": true,
+    "race_laps": 3,
+    "race_time": 101.45882991333458,
+    "race_best_lap": 24.473680631725585,
+    "race_hits": 10.0,
+    "race_fault": 2.0,
+    "race_walls": 7,
+    "race_overtakes": 1,
+    "race_passed": 1,
+    "race_draft": 0.06,
+    "race_damage": 0.568
+   }
+  },
+  "traffic": {
+   "clean_passes": 0,
+   "passes": 2,
+   "passed": 2,
+   "contacts": 0.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.055
+  },
+  "training": {
+   "place": 2.4,
+   "damage": 0.175,
+   "fault": 1.2,
+   "overtakes": 2.2,
+   "passed": 1.6,
+   "draft": 0.082,
+   "clean_passes": 0.8,
+   "reached": 1.8,
+   "attack_contact": 1.4
+  },
+  "scenarios": [
+   {
+    "track": "oval",
+    "slot": 2,
+    "rivals": [
+     "traffic:0.64:line",
+     "traffic:0.66:line"
+    ],
+    "drill": true,
+    "level": 0.0,
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null
+    ],
+    "seconds": 28.8
+   },
+   {
+    "track": "speedway",
+    "slot": 2,
+    "rivals": [
+     "traffic:0.64:line",
+     "traffic:0.62:line"
+    ],
+    "drill": true,
+    "level": 0.0,
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null
+    ],
+    "seconds": 35.0
+   },
+   {
+    "track": "esses",
+    "slot": 2,
+    "rivals": [
+     "traffic:0.63:line",
+     "traffic:0.61:line"
+    ],
+    "drill": true,
+    "level": 0.0,
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null
+    ],
+    "seconds": 43.8
+   },
+   {
+    "track": "technical",
+    "slot": 3,
+    "rivals": [
+     "scripted",
+     "scripted",
+     "scripted"
+    ],
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null,
+     null
+    ],
+    "seconds": 69.0
+   },
+   {
+    "track": "grandprix",
+    "slot": 1,
+    "rivals": [
+     "scripted",
+     "scripted",
+     "scripted"
+    ],
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null,
+     null
+    ],
+    "seconds": 72.0
+   }
+  ]
+ },
+ {
+  "gen": 2,
+  "mode": "race",
+  "best": 1.8405,
+  "mean": 1.2727,
+  "median": 1.3287,
+  "bonus": 0.0,
+  "solo_setup": {
+   "slot": 1,
+   "damage": 0.0
+  },
+  "car": {
+   "top_speed": 3,
+   "accel": 3,
+   "handling": 3,
+   "braking": 3,
+   "weight": "light",
+   "balance": 0
+  },
+  "exam": {
+   "oval": {
+    "solo_laps": 2.284,
+    "solo_best_lap": 10.323201017121502,
+    "solo_damage": 0.0,
+    "solo_jitter": 0.471,
+    "solo_slide": 0.035,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     12.026,
+     10.323
+    ],
+    "race_place": 4,
+    "race_finished": true,
+    "race_laps": 3,
+    "race_time": 37.05708047609813,
+    "race_best_lap": 10.663399685231397,
+    "race_hits": 1.0,
+    "race_fault": 0.0,
+    "race_walls": 1,
+    "race_overtakes": 0,
+    "race_passed": 0,
+    "race_draft": 0.038,
+    "race_damage": 0.0
+   },
+   "speedway": {
+    "solo_laps": 2.147,
+    "solo_best_lap": 13.599621814684035,
+    "solo_damage": 0.0,
+    "solo_jitter": 0.464,
+    "solo_slide": 0.073,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     14.865,
+     13.6
+    ],
+    "race_place": 4,
+    "race_finished": true,
+    "race_laps": 3,
+    "race_time": 44.469868161421346,
+    "race_best_lap": 13.259483111053527,
+    "race_hits": 5.0,
+    "race_fault": 2.0,
+    "race_walls": 3,
+    "race_overtakes": 2,
+    "race_passed": 2,
+    "race_draft": 0.156,
+    "race_damage": 0.092
+   },
+   "esses": {
+    "solo_laps": 2.126,
+    "solo_best_lap": 16.890383090180137,
+    "solo_damage": 0.068,
+    "solo_jitter": 0.356,
+    "solo_slide": 0.095,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     17.602,
+     16.89
+    ],
+    "race_place": 4,
+    "race_finished": true,
+    "race_laps": 3,
+    "race_time": 54.53505357049931,
+    "race_best_lap": 17.057336902684796,
+    "race_hits": 4.0,
+    "race_fault": 0.0,
+    "race_walls": 4,
+    "race_overtakes": 0,
+    "race_passed": 0,
+    "race_draft": 0.116,
+    "race_damage": 0.112
+   },
+   "technical": {
+    "solo_laps": 2.011,
+    "solo_best_lap": 22.431423993158862,
+    "solo_damage": 0.0,
+    "solo_jitter": 0.4,
+    "solo_slide": 0.091,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     23.497,
+     22.431
+    ],
+    "race_place": 4,
+    "race_finished": true,
+    "race_laps": 3,
+    "race_time": 84.69429315712073,
+    "race_best_lap": 22.484849148822683,
+    "race_hits": 5.0,
+    "race_fault": 0.0,
+    "race_walls": 5,
+    "race_overtakes": 0,
+    "race_passed": 0,
+    "race_draft": 0.042,
+    "race_damage": 0.179
+   },
+   "grandprix": {
+    "solo_laps": 2.167,
+    "solo_best_lap": 23.294557662855933,
+    "solo_damage": 0.135,
+    "solo_jitter": 0.414,
+    "solo_slide": 0.095,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     23.976,
+     23.295
+    ],
+    "race_place": 1,
+    "race_finished": true,
+    "race_laps": 3,
+    "race_time": 71.66278406752484,
+    "race_best_lap": 22.864522493189945,
+    "race_hits": 8.0,
+    "race_fault": 2.0,
+    "race_walls": 3,
+    "race_overtakes": 3,
+    "race_passed": 0,
+    "race_draft": 0.061,
+    "race_damage": 0.252
+   }
+  },
+  "traffic": {
+   "clean_passes": 1,
+   "passes": 7,
+   "passed": 6,
+   "contacts": 4.0,
+   "place": 7,
+   "of": 8,
+   "damage": 0.211
+  },
+  "training": {
+   "place": 2.0,
+   "damage": 0.201,
+   "fault": 1.2,
+   "overtakes": 2.2,
+   "passed": 1.0,
+   "draft": 0.077,
+   "clean_passes": 1.0,
+   "reached": 1.6,
+   "attack_contact": 1.2
+  },
+  "scenarios": [
+   {
+    "track": "oval",
+    "slot": 2,
+    "rivals": [
+     "traffic:0.61:line",
+     "traffic:0.61:line"
+    ],
+    "drill": true,
+    "level": 0.0,
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null
+    ],
+    "seconds": 28.8
+   },
+   {
+    "track": "speedway",
+    "slot": 2,
+    "rivals": [
+     "traffic:0.65:line",
+     "traffic:0.62:line"
+    ],
+    "drill": true,
+    "level": 0.0,
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null
+    ],
+    "seconds": 35.0
+   },
+   {
+    "track": "esses",
+    "slot": 2,
+    "rivals": [
+     "traffic:0.61:line",
+     "traffic:0.61:line"
+    ],
+    "drill": true,
+    "level": 0.0,
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null
+    ],
+    "seconds": 43.8
+   },
+   {
+    "track": "technical",
+    "slot": 3,
+    "rivals": [
+     "scripted",
+     "scripted",
+     "scripted"
+    ],
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null,
+     null
+    ],
+    "seconds": 69.0
+   },
+   {
+    "track": "grandprix",
+    "slot": 2,
+    "rivals": [
+     "traffic:0.65:line",
+     "traffic:0.62:line"
+    ],
+    "drill": true,
+    "level": 0.0,
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null
+    ],
+    "seconds": 60.0
+   }
+  ]
+ },
+ {
+  "gen": 3,
+  "mode": "race",
+  "best": 2.0047,
+  "mean": 1.3342,
+  "median": 1.3601,
+  "bonus": 0.0,
+  "solo_setup": {
+   "slot": 2,
+   "damage": 0.0
+  },
+  "car": {
+   "top_speed": 3,
+   "accel": 3,
+   "handling": 3,
+   "braking": 3,
+   "weight": "light",
+   "balance": 0
+  },
+  "exam": {
+   "oval": {
+    "solo_laps": 2.263,
+    "solo_best_lap": 10.299910137530524,
+    "solo_damage": 0.0,
+    "solo_jitter": 0.292,
+    "solo_slide": 0.028,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     12.31,
+     10.3
+    ],
+    "race_place": 3,
+    "race_finished": true,
+    "race_laps": 3,
+    "race_time": 36.5211110171777,
+    "race_best_lap": 10.491403875045947,
+    "race_hits": 1.0,
+    "race_fault": 0.0,
+    "race_walls": 0,
+    "race_overtakes": 1,
+    "race_passed": 0,
+    "race_draft": 0.063,
+    "race_damage": 0.077
+   },
+   "speedway": {
+    "solo_laps": 2.081,
+    "solo_best_lap": 13.841179710730653,
+    "solo_damage": 0.071,
+    "solo_jitter": 0.261,
+    "solo_slide": 0.038,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     15.352,
+     13.841
+    ],
+    "race_place": 4,
+    "race_finished": true,
+    "race_laps": 3,
+    "race_time": 45.5200033612628,
+    "race_best_lap": 13.995284305675398,
+    "race_hits": 7.0,
+    "race_fault": 1.0,
+    "race_walls": 5,
+    "race_overtakes": 4,
+    "race_passed": 4,
+    "race_draft": 0.102,
+    "race_damage": 0.208
+   },
+   "esses": {
+    "solo_laps": 2.205,
+    "solo_best_lap": 15.582120094789929,
+    "solo_damage": 0.103,
+    "solo_jitter": 0.359,
+    "solo_slide": 0.046,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     17.874,
+     15.582
+    ],
+    "race_place": 4,
+    "race_finished": true,
+    "race_laps": 3,
+    "race_time": 55.33618608042801,
+    "race_best_lap": 17.51824460287117,
+    "race_hits": 7.0,
+    "race_fault": 2.0,
+    "race_walls": 5,
+    "race_overtakes": 4,
+    "race_passed": 4,
+    "race_draft": 0.152,
+    "race_damage": 0.361
+   },
+   "technical": {
+    "solo_laps": 2.012,
+    "solo_best_lap": 22.343476256569136,
+    "solo_damage": 0.0,
+    "solo_jitter": 0.379,
+    "solo_slide": 0.09,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     23.58,
+     22.343
+    ],
+    "race_place": 4,
+    "race_finished": false,
+    "race_laps": 2,
+    "race_time": null,
+    "race_best_lap": 23.9285060408047,
+    "race_hits": 8.0,
+    "race_fault": 1.0,
+    "race_walls": 7,
+    "race_overtakes": 0,
+    "race_passed": 0,
+    "race_draft": 0.038,
+    "race_damage": 0.468
+   },
+   "grandprix": {
+    "solo_laps": 2.194,
+    "solo_best_lap": 23.01794553538864,
+    "solo_damage": 0.114,
+    "solo_jitter": 0.381,
+    "solo_slide": 0.083,
+    "solo_wear": 0.0,
+    "solo_lap_times": [
+     23.759,
+     23.018
+    ],
+    "race_place": 4,
+    "race_finished": false,
+    "race_laps": 2,
+    "race_time": null,
+    "race_best_lap": 26.903619257947046,
+    "race_hits": 10.0,
+    "race_fault": 4.5,
+    "race_walls": 5,
+    "race_overtakes": 1,
+    "race_passed": 1,
+    "race_draft": 0.068,
+    "race_damage": 0.523
+   }
+  },
+  "traffic": {
+   "clean_passes": 1,
+   "passes": 5,
+   "passed": 5,
+   "contacts": 4.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.327
+  },
+  "training": {
+   "place": 2.2,
+   "damage": 0.186,
+   "fault": 0.4,
+   "overtakes": 1.2,
+   "passed": 0.8,
+   "draft": 0.058,
+   "clean_passes": 0.6,
+   "reached": 1.8,
+   "attack_contact": 0.6
+  },
+  "scenarios": [
+   {
+    "track": "oval",
+    "slot": 3,
+    "rivals": [
+     "scripted",
+     "scripted",
+     "scripted"
+    ],
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null,
+     null
+    ],
+    "seconds": 34.5
+   },
+   {
+    "track": "speedway",
+    "slot": 2,
+    "rivals": [
+     "traffic:0.68:line",
+     "traffic:0.63:line"
+    ],
+    "drill": true,
+    "level": 0.0,
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null
+    ],
+    "seconds": 35.0
+   },
+   {
+    "track": "esses",
+    "slot": 1,
+    "rivals": [
+     "scripted",
+     "scripted",
+     "scripted"
+    ],
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null,
+     null
+    ],
+    "seconds": 52.5
+   },
+   {
+    "track": "technical",
+    "slot": 0,
+    "rivals": [
+     "scripted",
+     "scripted",
+     "wreck:17.84:-1:0.56"
+    ],
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null,
+     null
+    ],
+    "seconds": 69.0
+   },
+   {
+    "track": "grandprix",
+    "slot": 2,
+    "rivals": [
+     "traffic:0.62:line",
+     "traffic:0.66:line"
+    ],
+    "drill": true,
+    "level": 0.0,
+    "car": {
+     "top_speed": 3,
+     "accel": 3,
+     "handling": 3,
+     "braking": 3,
+     "weight": "light",
+     "balance": 0
+    },
+    "rival_cars": [
+     null,
+     null
+    ],
+    "seconds": 60.0
+   }
+  ]
+ }
+]

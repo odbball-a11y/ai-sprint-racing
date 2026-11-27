@@ -1,0 +1,63 @@
+{
+ "traits": {
+  "top_speed": 3,
+  "accel": 5,
+  "handling": 3,
+  "braking": 1,
+  "weight": "medium"
+ },
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 0,
+   "aggression": 0.3,
+   "caution": 0.3,
+   "partners": [],
+   "track": "technical",
+   "focus": "technical",
+   "race_academy": {
+    "track": "technical",
+    "gen": 9,
+    "from": "Rupert_Racer",
+    "scoring": "pace"
+   }
+  }
+ ],
+ "aggression": 0.3,
+ "caution": 0.3,
+ "id": "rupert-racer-ra",
+ "name": "Rupert_Racer RA",
+ "created": "2026-11-22",
+ "parents": [],
+ "copied_from": "house:rupert-racer",
+ "career": {
+  "races": 10,
+  "wins": 3,
+  "podiums": 3,
+  "best_laps": {
+   "oval": 11.692,
+   "esses": 18.398,
+   "technical": 29.014,
+   "grandprix": 31.363,
+   "national": 15.891,
+   "speedway": 21.831
+  },
+  "titles": 1
+ },
+ "livery": {
+  "colour": "purple",
+  "trim": "twin",
+  "trim_colour": "white",
+  "number": 14
+ },
+ "race_academy": {
+  "from": "Rupert_Racer",
+  "track": "technical",
+  "gen": 9,
+  "date": "20261122-183416"
+ },
+ "hands": {
+  "limits": true,
+  "delay": 0.1
+ }
+}

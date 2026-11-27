@@ -1,0 +1,439 @@
+{
+ "id": "s-o-s",
+ "name": "S.O.S",
+ "created": "2026-11-27",
+ "aggression": 0.8,
+ "caution": 0.23,
+ "traits": {
+  "top_speed": 2,
+  "accel": 4,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium",
+  "balance": -1
+ },
+ "livery": {
+  "colour": "purple",
+  "trim": "band",
+  "trim_colour": "yellow",
+  "number": 10
+ },
+ "parents": [
+  "zappy-zappy-zappy",
+  "zoe-zoe-zoe"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.5,
+   "caution": 0.23,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 20,
+   "aggression": 0.8,
+   "caution": 0.23,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Biologically_Zoe",
+     "kind": "file",
+     "file": "stable/biologically-zoe/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "HIMSELF",
+     "kind": "file",
+     "file": "stable/himself/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 4,
+      "braking": 4,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "brake_lock": true,
+    "tyre_wear": true,
+    "tyre_wear_rate": 0.5,
+    "tyre_grip_loss": 0.3,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   },
+   "academy_test": {
+    "score": 0.1719,
+    "modules": {
+     "1": 0.125,
+     "2": 0.188,
+     "3": 0.312,
+     "4": 0.25,
+     "5": 0.0,
+     "6": 0.375,
+     "7": 0.125,
+     "8": 0.0
+    }
+   }
+  },
+  {
+   "run": "v3",
+   "generations": 27,
+   "aggression": 0.8,
+   "caution": 0.23,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Biologically_Zoe",
+     "kind": "file",
+     "file": "stable/biologically-zoe/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 4,
+      "braking": 3,
+      "weight": "light",
+      "balance": 1
+     }
+    },
+    {
+     "name": "HIMSELF",
+     "kind": "file",
+     "file": "stable/himself/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 4,
+      "braking": 4,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "brake_lock": true,
+    "tyre_wear": true,
+    "tyre_wear_rate": 0.5,
+    "tyre_grip_loss": 0.3,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   },
+   "academy_test": {
+    "score": 0.1875,
+    "modules": {
+     "1": 0.125,
+     "2": 0.125,
+     "3": 0.438,
+     "4": 0.312,
+     "5": 0.062,
+     "6": 0.188,
+     "7": 0.25,
+     "8": 0.0
+    }
+   }
+  }
+ ],
+ "career": {
+  "races": 40,
+  "wins": 5,
+  "podiums": 19,
+  "best_laps": {
+   "speedway": 11.95,
+   "esses": 15.064,
+   "technical": 22.211,
+   "grandprix": 23.905,
+   "national": 13.598,
+   "oval": 10.45
+  },
+  "titles": 1
+ },
+ "breeding": {
+  "sire": "zappy-zappy-zappy",
+  "dam": "zoe-zoe-zoe",
+  "criterion": "fastest",
+  "seed": 2909232065,
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "sire",
+   "handling": "dam",
+   "braking": "sire",
+   "weight": "sire",
+   "balance": "dam"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "zappy-zappy-zappy",
+   "name": "ZAPPY_ZAPPY_ZAPPY",
+   "aggression": 0.55,
+   "caution": 0.49,
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium",
+    "balance": 0
+   },
+   "rating": {
+    "rating": 1169.0238158928278,
+    "sigma": 34.987709038469745,
+    "races": 50,
+    "peak": 1470.4678679910253,
+    "tracks": {
+     "oval": 1087.8208682771424,
+     "speedway": 1204.4731992328493,
+     "technical": 1089.2708784993392,
+     "grandprix": 947.5971944226302,
+     "national": 1132.7132814573838,
+     "esses": 1222.3111280537928
+    }
+   },
+   "races": 50,
+   "wins": 9,
+   "podiums": 32,
+   "best_laps": {
+    "oval": 10.205,
+    "speedway": 12.546,
+    "technical": 21.73,
+    "grandprix": 23.357,
+    "national": 12.618,
+    "esses": 14.488
+   },
+   "parents": [
+    "house-zappy-zoe",
+    "confused-zoe"
+   ],
+   "pace": 0.931,
+   "track_pace": {
+    "oval": 0.9039,
+    "speedway": 0.9308,
+    "esses": 0.851,
+    "technical": 0.9769,
+    "grandprix": 0.9922
+   },
+   "passes": 2.6,
+   "hits": 2.4,
+   "damage": 0.1778
+  },
+  "dam": {
+   "id": "zoe-zoe-zoe",
+   "name": "ZOE_ZOE_ZOE",
+   "aggression": 0.48,
+   "caution": 0.41,
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 3,
+    "braking": 4,
+    "weight": "medium",
+    "balance": 0
+   },
+   "rating": {
+    "rating": 1143.406091146843,
+    "sigma": 33.88908492913829,
+    "races": 50,
+    "peak": 1598.6159423667223,
+    "tracks": {
+     "speedway": 1364.247581966755,
+     "esses": 879.1219934367467,
+     "technical": 1221.7482018894232,
+     "grandprix": 990.3379521715319,
+     "national": 911.3888513862469,
+     "oval": 1067.6810605015016
+    }
+   },
+   "races": 50,
+   "wins": 13,
+   "podiums": 28,
+   "best_laps": {
+    "speedway": 12.85,
+    "esses": 15.002,
+    "technical": 21.439,
+    "grandprix": 23.698,
+    "national": 13.17,
+    "oval": 10.305
+   },
+   "parents": [
+    "house-zappy-zoe",
+    "confused-zoe"
+   ],
+   "pace": 0.921,
+   "track_pace": {
+    "oval": 0.9115,
+    "speedway": 0.9123,
+    "esses": 0.8391,
+    "technical": 0.9772,
+    "grandprix": 0.965
+   },
+   "passes": 1.6,
+   "hits": 1.2,
+   "damage": 0.0742
+  },
+  "grandparents": {
+   "ZAPPY_ZAPPY_ZAPPY": [
+    "Zappy Zoe",
+    "Confused_Zoe"
+   ],
+   "ZOE_ZOE_ZOE": [
+    "Zappy Zoe",
+    "Confused_Zoe"
+   ]
+  },
+  "litter": 50,
+  "shortlist": 3,
+  "criterion": "fastest",
+  "method": "mixed",
+  "trial": {
+   "parents_pace": [
+    1.2899,
+    0.9252
+   ],
+   "foal_pace": 0.9248,
+   "vs_parents": -0.165,
+   "litter_best": 0.9227
+  },
+  "criterion_text": "Fastest pace over the five tracks after its mini-camp",
+  "target_pace": 0.926,
+  "candidates": [
+   {
+    "foal": 24,
+    "trial_rank": 1,
+    "trial_score": -1.027,
+    "trial_pace": 0.9248,
+    "made_by": "dominant",
+    "race_check": {
+     "place": 3.8,
+     "damage": 0.269
+    },
+    "pace": 0.9322,
+    "gens_to_target": null,
+    "race_place": 2.2,
+    "passes": 1.8,
+    "hits": 0.8,
+    "damage": 0.236,
+    "run": "cand_23",
+    "chosen": true
+   },
+   {
+    "foal": 44,
+    "trial_rank": 2,
+    "trial_score": -1.038,
+    "trial_pace": 0.9227,
+    "made_by": "dominant",
+    "race_check": {
+     "place": 2.8,
+     "damage": 0.242
+    },
+    "pace": 0.9341,
+    "gens_to_target": null,
+    "race_place": 2.8,
+    "passes": 1.4,
+    "hits": 0.8,
+    "damage": 0.237,
+    "run": "cand_43",
+    "chosen": false
+   },
+   {
+    "foal": 48,
+    "trial_rank": 3,
+    "trial_score": -1.044,
+    "trial_pace": 0.9397,
+    "made_by": "dominant",
+    "race_check": {
+     "place": 2.8,
+     "damage": 0.192
+    },
+    "pace": 0.9442,
+    "gens_to_target": null,
+    "race_place": 3.2,
+    "passes": 1.4,
+    "hits": 1.3,
+    "damage": 0.318,
+    "run": "cand_47",
+    "chosen": false
+   }
+  ],
+  "winner": {
+   "foal": 24,
+   "trial_rank": 1,
+   "trial_score": -1.027,
+   "trial_pace": 0.9248,
+   "made_by": "dominant",
+   "race_check": {
+    "place": 3.8,
+    "damage": 0.269
+   },
+   "pace": 0.9322,
+   "gens_to_target": null,
+   "race_place": 2.2,
+   "passes": 1.8,
+   "hits": 0.8,
+   "damage": 0.236,
+   "run": "cand_23",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.5,
+   "caution": 0.23
+  },
+  "traits": {
+   "top_speed": 2,
+   "accel": 4,
+   "handling": 3,
+   "braking": 3,
+   "weight": "medium",
+   "balance": -1
+  },
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "sire",
+   "handling": "dam",
+   "braking": "sire",
+   "weight": "sire",
+   "balance": "dam"
+  },
+  "livery": {
+   "colour": "purple",
+   "trim": "band",
+   "trim_colour": "yellow",
+   "number": 10
+  },
+  "expectations": [
+   "Pace: its parents are 7% quicker than scripted and 8% quicker than scripted; expect similar speed.",
+   "Style: balanced; no strong leaning either way.",
+   "Overtaking: both sides of the family pass well in traffic.",
+   "Car: strongest at acceleration; should suit Grand Prix and Technical.",
+   "Winning stock: its parents have 22 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Esses and least quick at Grand Prix.",
+   "Close relatives: the parents share a parent. Expect little variety."
+  ]
+ }
+}

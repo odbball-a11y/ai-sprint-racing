@@ -1,0 +1,27 @@
+{
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11
+ },
+ "tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "race_seconds": {
+  "oval": 34.5,
+  "speedway": 42.0,
+  "esses": 52.5,
+  "technical": 69.0,
+  "grandprix": 72.0
+ },
+ "races_per_track": 1,
+ "source": "run 'graduate6' generation 175: the five-track graduate retrained under the full physics (tyre scrub, friction circle, understeer, yaw inertia, weight transfer): driving school then racing school, a random car and balance each generation, scored assertively (aggression 0.8, caution 0.1) from generation 69",
+ "physics": 3
+}

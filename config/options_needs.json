@@ -1,0 +1,565 @@
+{
+ "thresholds": {
+  "lap_ok": 0.03,
+  "overall_ok": 3.0,
+  "lap_bad": 0.1,
+  "overall_bad": 10.0
+ },
+ "drivers": {
+  "Careful Keith": {
+   "scrub": {
+    "lap": 0.0003,
+    "overall": -1.37,
+    "grade": "copes"
+   },
+   "friction_circle": {
+    "lap": -0.0168,
+    "overall": 1.69,
+    "grade": "copes"
+   },
+   "two_grip": {
+    "lap": -0.0053,
+    "overall": 4.97,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.0187,
+    "overall": -1.58,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": -0.0004,
+    "overall": 2.23,
+    "grade": "copes"
+   },
+   "input_limits": {
+    "lap": 0.1849,
+    "overall": -20.68,
+    "grade": "suffers"
+   },
+   "reaction_delay": {
+    "lap": 0.2156,
+    "overall": -8.41,
+    "grade": "suffers"
+   }
+  },
+  "Clinical Clara": {
+   "scrub": {
+    "lap": 0.0022,
+    "overall": -4.49,
+    "grade": "slower"
+   },
+   "friction_circle": {
+    "lap": -0.0293,
+    "overall": -0.32,
+    "grade": "copes"
+   },
+   "two_grip": {
+    "lap": -0.0035,
+    "overall": -0.29,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.0447,
+    "overall": 3.62,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": 0.0021,
+    "overall": -0.06,
+    "grade": "copes"
+   },
+   "input_limits": {
+    "lap": 0.0663,
+    "overall": -6.95,
+    "grade": "slower"
+   },
+   "reaction_delay": {
+    "lap": 0.1342,
+    "overall": -6.85,
+    "grade": "suffers"
+   }
+  },
+  "Dangerous Dave": {
+   "scrub": {
+    "lap": -0.0025,
+    "overall": 3.67,
+    "grade": "copes"
+   },
+   "friction_circle": {
+    "lap": -0.0082,
+    "overall": 4.14,
+    "grade": "copes"
+   },
+   "two_grip": {
+    "lap": 0.0084,
+    "overall": -0.39,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.0111,
+    "overall": 2.95,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": 0.0148,
+    "overall": -2.07,
+    "grade": "copes"
+   },
+   "input_limits": {
+    "lap": 0.0233,
+    "overall": -8.41,
+    "grade": "slower"
+   },
+   "reaction_delay": {
+    "lap": 0.0998,
+    "overall": -13.7,
+    "grade": "suffers"
+   }
+  },
+  "Dave_weakness": {
+   "scrub": {
+    "lap": -0.0227,
+    "overall": -0.97,
+    "grade": "copes"
+   },
+   "friction_circle": {
+    "lap": -0.024,
+    "overall": 1.26,
+    "grade": "copes"
+   },
+   "two_grip": {
+    "lap": -0.041,
+    "overall": 4.25,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.0455,
+    "overall": 5.02,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": 0.0063,
+    "overall": -0.68,
+    "grade": "copes"
+   },
+   "input_limits": {
+    "lap": 0.173,
+    "overall": -14.7,
+    "grade": "suffers"
+   },
+   "reaction_delay": {
+    "lap": 0.2129,
+    "overall": -9.41,
+    "grade": "suffers"
+   }
+  },
+  "Zappy Zoe": {
+   "scrub": {
+    "lap": -0.0032,
+    "overall": -6.72,
+    "grade": "slower"
+   },
+   "friction_circle": {
+    "lap": -0.0262,
+    "overall": -0.08,
+    "grade": "copes"
+   },
+   "two_grip": {
+    "lap": 0.0529,
+    "overall": -4.46,
+    "grade": "slower"
+   },
+   "weight_transfer": {
+    "lap": -0.013,
+    "overall": 0.58,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": 0.0161,
+    "overall": -1.01,
+    "grade": "copes"
+   },
+   "input_limits": {
+    "lap": 0.04,
+    "overall": -6.44,
+    "grade": "slower"
+   },
+   "reaction_delay": {
+    "lap": 0.0827,
+    "overall": -4.84,
+    "grade": "slower"
+   }
+  },
+  "Bold Zoe": {
+   "scrub": {
+    "lap": 0.0453,
+    "overall": -19.41,
+    "grade": "suffers"
+   },
+   "friction_circle": {
+    "lap": -0.0059,
+    "overall": -2.14,
+    "grade": "copes"
+   },
+   "two_grip": {
+    "lap": -0.0092,
+    "overall": 4.09,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.0373,
+    "overall": 3.92,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": 0.0002,
+    "overall": -2.35,
+    "grade": "copes"
+   },
+   "input_limits": {
+    "lap": 0.0329,
+    "overall": -8.7,
+    "grade": "slower"
+   },
+   "reaction_delay": {
+    "lap": 0.1082,
+    "overall": -10.09,
+    "grade": "suffers"
+   }
+  },
+  "Zappy_Racer": {
+   "scrub": {
+    "lap": 0.0207,
+    "overall": -13.04,
+    "grade": "suffers"
+   },
+   "friction_circle": {
+    "lap": -0.0141,
+    "overall": 1.99,
+    "grade": "copes"
+   },
+   "two_grip": {
+    "lap": 0.0036,
+    "overall": 0.36,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.0255,
+    "overall": 5.33,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": 0.0094,
+    "overall": -1.75,
+    "grade": "copes"
+   },
+   "input_limits": {
+    "lap": 0.0503,
+    "overall": -10.4,
+    "grade": "suffers"
+   },
+   "reaction_delay": {
+    "lap": 0.136,
+    "overall": -3.71,
+    "grade": "suffers"
+   }
+  },
+  "Brick_layer": {
+   "scrub": {
+    "lap": 0.0279,
+    "overall": -10.18,
+    "grade": "suffers"
+   },
+   "friction_circle": {
+    "lap": -0.0313,
+    "overall": 3.33,
+    "grade": "copes"
+   },
+   "two_grip": {
+    "lap": -0.0385,
+    "overall": 3.49,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.0373,
+    "overall": 4.36,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": 0.0006,
+    "overall": -1.51,
+    "grade": "copes"
+   },
+   "input_limits": {
+    "lap": 0.0587,
+    "overall": -5.55,
+    "grade": "slower"
+   },
+   "reaction_delay": {
+    "lap": 0.0963,
+    "overall": -4.42,
+    "grade": "slower"
+   }
+  },
+  "Full_Throttle": {
+   "scrub": {
+    "lap": -0.0436,
+    "overall": -7.16,
+    "grade": "slower"
+   },
+   "friction_circle": {
+    "lap": -0.0535,
+    "overall": -6.36,
+    "grade": "slower"
+   },
+   "two_grip": {
+    "lap": -0.0376,
+    "overall": 4.44,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.0684,
+    "overall": 3.14,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": 0.0044,
+    "overall": -5.91,
+    "grade": "slower"
+   },
+   "input_limits": {
+    "lap": 0.1366,
+    "overall": -6.66,
+    "grade": "suffers"
+   },
+   "reaction_delay": {
+    "lap": 0.171,
+    "overall": -8.94,
+    "grade": "suffers"
+   }
+  },
+  "Vortex Brick": {
+   "scrub": {
+    "lap": -0.1284,
+    "overall": 4.31,
+    "grade": "copes"
+   },
+   "friction_circle": {
+    "lap": -0.127,
+    "overall": 4.04,
+    "grade": "copes"
+   },
+   "two_grip": {
+    "lap": -0.0004,
+    "overall": -1.65,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.1323,
+    "overall": 4.53,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": -0.0028,
+    "overall": 0.29,
+    "grade": "copes"
+   },
+   "input_limits": {
+    "lap": 0.0521,
+    "overall": -6.37,
+    "grade": "slower"
+   },
+   "reaction_delay": {
+    "lap": 0.1652,
+    "overall": -10.7,
+    "grade": "suffers"
+   }
+  },
+  "Clinical_Physics": {
+   "scrub": {
+    "lap": 0.0211,
+    "overall": -13.87,
+    "grade": "suffers"
+   },
+   "friction_circle": {
+    "lap": 0.0233,
+    "overall": -11.73,
+    "grade": "suffers"
+   },
+   "two_grip": {
+    "lap": 0.0093,
+    "overall": 3.71,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.0179,
+    "overall": -0.37,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": 0.0163,
+    "overall": -6.68,
+    "grade": "slower"
+   },
+   "input_limits": {
+    "lap": 0.0379,
+    "overall": -13.15,
+    "grade": "suffers"
+   },
+   "reaction_delay": {
+    "lap": 0.0723,
+    "overall": -15.14,
+    "grade": "suffers"
+   }
+  },
+  "Knew_zOE": {
+   "scrub": {
+    "lap": -0.0254,
+    "overall": -9.57,
+    "grade": "slower"
+   },
+   "friction_circle": {
+    "lap": -0.0188,
+    "overall": -1.37,
+    "grade": "copes"
+   },
+   "two_grip": {
+    "lap": -0.072,
+    "overall": 3.71,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.0203,
+    "overall": -0.36,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": -0.0143,
+    "overall": -2.36,
+    "grade": "copes"
+   },
+   "input_limits": {
+    "lap": 0.0354,
+    "overall": -5.6,
+    "grade": "slower"
+   },
+   "reaction_delay": {
+    "lap": 0.0761,
+    "overall": -1.4,
+    "grade": "slower"
+   }
+  },
+  "Apex Ada": {
+   "scrub": {
+    "lap": 0.0466,
+    "overall": -4.42,
+    "grade": "slower"
+   },
+   "friction_circle": {
+    "lap": -0.0321,
+    "overall": 2.65,
+    "grade": "copes"
+   },
+   "two_grip": {
+    "lap": -0.0204,
+    "overall": 5.31,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.0341,
+    "overall": 4.44,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": 0.0098,
+    "overall": 0.38,
+    "grade": "copes"
+   },
+   "input_limits": {
+    "lap": 0.0381,
+    "overall": -2.05,
+    "grade": "slower"
+   },
+   "reaction_delay": {
+    "lap": 0.0656,
+    "overall": -3.8,
+    "grade": "slower"
+   }
+  },
+  "Velocity Vic": {
+   "scrub": {
+    "lap": 0.0186,
+    "overall": -4.35,
+    "grade": "slower"
+   },
+   "friction_circle": {
+    "lap": -0.0269,
+    "overall": 2.48,
+    "grade": "copes"
+   },
+   "two_grip": {
+    "lap": -0.0351,
+    "overall": 4.62,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.0452,
+    "overall": 1.56,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": 0.002,
+    "overall": -0.37,
+    "grade": "copes"
+   },
+   "input_limits": {
+    "lap": 0.0418,
+    "overall": -5.25,
+    "grade": "slower"
+   },
+   "reaction_delay": {
+    "lap": 0.0672,
+    "overall": -10.44,
+    "grade": "suffers"
+   }
+  },
+  "Momentum Max": {
+   "scrub": {
+    "lap": 0.0132,
+    "overall": -2.98,
+    "grade": "copes"
+   },
+   "friction_circle": {
+    "lap": -0.02,
+    "overall": 4.62,
+    "grade": "copes"
+   },
+   "two_grip": {
+    "lap": -0.0068,
+    "overall": 5.54,
+    "grade": "copes"
+   },
+   "weight_transfer": {
+    "lap": -0.0463,
+    "overall": 5.48,
+    "grade": "copes"
+   },
+   "brake_lock": {
+    "lap": -0.0008,
+    "overall": 0.33,
+    "grade": "copes"
+   },
+   "input_limits": {
+    "lap": 0.0227,
+    "overall": -3.93,
+    "grade": "slower"
+   },
+   "reaction_delay": {
+    "lap": 0.0778,
+    "overall": -2.56,
+    "grade": "slower"
+   }
+  }
+ }
+}

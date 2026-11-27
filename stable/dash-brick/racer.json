@@ -1,0 +1,352 @@
+{
+ "id": "dash-brick",
+ "name": "Dash Brick",
+ "created": "2026-11-13",
+ "aggression": 0.45,
+ "caution": 0.55,
+ "traits": {
+  "top_speed": 3,
+  "accel": 2,
+  "handling": 4,
+  "braking": 3,
+  "weight": "heavy"
+ },
+ "livery": {
+  "colour": "blue",
+  "trim": "nose",
+  "trim_colour": "white",
+  "number": 12
+ },
+ "parents": [
+  "kestrel-brick",
+  "orbit-slipstream"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.45,
+   "caution": 0.55,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 8,
+   "aggression": 0.45,
+   "caution": 0.55,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v3",
+   "generations": 20,
+   "aggression": 0.45,
+   "caution": 0.55,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Tilly Thunderbolt",
+     "kind": "file",
+     "file": "stable/tilly-thunderbolt/v2/gen_0010.npz",
+     "traits": {
+      "top_speed": 5,
+      "accel": 4,
+      "handling": 2,
+      "braking": 1,
+      "weight": "light"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": "esses"
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 8,
+  "podiums": 14,
+  "best_laps": {
+   "oval": 10.575,
+   "speedway": 11.943,
+   "esses": 14.283,
+   "technical": 21.307,
+   "grandprix": 23.336
+  },
+  "titles": 2
+ },
+ "breeding": {
+  "sire": "kestrel-brick",
+  "dam": "orbit-slipstream",
+  "criterion": "learner",
+  "seed": 529444505,
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "dam",
+   "braking": "sire",
+   "weight": "dam"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "kestrel-brick",
+   "name": "Kestrel Brick",
+   "aggression": 0.61,
+   "caution": 0.47,
+   "traits": {
+    "top_speed": 3,
+    "accel": 5,
+    "handling": 1,
+    "braking": 3,
+    "weight": "heavy"
+   },
+   "rating": {
+    "rating": 1079.8137124811276,
+    "sigma": 82.97028920162475,
+    "races": 20,
+    "peak": 1156.1212122015145,
+    "tracks": {
+     "oval": 993.0815272436581,
+     "speedway": 933.359115347163,
+     "esses": 899.9589358779882,
+     "technical": 1294.2116454817326,
+     "grandprix": 882.4565073969239
+    }
+   },
+   "races": 20,
+   "wins": 3,
+   "podiums": 15,
+   "best_laps": {
+    "oval": 10.391,
+    "speedway": 12.302,
+    "esses": 14.299,
+    "technical": 21.129,
+    "grandprix": 25.315
+   },
+   "parents": [
+    "zephyr-brick",
+    "comet-velvet"
+   ],
+   "pace": 0.9345,
+   "track_pace": {
+    "oval": 0.9204,
+    "speedway": 0.8734,
+    "esses": 0.7977,
+    "technical": 0.9784,
+    "grandprix": 1.1026
+   },
+   "passes": 1.2,
+   "hits": 3.7,
+   "damage": 0.19860000000000003
+  },
+  "dam": {
+   "id": "orbit-slipstream",
+   "name": "Orbit Slipstream",
+   "aggression": 0.43,
+   "caution": 0.62,
+   "traits": {
+    "top_speed": 4,
+    "accel": 1,
+    "handling": 4,
+    "braking": 3,
+    "weight": "heavy"
+   },
+   "rating": {
+    "rating": 1035.748894904455,
+    "sigma": 50.08635233233648,
+    "races": 20,
+    "peak": 1104.0712781357634,
+    "tracks": {
+     "oval": 884.4334706481391,
+     "speedway": 820.3075652328495,
+     "esses": 1308.1710479780452,
+     "technical": 893.209068822177,
+     "grandprix": 984.4327776147533
+    }
+   },
+   "races": 20,
+   "wins": 5,
+   "podiums": 14,
+   "best_laps": {
+    "oval": 10.603,
+    "speedway": 12.025,
+    "esses": 14.125,
+    "technical": 21.482,
+    "grandprix": 22.27
+   },
+   "parents": [
+    "comet-brick",
+    "zigzag-slipstream"
+   ],
+   "pace": 0.9041,
+   "track_pace": {
+    "oval": 0.925,
+    "speedway": 0.8594,
+    "esses": 0.848,
+    "technical": 0.9576,
+    "grandprix": 0.9308
+   },
+   "passes": 0.0,
+   "hits": 1.1,
+   "damage": 0.16240000000000002
+  },
+  "grandparents": {
+   "Kestrel Brick": [
+    "Zephyr Brick",
+    "Comet Velvet"
+   ],
+   "Orbit Slipstream": [
+    "Comet Brick",
+    "Zigzag Slipstream"
+   ]
+  },
+  "litter": 20,
+  "shortlist": 5,
+  "criterion": "learner",
+  "criterion_text": "Quickest learner: fewest generations to match its parents' pace",
+  "target_pace": 0.9193,
+  "candidates": [
+   {
+    "foal": 20,
+    "trial_rank": 1,
+    "trial_score": 1.329,
+    "pace": 0.9237,
+    "gens_to_target": null,
+    "race_place": 4.0,
+    "passes": 0.0,
+    "hits": 0.3,
+    "damage": 0.102,
+    "run": "cand_19",
+    "chosen": false
+   },
+   {
+    "foal": 11,
+    "trial_rank": 2,
+    "trial_score": 1.322,
+    "pace": 0.9221,
+    "gens_to_target": null,
+    "race_place": 3.8,
+    "passes": 0.4,
+    "hits": 1.6,
+    "damage": 0.161,
+    "run": "cand_10",
+    "chosen": false
+   },
+   {
+    "foal": 15,
+    "trial_rank": 3,
+    "trial_score": 1.174,
+    "pace": 0.8975,
+    "gens_to_target": 1,
+    "race_place": 4.0,
+    "passes": 0.0,
+    "hits": 0.0,
+    "damage": 0.149,
+    "run": "cand_14",
+    "chosen": true
+   },
+   {
+    "foal": 10,
+    "trial_rank": 4,
+    "trial_score": 1.094,
+    "pace": 0.9172,
+    "gens_to_target": 1,
+    "race_place": 4.0,
+    "passes": 0.0,
+    "hits": 0.0,
+    "damage": 0.225,
+    "run": "cand_09",
+    "chosen": false
+   },
+   {
+    "foal": 12,
+    "trial_rank": 5,
+    "trial_score": 1.055,
+    "pace": 0.9651,
+    "gens_to_target": null,
+    "race_place": 4.0,
+    "passes": 0.0,
+    "hits": 0.0,
+    "damage": 0.122,
+    "run": "cand_11",
+    "chosen": false
+   }
+  ],
+  "winner": {
+   "foal": 15,
+   "trial_rank": 3,
+   "trial_score": 1.174,
+   "pace": 0.8975,
+   "gens_to_target": 1,
+   "race_place": 4.0,
+   "passes": 0.0,
+   "hits": 0.0,
+   "damage": 0.149,
+   "run": "cand_14",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.45,
+   "caution": 0.55
+  },
+  "traits": {
+   "top_speed": 3,
+   "accel": 2,
+   "handling": 4,
+   "braking": 3,
+   "weight": "heavy"
+  },
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "dam",
+   "braking": "sire",
+   "weight": "dam"
+  },
+  "livery": {
+   "colour": "blue",
+   "trim": "nose",
+   "trim_colour": "white",
+   "number": 12
+  },
+  "expectations": [
+   "Pace: its parents are 7% quicker than scripted and 10% quicker than scripted; expect similar speed.",
+   "Style: balanced; no strong leaning either way.",
+   "Car: strongest at handling; should suit Esses and the hairpins.",
+   "Car: heavy. Wins shoving matches, slower to accelerate and stop.",
+   "Winning stock: its parents have 8 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Esses and least quick at Grand Prix."
+  ]
+ },
+ "status": "dead",
+ "retired_at": 175,
+ "retired_reason": "after 20 races",
+ "breedings": 0,
+ "died_at": 215,
+ "died": "2026-11-13",
+ "death_cause": "of old age"
+}

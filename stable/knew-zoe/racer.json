@@ -1,0 +1,362 @@
+{
+ "id": "knew-zoe",
+ "name": "Knew_zOE",
+ "created": "2026-11-14",
+ "aggression": 0.77,
+ "caution": 0.39,
+ "traits": {
+  "top_speed": 2,
+  "accel": 3,
+  "handling": 4,
+  "braking": 3,
+  "weight": "light",
+  "balance": 1
+ },
+ "livery": {
+  "colour": "yellow",
+  "trim": "wing",
+  "trim_colour": "orange",
+  "number": 17
+ },
+ "parents": [
+  "house-zappy-zoe",
+  "knew-physics"
+ ],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 3,
+   "aggression": 0.77,
+   "caution": 0.39,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 47,
+   "aggression": 0.77,
+   "caution": 0.39,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Zephyr Brick",
+     "kind": "file",
+     "file": "stable/zephyr-brick/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Brick_Physics",
+     "kind": "file",
+     "file": "stable/brick-physics/v5/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Zappy Zoe",
+     "kind": "file",
+     "file": "house/rivals/zappy-zoe.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 3,
+      "handling": 3,
+      "braking": 3,
+      "weight": "medium"
+     }
+    },
+    {
+     "name": "Knew_Physics",
+     "kind": "file",
+     "file": "stable/knew-physics/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Knew_Racer",
+     "kind": "file",
+     "file": "stable/knew-racer/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 50,
+  "wins": 8,
+  "podiums": 16,
+  "best_laps": {
+   "oval": 10.503,
+   "speedway": 12.559,
+   "esses": 15.02,
+   "technical": 21.339,
+   "grandprix": 24.654
+  }
+ },
+ "breeding": {
+  "sire": "house-zappy-zoe",
+  "dam": "knew-physics",
+  "criterion": "fastest",
+  "seed": 998554341,
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "sire",
+   "braking": "sire",
+   "weight": "dam",
+   "balance": "sire"
+  }
+ },
+ "certificate": {
+  "sire": {
+   "id": "house-zappy-zoe",
+   "name": "Zappy Zoe",
+   "aggression": 0.5,
+   "caution": 0.5,
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   },
+   "rating": null,
+   "races": 0,
+   "wins": 0,
+   "podiums": 0,
+   "best_laps": {},
+   "parents": [],
+   "pace": 0.9234,
+   "track_pace": {
+    "oval": 0.9087,
+    "speedway": 0.8805,
+    "esses": 0.8966,
+    "technical": 0.9658,
+    "grandprix": 0.9655
+   },
+   "passes": 2.0,
+   "hits": 1.4,
+   "damage": 0.1282
+  },
+  "dam": {
+   "id": "knew-physics",
+   "name": "Knew_Physics",
+   "aggression": 0.9,
+   "caution": 0.3,
+   "traits": {
+    "top_speed": 2,
+    "accel": 4,
+    "handling": 3,
+    "braking": 3,
+    "weight": "light"
+   },
+   "rating": {
+    "rating": 1277.3888049803668,
+    "sigma": 67.30242938285726,
+    "races": 20,
+    "peak": 1425.395572507075,
+    "tracks": {
+     "oval": 1093.8655738379705,
+     "speedway": 1594.9586976753735,
+     "esses": 1099.259893047454,
+     "technical": 1146.8904296654052,
+     "grandprix": 1154.769408484377
+    }
+   },
+   "races": 20,
+   "wins": 11,
+   "podiums": 15,
+   "best_laps": {
+    "oval": 10.879,
+    "speedway": 13.561,
+    "esses": 15.754,
+    "technical": 22.468,
+    "grandprix": 23.499
+   },
+   "parents": [],
+   "pace": 0.9755,
+   "track_pace": {
+    "oval": 0.9538,
+    "speedway": 1.0143,
+    "esses": 0.9678,
+    "technical": 0.9553,
+    "grandprix": 0.9861
+   },
+   "passes": 4.8,
+   "hits": 5.9,
+   "damage": 0.3672
+  },
+  "grandparents": {
+   "Zappy Zoe": [],
+   "Knew_Physics": []
+  },
+  "litter": 50,
+  "shortlist": 3,
+  "criterion": "fastest",
+  "method": "mixed",
+  "trial": {
+   "parents_pace": [
+    1.2029,
+    0.9578
+   ],
+   "foal_pace": 0.9321,
+   "vs_parents": -0.1372,
+   "litter_best": 0.9305
+  },
+  "criterion_text": "Fastest pace over the five tracks after its mini-camp",
+  "target_pace": 0.9495,
+  "candidates": [
+   {
+    "foal": 49,
+    "trial_rank": 1,
+    "trial_score": -0.949,
+    "trial_pace": 0.9386,
+    "made_by": "blend",
+    "race_check": {
+     "place": 2.6,
+     "damage": 0.252
+    },
+    "pace": 0.9499,
+    "gens_to_target": null,
+    "race_place": 1.8,
+    "passes": 2.4,
+    "hits": 2.6,
+    "damage": 0.182,
+    "run": "cand_48",
+    "chosen": false
+   },
+   {
+    "foal": 13,
+    "trial_rank": 2,
+    "trial_score": -0.95,
+    "trial_pace": 0.9376,
+    "made_by": "blend",
+    "race_check": {
+     "place": 2.8,
+     "damage": 0.151
+    },
+    "pace": 0.9416,
+    "gens_to_target": 1,
+    "race_place": 2.4,
+    "passes": 3.0,
+    "hits": 1.8,
+    "damage": 0.112,
+    "run": "cand_12",
+    "chosen": false
+   },
+   {
+    "foal": 7,
+    "trial_rank": 3,
+    "trial_score": -0.954,
+    "trial_pace": 0.9321,
+    "made_by": "blend",
+    "race_check": {
+     "place": 2.6,
+     "damage": 0.235
+    },
+    "pace": 0.9401,
+    "gens_to_target": 2,
+    "race_place": 2.2,
+    "passes": 2.4,
+    "hits": 2.5,
+    "damage": 0.153,
+    "run": "cand_06",
+    "chosen": true
+   }
+  ],
+  "winner": {
+   "foal": 7,
+   "trial_rank": 3,
+   "trial_score": -0.954,
+   "trial_pace": 0.9321,
+   "made_by": "blend",
+   "race_check": {
+    "place": 2.6,
+    "damage": 0.235
+   },
+   "pace": 0.9401,
+   "gens_to_target": 2,
+   "race_place": 2.2,
+   "passes": 2.4,
+   "hits": 2.5,
+   "damage": 0.153,
+   "run": "cand_06",
+   "chosen": true
+  },
+  "temperament": {
+   "aggression": 0.77,
+   "caution": 0.39
+  },
+  "traits": {
+   "top_speed": 2,
+   "accel": 3,
+   "handling": 4,
+   "braking": 3,
+   "weight": "light",
+   "balance": 1
+  },
+  "traits_from": {
+   "top_speed": "dam",
+   "accel": "dam",
+   "handling": "sire",
+   "braking": "sire",
+   "weight": "dam",
+   "balance": "sire"
+  },
+  "livery": {
+   "colour": "yellow",
+   "trim": "wing",
+   "trim_colour": "orange",
+   "number": 17
+  },
+  "expectations": [
+   "Pace: its parents are 8% quicker than scripted and 2% quicker than scripted; expect similar speed.",
+   "Style: likely an attacker. Expect passes, and some knocks.",
+   "Overtaking: both sides of the family pass well in traffic.",
+   "Car: strongest at handling; should suit Esses and the hairpins.",
+   "Car: light. Quick to accelerate and stop, but easily pushed around.",
+   "Winning stock: its parents have 11 wins between them.",
+   "Tracks: the family is quickest, against a scripted car, at Oval and least quick at Grand Prix."
+  ]
+ },
+ "status": "dead",
+ "retired_at": 305,
+ "retired_reason": "after 50 races",
+ "breedings": 2,
+ "died_at": 345,
+ "died": "2026-11-18",
+ "death_cause": "of old age"
+}

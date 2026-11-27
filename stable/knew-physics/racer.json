@@ -1,0 +1,101 @@
+{
+ "id": "knew-physics",
+ "name": "Knew_Physics",
+ "created": "2026-11-13",
+ "aggression": 0.9,
+ "caution": 0.3,
+ "traits": {
+  "top_speed": 2,
+  "accel": 4,
+  "handling": 3,
+  "braking": 3,
+  "weight": "light"
+ },
+ "livery": {
+  "colour": "yellow",
+  "trim": "wing",
+  "trim_colour": "dark",
+  "number": 20
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 20,
+   "aggression": 0.9,
+   "caution": 0.3,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": "grandprix"
+  },
+  {
+   "run": "v2",
+   "generations": 20,
+   "aggression": 0.9,
+   "caution": 0.3,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v3",
+   "generations": 10,
+   "aggression": 0.9,
+   "caution": 0.3,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Rupert_Racer_Jnr",
+     "kind": "file",
+     "file": "stable/rupert-racer-jnr/v2/gen_0020.npz",
+     "traits": {
+      "top_speed": 1,
+      "accel": 1,
+      "handling": 5,
+      "braking": 5,
+      "weight": "medium"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 11,
+  "podiums": 15,
+  "best_laps": {
+   "oval": 10.879,
+   "speedway": 13.561,
+   "esses": 15.754,
+   "technical": 22.468,
+   "grandprix": 23.499
+  },
+  "titles": 3
+ },
+ "status": "dead",
+ "retired_at": 215,
+ "retired_reason": "after 20 races",
+ "breedings": 4,
+ "died_at": 255,
+ "died": "2026-11-15",
+ "death_cause": "of old age"
+}

@@ -1,0 +1,118 @@
+{
+ "id": "rupert-racer-jnr",
+ "name": "Rupert_Racer_Jnr",
+ "created": "2026-11-13",
+ "aggression": 1.0,
+ "caution": 0.1,
+ "traits": {
+  "top_speed": 1,
+  "accel": 1,
+  "handling": 5,
+  "braking": 5,
+  "weight": "medium"
+ },
+ "livery": {
+  "colour": "orange",
+  "trim": "wing",
+  "trim_colour": "dark",
+  "number": 21
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 30,
+   "aggression": 1.0,
+   "caution": 0.6,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Zephyr Brick",
+     "kind": "file",
+     "file": "stable/zephyr-brick/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Knew_Physics",
+     "kind": "file",
+     "file": "stable/knew-physics/v2/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 20,
+   "aggression": 1.0,
+   "caution": 0.1,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Zephyr Brick",
+     "kind": "file",
+     "file": "stable/zephyr-brick/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Knew_Physics",
+     "kind": "file",
+     "file": "stable/knew-physics/v2/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 6,
+  "podiums": 12,
+  "best_laps": {
+   "oval": 10.795,
+   "speedway": 13.07,
+   "esses": 15.834,
+   "technical": 23.169,
+   "grandprix": 38.184
+  }
+ },
+ "status": "dead",
+ "retired_at": 220,
+ "retired_reason": "after 20 races",
+ "breedings": 2,
+ "died_at": 260,
+ "died": "2026-11-15",
+ "death_cause": "of old age"
+}

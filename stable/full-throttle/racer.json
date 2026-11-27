@@ -1,0 +1,129 @@
+{
+ "id": "full-throttle",
+ "name": "Full_Throttle",
+ "created": "2026-11-14",
+ "aggression": 1.0,
+ "caution": 1.0,
+ "traits": {
+  "top_speed": 4,
+  "accel": 4,
+  "handling": 2,
+  "braking": 2,
+  "weight": "heavy"
+ },
+ "livery": {
+  "colour": "pink",
+  "trim": "twin",
+  "trim_colour": "dark",
+  "number": 15
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 20,
+   "aggression": 1.0,
+   "caution": 1.0,
+   "partners": [
+    {
+     "name": "Knew_Racer",
+     "kind": "file",
+     "file": "stable/knew-racer/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 30,
+   "aggression": 1.0,
+   "caution": 1.0,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Zephyr Brick",
+     "kind": "file",
+     "file": "stable/zephyr-brick/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "heavy"
+     }
+    },
+    {
+     "name": "Brick_Physics",
+     "kind": "file",
+     "file": "stable/brick-physics/v5/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light",
+      "balance": 0
+     }
+    },
+    {
+     "name": "Knew_Physics",
+     "kind": "file",
+     "file": "stable/knew-physics/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light"
+     }
+    },
+    {
+     "name": "Knew_Racer",
+     "kind": "file",
+     "file": "stable/knew-racer/v4/gen_0007.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 5,
+      "braking": 3,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 35,
+  "wins": 0,
+  "podiums": 2,
+  "best_laps": {
+   "oval": 11.008,
+   "speedway": 14.38,
+   "esses": 16.096,
+   "technical": 25.702,
+   "grandprix": 33.448
+  }
+ },
+ "status": "dead",
+ "retired_at": 506,
+ "retired_reason": "retired early",
+ "breedings": 0,
+ "died_at": 546,
+ "died": "2026-11-27",
+ "death_cause": "of old age"
+}

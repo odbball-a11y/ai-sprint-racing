@@ -1,0 +1,178 @@
+{
+ "id": "sergeant-major",
+ "name": "SERGEANT_MAJOR",
+ "created": "2026-11-22",
+ "aggression": 0.8,
+ "caution": 0.5,
+ "traits": {
+  "top_speed": 1,
+  "accel": 3,
+  "handling": 5,
+  "braking": 3,
+  "weight": "light"
+ },
+ "livery": {
+  "colour": "yellow",
+  "trim": "band",
+  "trim_colour": "dark",
+  "number": 11
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 10,
+   "aggression": 0.8,
+   "caution": 0.5,
+   "partners": [
+    {
+     "name": "iMPERIal_commander",
+     "kind": "file",
+     "file": "stable_full/imperial-commander/v1/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true
+   }
+  },
+  {
+   "run": "v2",
+   "generations": 10,
+   "aggression": 0.8,
+   "caution": 0.5,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "IMPERIAL_COMMANDER",
+     "kind": "file",
+     "file": "stable_full/imperial-commander/v3/gen_0010.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 4,
+      "handling": 3,
+      "braking": 3,
+      "weight": "light"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "brake_lock": true,
+    "dirty_air": true,
+    "tyre_wear": true,
+    "tyre_grip_loss": 0.7,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   },
+   "academy_test": {
+    "score": 0.1406,
+    "modules": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.25,
+     "4": 0.25,
+     "5": 0.188,
+     "6": 0.312,
+     "7": 0.062,
+     "8": 0.062
+    }
+   }
+  },
+  {
+   "run": "v3",
+   "generations": 0,
+   "aggression": 0.8,
+   "caution": 0.5,
+   "partners": [],
+   "track": "speedway",
+   "focus": null,
+   "watched": {
+    "by": "revert",
+    "from": "v2",
+    "gen": 7,
+    "reason": "v2 gens 8-10 slowed down (trained half its races against IMPERIAL_COMMANDER's parked brain)",
+    "date": "2026-11-22"
+   }
+  },
+  {
+   "run": "v4",
+   "generations": 16,
+   "aggression": 0.8,
+   "caution": 0.5,
+   "partners": [],
+   "track": "esses",
+   "focus": null,
+   "watched": {
+    "by": "race_academy",
+    "track": "esses",
+    "focus": null,
+    "tracks": [
+     "esses",
+     "oval",
+     "grandprix",
+     "speedway",
+     "technical"
+    ],
+    "scoring": "sliders",
+    "gen": 16,
+    "date": "2026-11-22"
+   }
+  },
+  {
+   "run": "v5",
+   "generations": 14,
+   "aggression": 0.8,
+   "caution": 0.5,
+   "partners": [],
+   "track": "speedway",
+   "focus": null,
+   "watched": {
+    "by": "race_academy",
+    "track": "speedway",
+    "focus": null,
+    "tracks": [
+     "speedway",
+     "oval",
+     "esses",
+     "technical",
+     "grandprix"
+    ],
+    "scoring": "sliders",
+    "gen": 14,
+    "date": "2026-11-23"
+   }
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 0,
+  "podiums": 0,
+  "best_laps": {
+   "speedway": 16.466,
+   "esses": 19.22,
+   "technical": 27.817,
+   "grandprix": 38.005,
+   "national": 15.071,
+   "oval": 11.655
+  }
+ },
+ "hands": {
+  "limits": true,
+  "delay": 0.1
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "id": "gus-granite",
+ "name": "Gus Granite",
+ "created": "2026-11-12",
+ "aggression": 0.7,
+ "caution": 0.3,
+ "traits": {
+  "top_speed": 4,
+  "accel": 3,
+  "handling": 2,
+  "braking": 3,
+  "weight": "heavy"
+ },
+ "livery": {
+  "colour": "pink",
+  "trim": "twin",
+  "trim_colour": "dark",
+  "number": 15
+ },
+ "parents": [],
+ "versions": [
+  {
+   "run": "v1",
+   "generations": 10,
+   "aggression": 0.7,
+   "caution": 0.3,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 10,
+   "aggression": 0.7,
+   "caution": 0.3,
+   "partners": [
+    {
+     "name": "Scripted car",
+     "kind": "scripted"
+    },
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Nora Nimble",
+     "kind": "file",
+     "file": "stable/nora-nimble/v2/gen_0020.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 3,
+      "handling": 5,
+      "braking": 2,
+      "weight": "light"
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null
+  }
+ ],
+ "career": {
+  "races": 20,
+  "wins": 5,
+  "podiums": 15,
+  "best_laps": {
+   "oval": 10.386,
+   "speedway": 12.415,
+   "esses": 14.624,
+   "technical": 21.462,
+   "grandprix": 23.875
+  },
+  "titles": 2
+ },
+ "status": "dead",
+ "retired_at": 35,
+ "retired_reason": "after 20 races",
+ "breedings": 2,
+ "died_at": 75,
+ "died": "2026-11-13",
+ "death_cause": "of old age"
+}

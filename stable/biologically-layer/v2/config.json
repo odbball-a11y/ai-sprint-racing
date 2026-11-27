@@ -1,0 +1,228 @@
+{
+ "format": 2,
+ "population": 80,
+ "elites": 6,
+ "seed": 1,
+ "tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "phase2_from": 1,
+ "phase2_start": 1,
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11,
+  "notes": [
+   [
+    "esses",
+    9,
+    "4e911b9a5559e957"
+   ],
+   [
+    "grandprix",
+    9,
+    "cc67893c5a62f5e1"
+   ],
+   [
+    "oval",
+    4,
+    "013dc500ef767b91"
+   ],
+   [
+    "speedway",
+    5,
+    "6a236c863f55517b"
+   ],
+   [
+    "technical",
+    7,
+    "49d3b277bcb65c92"
+   ],
+   [
+    "national",
+    4,
+    "6c1a844c21e805bc"
+   ],
+   [
+    "hatch",
+    7,
+    "7a246f1871607829"
+   ],
+   [
+    "monza",
+    10,
+    "6178d1f78907e0e8"
+   ]
+  ]
+ },
+ "races_per_track": 1,
+ "race_bonuses": false,
+ "race_weights": {
+  "place": [
+   3.52,
+   2.186,
+   0.852,
+   0.0
+  ],
+  "laps": 0.5,
+  "damage": 1.864,
+  "fault": 0.3495,
+  "walls": 0.0655,
+  "overtake": 0.3115,
+  "passed": 0.2225,
+  "draft": 0.0,
+  "bonus_overtake": 0.06,
+  "bonus_passed": 0.06,
+  "bonus_draft": 0.0,
+  "clean_pass": 0.0,
+  "reach": 0.0,
+  "attack_contact": 0.0
+ },
+ "race_seconds": {
+  "oval": 34.5,
+  "speedway": 42.0,
+  "esses": 52.5,
+  "technical": 69.0,
+  "grandprix": 72.0
+ },
+ "partners": [
+  {
+   "name": "Itself (its own best so far)",
+   "kind": "self"
+  },
+  {
+   "name": "Knew_Chemistry",
+   "kind": "file",
+   "file": "stable/knew-chemistry/v4/gen_0007.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 5,
+    "braking": 2,
+    "weight": "light",
+    "balance": 0
+   }
+  },
+  {
+   "name": "Knew_zOE",
+   "kind": "file",
+   "file": "stable/knew-zoe/v2/gen_0047.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 4,
+    "braking": 3,
+    "weight": "light",
+    "balance": 1
+   }
+  },
+  {
+   "name": "Clinical_Physics",
+   "kind": "file",
+   "file": "stable/clinical-physics/v4/gen_0007.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "light",
+    "balance": -1
+   }
+  },
+  {
+   "name": "Confused_Racer",
+   "kind": "file",
+   "file": "stable/confused-racer/v3/gen_0027.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 2,
+    "handling": 5,
+    "braking": 3,
+    "weight": "medium",
+    "balance": 0
+   }
+  },
+  {
+   "name": "Biologically_Zoe",
+   "kind": "file",
+   "file": "stable/biologically-zoe/v4/gen_0007.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 4,
+    "braking": 3,
+    "weight": "light",
+    "balance": 1
+   }
+  }
+ ],
+ "car": {
+  "top_speed": 3,
+  "accel": 4,
+  "handling": 2,
+  "braking": 3,
+  "weight": "light",
+  "balance": 1
+ },
+ "exam_tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "solo_share": 0.5,
+ "notes_only": false,
+ "field": 4,
+ "drill_prior": [
+  {
+   "clean_passes": 0,
+   "passes": 0,
+   "passed": 0,
+   "contacts": 0.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.002
+  },
+  {
+   "clean_passes": 0,
+   "passes": 0,
+   "passed": 0,
+   "contacts": 0.0,
+   "place": 8,
+   "of": 8,
+   "damage": 0.0
+  },
+  {
+   "clean_passes": 0,
+   "passes": 2,
+   "passed": 1,
+   "contacts": 8.0,
+   "place": 7,
+   "of": 8,
+   "damage": 0.202
+  }
+ ],
+ "physics": {
+  "brake_lock": true,
+  "tyre_wear": true,
+  "tyre_wear_rate": 0.5,
+  "tyre_grip_loss": 0.7,
+  "tyre_grip_curve": 3.0,
+  "tyre_slide_wear": 3.0
+ },
+ "style": "balanced",
+ "name": "Biologically_Layer",
+ "parent": {
+  "file": "stable/biologically-layer/v1/gen_0003.npz"
+ },
+ "inputs": 65,
+ "tuning_id": "74efa01b9b203cc6"
+}

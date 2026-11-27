@@ -1,0 +1,680 @@
+{
+ "format": 2,
+ "population": 80,
+ "elites": 6,
+ "seed": 0,
+ "tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "phase2_from": 1,
+ "phase2_start": 1,
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11,
+  "notes": [
+   [
+    "esses",
+    9,
+    "4e911b9a5559e957"
+   ],
+   [
+    "grandprix",
+    9,
+    "cc67893c5a62f5e1"
+   ],
+   [
+    "oval",
+    4,
+    "013dc500ef767b91"
+   ],
+   [
+    "speedway",
+    5,
+    "6a236c863f55517b"
+   ],
+   [
+    "technical",
+    7,
+    "49d3b277bcb65c92"
+   ],
+   [
+    "national",
+    4,
+    "6c1a844c21e805bc"
+   ]
+  ]
+ },
+ "races_per_track": 1,
+ "race_bonuses": false,
+ "race_weights": {
+  "place": [
+   3.0,
+   1.9,
+   0.8,
+   0.0
+  ],
+  "laps": 0.5,
+  "damage": 2.8,
+  "fault": 0.525,
+  "walls": 0.085,
+  "overtake": 0.175,
+  "passed": 0.125,
+  "draft": 0.0,
+  "bonus_overtake": 0.06,
+  "bonus_passed": 0.06,
+  "bonus_draft": 0.0,
+  "scoring": "pace",
+  "aggression": 0.5,
+  "caution": 0.5
+ },
+ "race_seconds": {
+  "oval": 34.5,
+  "speedway": 42.0,
+  "esses": 52.5,
+  "technical": 69.0,
+  "grandprix": 72.0
+ },
+ "partners": [
+  {
+   "name": "Scripted car",
+   "kind": "scripted"
+  },
+  {
+   "name": "Barnaby Brick",
+   "kind": "file",
+   "file": "stable/barnaby-brick/v2/gen_0010.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 2,
+    "handling": 3,
+    "braking": 4,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Flash Velvet",
+   "kind": "file",
+   "file": "stable/flash-velvet/v3/gen_0010.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Gus Granite",
+   "kind": "file",
+   "file": "stable/gus-granite/v2/gen_0010.npz",
+   "traits": {
+    "top_speed": 4,
+    "accel": 3,
+    "handling": 2,
+    "braking": 3,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Mischief Brick",
+   "kind": "file",
+   "file": "stable/mischief-brick/v4/gen_0020.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 3,
+    "braking": 4,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Nora Nimble",
+   "kind": "file",
+   "file": "stable/nora-nimble/v2/gen_0020.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 5,
+    "braking": 2,
+    "weight": "light"
+   }
+  },
+  {
+   "name": "Sally Slipstream",
+   "kind": "file",
+   "file": "stable/sally-slipstream/v2/gen_0010.npz",
+   "traits": {
+    "top_speed": 4,
+    "accel": 2,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Tilly Thunderbolt",
+   "kind": "file",
+   "file": "stable/tilly-thunderbolt/v2/gen_0010.npz",
+   "traits": {
+    "top_speed": 5,
+    "accel": 4,
+    "handling": 2,
+    "braking": 1,
+    "weight": "light"
+   }
+  },
+  {
+   "name": "Vera Velvet",
+   "kind": "file",
+   "file": "stable/vera-velvet/v2/gen_0010.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Zephyr Brick",
+   "kind": "file",
+   "file": "stable/zephyr-brick/v3/gen_0010.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 4,
+    "handling": 3,
+    "braking": 3,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Ace Thunderbolt",
+   "kind": "file",
+   "file": "stable/ace-thunderbolt/v3/gen_0010.npz",
+   "traits": {
+    "top_speed": 5,
+    "accel": 4,
+    "handling": 2,
+    "braking": 1,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Brick_Physics",
+   "kind": "file",
+   "file": "stable/brick-physics/v5/gen_0007.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 4,
+    "handling": 3,
+    "braking": 3,
+    "weight": "light",
+    "balance": 0
+   }
+  },
+  {
+   "name": "Brick_Top",
+   "kind": "file",
+   "file": "stable/brick-top/v1/gen_0003.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 5,
+    "handling": 1,
+    "braking": 3,
+    "weight": "light"
+   }
+  },
+  {
+   "name": "Cinder Brick",
+   "kind": "file",
+   "file": "stable/cinder-brick/v3/gen_0020.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 4,
+    "braking": 2,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Comet Brick",
+   "kind": "file",
+   "file": "stable/comet-brick/v3/gen_0020.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 2,
+    "handling": 4,
+    "braking": 4,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Comet Velvet",
+   "kind": "file",
+   "file": "stable/comet-velvet/v3/gen_0020.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 2,
+    "braking": 4,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Dash Brick",
+   "kind": "file",
+   "file": "stable/dash-brick/v3/gen_0020.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 2,
+    "handling": 4,
+    "braking": 3,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Echo Brick",
+   "kind": "file",
+   "file": "stable/echo-brick/v3/gen_0020.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 4,
+    "handling": 1,
+    "braking": 4,
+    "weight": "light"
+   }
+  },
+  {
+   "name": "Flash Brick",
+   "kind": "file",
+   "file": "stable/flash-brick/v3/gen_0010.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 2,
+    "handling": 4,
+    "braking": 4,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Fury Thunderbolt",
+   "kind": "file",
+   "file": "stable/fury-thunderbolt/v3/gen_0010.npz",
+   "traits": {
+    "top_speed": 5,
+    "accel": 4,
+    "handling": 2,
+    "braking": 1,
+    "weight": "light"
+   }
+  },
+  {
+   "name": "Indigo Slipstream",
+   "kind": "file",
+   "file": "stable/indigo-slipstream/v3/gen_0010.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 2,
+    "handling": 3,
+    "braking": 4,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Kestrel Brick",
+   "kind": "file",
+   "file": "stable/kestrel-brick/v4/gen_0020.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 5,
+    "handling": 1,
+    "braking": 3,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Kestrel Velvet",
+   "kind": "file",
+   "file": "stable/kestrel-velvet/v3/gen_0020.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Knew_Physics",
+   "kind": "file",
+   "file": "stable/knew-physics/v3/gen_0010.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 4,
+    "handling": 3,
+    "braking": 3,
+    "weight": "light"
+   }
+  },
+  {
+   "name": "Nova Brick",
+   "kind": "file",
+   "file": "stable/nova-brick/v4/gen_0019.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 5,
+    "handling": 1,
+    "braking": 3,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Orbit Slipstream",
+   "kind": "file",
+   "file": "stable/orbit-slipstream/v3/gen_0010.npz",
+   "traits": {
+    "top_speed": 4,
+    "accel": 1,
+    "handling": 4,
+    "braking": 3,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Rocket Velvet",
+   "kind": "file",
+   "file": "stable/rocket-velvet/v4/gen_0010.npz",
+   "traits": {
+    "top_speed": 5,
+    "accel": 3,
+    "handling": 2,
+    "braking": 2,
+    "weight": "light"
+   }
+  },
+  {
+   "name": "Rupert_Racer_Jnr",
+   "kind": "file",
+   "file": "stable/rupert-racer-jnr/v2/gen_0020.npz",
+   "traits": {
+    "top_speed": 1,
+    "accel": 1,
+    "handling": 5,
+    "braking": 5,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Sparks Velvet",
+   "kind": "file",
+   "file": "stable/sparks-velvet/v5/gen_0010.npz",
+   "traits": {
+    "top_speed": 5,
+    "accel": 1,
+    "handling": 3,
+    "braking": 3,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Storm Slipstream",
+   "kind": "file",
+   "file": "stable/storm-slipstream/v3/gen_0020.npz",
+   "traits": {
+    "top_speed": 5,
+    "accel": 1,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Storm Thunderbolt",
+   "kind": "file",
+   "file": "stable/storm-thunderbolt/v3/gen_0010.npz",
+   "traits": {
+    "top_speed": 5,
+    "accel": 4,
+    "handling": 2,
+    "braking": 1,
+    "weight": "light"
+   }
+  },
+  {
+   "name": "Vortex Brick",
+   "kind": "file",
+   "file": "stable/vortex-brick/v3/gen_0020.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Xena Brick",
+   "kind": "file",
+   "file": "stable/xena-brick/v4/gen_0010.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 2,
+    "braking": 4,
+    "weight": "light"
+   }
+  },
+  {
+   "name": "Zigzag Brick",
+   "kind": "file",
+   "file": "stable/zigzag-brick/v4/gen_0020.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 5,
+    "handling": 1,
+    "braking": 3,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Zigzag Slipstream",
+   "kind": "file",
+   "file": "stable/zigzag-slipstream/v3/gen_0010.npz",
+   "traits": {
+    "top_speed": 5,
+    "accel": 2,
+    "handling": 3,
+    "braking": 2,
+    "weight": "medium"
+   }
+  },
+  {
+   "name": "Full_Throttle",
+   "kind": "file",
+   "file": "stable/full-throttle/v2/gen_0030.npz",
+   "traits": {
+    "top_speed": 4,
+    "accel": 4,
+    "handling": 2,
+    "braking": 2,
+    "weight": "heavy"
+   }
+  },
+  {
+   "name": "Knew_Chemistry",
+   "kind": "file",
+   "file": "stable/knew-chemistry/v4/gen_0007.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 5,
+    "braking": 2,
+    "weight": "light",
+    "balance": 0
+   }
+  },
+  {
+   "name": "Knew_Racer",
+   "kind": "file",
+   "file": "stable/knew-racer/v4/gen_0007.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 2,
+    "handling": 5,
+    "braking": 3,
+    "weight": "medium",
+    "balance": 0
+   }
+  },
+  {
+   "name": "Knew_zOE",
+   "kind": "file",
+   "file": "stable/knew-zoe/v2/gen_0047.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 4,
+    "braking": 3,
+    "weight": "light",
+    "balance": 1
+   }
+  },
+  {
+   "name": "Brick_layer",
+   "kind": "file",
+   "file": "stable/brick-layer/v3/gen_0027.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 5,
+    "handling": 2,
+    "braking": 3,
+    "weight": "light",
+    "balance": 1
+   }
+  },
+  {
+   "name": "Clinical_Physics",
+   "kind": "file",
+   "file": "stable/clinical-physics/v4/gen_0007.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "light",
+    "balance": -1
+   }
+  },
+  {
+   "name": "Confused_Racer",
+   "kind": "file",
+   "file": "stable/confused-racer/v3/gen_0027.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 2,
+    "handling": 5,
+    "braking": 3,
+    "weight": "medium",
+    "balance": 0
+   }
+  },
+  {
+   "name": "Knew_Clara",
+   "kind": "file",
+   "file": "stable/knew-clara/v2/gen_0047.npz",
+   "traits": {
+    "top_speed": 3,
+    "accel": 3,
+    "handling": 3,
+    "braking": 3,
+    "weight": "light",
+    "balance": -1
+   }
+  },
+  {
+   "name": "Zappy_Clara",
+   "kind": "file",
+   "file": "stable/zappy-clara/v2/gen_0020.npz",
+   "traits": {
+    "top_speed": 4,
+    "accel": 3,
+    "handling": 3,
+    "braking": 2,
+    "weight": "medium",
+    "balance": 0
+   }
+  },
+  {
+   "name": "Confused_Chemistry",
+   "kind": "file",
+   "file": "stable/confused-chemistry/v2/gen_0047.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 2,
+    "handling": 4,
+    "braking": 4,
+    "weight": "light",
+    "balance": 0
+   }
+  },
+  {
+   "name": "Zappy_Racer",
+   "kind": "file",
+   "file": "stable/zappy-racer/v3/gen_0017.npz",
+   "traits": {
+    "top_speed": 4,
+    "accel": 2,
+    "handling": 3,
+    "braking": 3,
+    "weight": "medium",
+    "balance": 0
+   }
+  },
+  {
+   "name": "Physical_Chemist",
+   "kind": "file",
+   "file": "stable/physical-chemist/v2/gen_0014.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 5,
+    "braking": 2,
+    "weight": "light",
+    "balance": -2
+   }
+  }
+ ],
+ "car": {
+  "top_speed": 4,
+  "accel": 3,
+  "handling": 3,
+  "braking": 2,
+  "weight": "medium"
+ },
+ "exam_tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "solo_share": 0.5,
+ "notes_only": false,
+ "field": 4,
+ "drill_prior": [],
+ "style": "balanced",
+ "name": "Velocity Vic",
+ "parent": {
+  "file": "house/graduate.npz"
+ },
+ "inputs": 65,
+ "tuning_id": "74efa01b9b203cc6"
+}

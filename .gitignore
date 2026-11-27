@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+settings.json
+config/options.json
+config/rewards.json
+config/training_plan.json
+training/
+trackschool/
+raceacademy/
+academy/
+telemetry/
+scouting/
+workshop/
+replays/
+spectator_data/
+Update.new.bat

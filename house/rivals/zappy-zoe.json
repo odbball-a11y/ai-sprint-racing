@@ -1,0 +1,152 @@
+{
+ "name": "Zappy Zoe",
+ "aggression": 0.5,
+ "caution": 0.5,
+ "traits": {
+  "top_speed": 3,
+  "accel": 3,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium"
+ },
+ "livery": {
+  "colour": "orange",
+  "trim": "band",
+  "trim_colour": "dark",
+  "number": 12
+ },
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11,
+  "notes": [
+   [
+    "esses",
+    9,
+    "4e911b9a5559e957"
+   ],
+   [
+    "grandprix",
+    9,
+    "cc67893c5a62f5e1"
+   ],
+   [
+    "oval",
+    4,
+    "013dc500ef767b91"
+   ],
+   [
+    "speedway",
+    5,
+    "6a236c863f55517b"
+   ],
+   [
+    "technical",
+    7,
+    "49d3b277bcb65c92"
+   ]
+  ]
+ },
+ "created": "2026-11-13",
+ "generations": 470,
+ "exam": {
+  "oval": {
+   "solo_laps": 2.381,
+   "solo_best_lap": 10.431944182710739,
+   "solo_damage": 0.0,
+   "solo_jitter": 1.186,
+   "solo_slide": 0.0,
+   "race_place": 3,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 36.973309359500526,
+   "race_best_lap": 10.896282054838256,
+   "race_hits": 1.0,
+   "race_fault": 0.0,
+   "race_walls": 1,
+   "race_overtakes": 1,
+   "race_passed": 0,
+   "race_draft": 0.185,
+   "race_damage": 0.068
+  },
+  "speedway": {
+   "solo_laps": 2.428,
+   "solo_best_lap": 12.308935451783949,
+   "solo_damage": 0.0,
+   "solo_jitter": 1.012,
+   "solo_slide": 0.011,
+   "race_place": 4,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 45.058891192107836,
+   "race_best_lap": 14.376890323988103,
+   "race_hits": 2.0,
+   "race_fault": 0.0,
+   "race_walls": 2,
+   "race_overtakes": 0,
+   "race_passed": 0,
+   "race_draft": 0.152,
+   "race_damage": 0.098
+  },
+  "esses": {
+   "solo_laps": 2.315,
+   "solo_best_lap": 15.574543597129736,
+   "solo_damage": 0.0,
+   "solo_jitter": 0.834,
+   "solo_slide": 0.031,
+   "race_place": 3,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 56.22125851535788,
+   "race_best_lap": 18.21057572787744,
+   "race_hits": 13.0,
+   "race_fault": 3.5,
+   "race_walls": 0,
+   "race_overtakes": 6,
+   "race_passed": 5,
+   "race_draft": 0.272,
+   "race_damage": 0.226
+  },
+  "technical": {
+   "solo_laps": 2.167,
+   "solo_best_lap": 21.439651928055895,
+   "solo_damage": 0.0,
+   "solo_jitter": 0.959,
+   "solo_slide": 0.044,
+   "race_place": 1,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 67.98056196064552,
+   "race_best_lap": 21.989663254806818,
+   "race_hits": 4.0,
+   "race_fault": 3.5,
+   "race_walls": 0,
+   "race_overtakes": 3,
+   "race_passed": 0,
+   "race_draft": 0.096,
+   "race_damage": 0.164
+  },
+  "grandprix": {
+   "solo_laps": 2.121,
+   "solo_best_lap": 23.162702461635746,
+   "solo_damage": 0.0,
+   "solo_jitter": 0.891,
+   "solo_slide": 0.035,
+   "race_place": 4,
+   "race_finished": true,
+   "race_laps": 3,
+   "race_time": 77.05093799272257,
+   "race_best_lap": 24.6428242742071,
+   "race_hits": 1.0,
+   "race_fault": 0.0,
+   "race_walls": 1,
+   "race_overtakes": 0,
+   "race_passed": 0,
+   "race_draft": 0.04,
+   "race_damage": 0.085
+  }
+ }
+}

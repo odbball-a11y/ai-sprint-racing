@@ -1,0 +1,257 @@
+{
+ "format": 2,
+ "population": 80,
+ "elites": 6,
+ "seed": 2,
+ "tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "phase2_from": 1,
+ "phase2_start": 1,
+ "arch": {
+  "hidden": [
+   24,
+   16
+  ],
+  "memory": 4,
+  "inputs": 11,
+  "notes": [
+   [
+    "esses",
+    9,
+    "4e911b9a5559e957"
+   ],
+   [
+    "grandprix",
+    9,
+    "cc67893c5a62f5e1"
+   ],
+   [
+    "oval",
+    4,
+    "013dc500ef767b91"
+   ],
+   [
+    "speedway",
+    5,
+    "6a236c863f55517b"
+   ],
+   [
+    "technical",
+    7,
+    "49d3b277bcb65c92"
+   ],
+   [
+    "national",
+    4,
+    "6c1a844c21e805bc"
+   ],
+   [
+    "hatch",
+    7,
+    "7a246f1871607829"
+   ],
+   [
+    "monza",
+    10,
+    "6178d1f78907e0e8"
+   ],
+   [
+    "national2x",
+    5,
+    "47c1b7c23c4e027a"
+   ]
+  ]
+ },
+ "races_per_track": 1,
+ "race_bonuses": false,
+ "race_weights": {
+  "place": [
+   3.57,
+   2.239,
+   0.908,
+   0.0
+  ],
+  "laps": 0.5,
+  "damage": 1.57,
+  "fault": 0.2625,
+  "walls": 0.0496,
+  "overtake": 0.28,
+  "passed": 0.2,
+  "draft": 0.0,
+  "bonus_overtake": 0.06,
+  "bonus_passed": 0.06,
+  "bonus_draft": 0.0,
+  "clean_pass": 0.0,
+  "reach": 0.0,
+  "attack_contact": 0.0
+ },
+ "race_seconds": {
+  "oval": 34.5,
+  "speedway": 42.0,
+  "esses": 52.5,
+  "technical": 69.0,
+  "grandprix": 72.0
+ },
+ "partners": [
+  {
+   "name": "Itself (its own best so far)",
+   "kind": "self"
+  },
+  {
+   "name": "Biologically_Zoe",
+   "kind": "file",
+   "file": "stable/biologically-zoe/v4/gen_0007.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 3,
+    "handling": 4,
+    "braking": 3,
+    "weight": "light",
+    "balance": 1
+   }
+  },
+  {
+   "name": "HIMSELF",
+   "kind": "file",
+   "file": "stable/himself/v2/gen_0047.npz",
+   "traits": {
+    "top_speed": 2,
+    "accel": 2,
+    "handling": 4,
+    "braking": 4,
+    "weight": "medium",
+    "balance": 0
+   }
+  }
+ ],
+ "car": {
+  "top_speed": 2,
+  "accel": 4,
+  "handling": 3,
+  "braking": 3,
+  "weight": "medium",
+  "balance": -1
+ },
+ "exam_tracks": [
+  "oval",
+  "speedway",
+  "esses",
+  "technical",
+  "grandprix"
+ ],
+ "solo_share": 0.5,
+ "notes_only": false,
+ "field": 4,
+ "drill_prior": [
+  {
+   "clean_passes": 3,
+   "passes": 7,
+   "passed": 4,
+   "contacts": 10.0,
+   "place": 5,
+   "of": 8,
+   "damage": 0.319
+  },
+  {
+   "clean_passes": 5,
+   "passes": 9,
+   "passed": 4,
+   "contacts": 10.0,
+   "place": 3,
+   "of": 8,
+   "damage": 0.216
+  },
+  {
+   "clean_passes": 2,
+   "passes": 9,
+   "passed": 6,
+   "contacts": 9.0,
+   "place": 5,
+   "of": 8,
+   "damage": 0.498
+  },
+  {
+   "clean_passes": 4,
+   "passes": 6,
+   "passed": 0,
+   "contacts": 7.0,
+   "place": 2,
+   "of": 8,
+   "damage": 0.161
+  },
+  {
+   "clean_passes": 4,
+   "passes": 8,
+   "passed": 2,
+   "contacts": 4.0,
+   "place": 2,
+   "of": 8,
+   "damage": 0.082
+  },
+  {
+   "clean_passes": 5,
+   "passes": 7,
+   "passed": 0,
+   "contacts": 8.0,
+   "place": 1,
+   "of": 8,
+   "damage": 0.176
+  },
+  {
+   "clean_passes": 1,
+   "passes": 7,
+   "passed": 2,
+   "contacts": 12.0,
+   "place": 3,
+   "of": 8,
+   "damage": 0.336
+  },
+  {
+   "clean_passes": 2,
+   "passes": 7,
+   "passed": 4,
+   "contacts": 15.0,
+   "place": 5,
+   "of": 8,
+   "damage": 0.469
+  },
+  {
+   "clean_passes": 3,
+   "passes": 7,
+   "passed": 0,
+   "contacts": 11.0,
+   "place": 1,
+   "of": 8,
+   "damage": 0.247
+  },
+  {
+   "clean_passes": 2,
+   "passes": 7,
+   "passed": 2,
+   "contacts": 8.0,
+   "place": 3,
+   "of": 8,
+   "damage": 0.281
+  }
+ ],
+ "physics": {
+  "brake_lock": true,
+  "tyre_wear": true,
+  "tyre_wear_rate": 0.5,
+  "tyre_grip_loss": 0.3,
+  "tyre_grip_curve": 3.0,
+  "tyre_slide_wear": 3.0
+ },
+ "style": "balanced",
+ "name": "S.O.S",
+ "parent": {
+  "file": "stable/s-o-s/v2/gen_0020.npz"
+ },
+ "inputs": 65,
+ "tuning_id": "74efa01b9b203cc6"
+}
