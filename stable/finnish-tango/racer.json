@@ -130,7 +130,7 @@
   }
  ],
  "career": {
-  "races": 10,
+  "races": 11,
   "wins": 1,
   "podiums": 6,
   "best_laps": {
@@ -139,7 +139,7 @@
    "technical": 23.769,
    "grandprix": 24.616,
    "national": 12.52,
-   "oval": 11.0
+   "oval": 10.487
   }
  },
  "breeding": {

@@ -9,7 +9,7 @@ set "TMPDIR=%TEMP%\ai-sprint-racing-update"
 if exist "%TMPDIR%" rmdir /s /q "%TMPDIR%"
 mkdir "%TMPDIR%"
 echo Downloading the newest version...
-powershell -NoProfile -Command "$ErrorActionPreference='Stop'; Invoke-WebRequest -UseBasicParsing 'https://github.com/%REPO%/archive/refs/heads/main.zip' -OutFile '%TMPDIR%\game.zip'; Expand-Archive '%TMPDIR%\game.zip' '%TMPDIR%' -Force"
+powershell -NoProfile -Command "$ErrorActionPreference='Stop'; $ProgressPreference='SilentlyContinue'; Invoke-WebRequest -UseBasicParsing 'https://github.com/%REPO%/archive/refs/heads/main.zip' -OutFile '%TMPDIR%\game.zip'; Expand-Archive '%TMPDIR%\game.zip' '%TMPDIR%' -Force"
 if errorlevel 1 (
     echo Could not download it. Check the internet and try again.
     pause

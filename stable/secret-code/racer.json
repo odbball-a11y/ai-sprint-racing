@@ -100,10 +100,12 @@
   }
  ],
  "career": {
-  "races": 0,
+  "races": 1,
   "wins": 0,
   "podiums": 0,
-  "best_laps": {}
+  "best_laps": {
+   "oval": 10.554
+  }
  },
  "breeding": {
   "sire": "himself",

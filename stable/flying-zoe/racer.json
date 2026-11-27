@@ -3,7 +3,7 @@
  "name": "Flying_Zoe",
  "created": "2026-11-24",
  "aggression": 0.67,
- "caution": 0.48,
+ "caution": 0.4,
  "traits": {
   "top_speed": 3,
   "accel": 3,
@@ -36,6 +36,54 @@
    ],
    "track": "speedway",
    "focus": null
+  },
+  {
+   "run": "v2",
+   "generations": 47,
+   "aggression": 0.67,
+   "caution": 0.4,
+   "partners": [
+    {
+     "name": "Itself (its own best so far)",
+     "kind": "self"
+    },
+    {
+     "name": "Argentine_Tamgo",
+     "kind": "file",
+     "file": "stable/argentine-tamgo/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 3,
+      "accel": 1,
+      "handling": 5,
+      "braking": 3,
+      "weight": "light",
+      "balance": -1
+     }
+    },
+    {
+     "name": "HIMSELF",
+     "kind": "file",
+     "file": "stable/himself/v2/gen_0047.npz",
+     "traits": {
+      "top_speed": 2,
+      "accel": 2,
+      "handling": 4,
+      "braking": 4,
+      "weight": "medium",
+      "balance": 0
+     }
+    }
+   ],
+   "track": "speedway",
+   "focus": null,
+   "physics": {
+    "brake_lock": true,
+    "tyre_wear": true,
+    "tyre_wear_rate": 0.5,
+    "tyre_grip_loss": 0.3,
+    "tyre_grip_curve": 3.0,
+    "tyre_slide_wear": 3.0
+   }
   }
  ],
  "career": {
